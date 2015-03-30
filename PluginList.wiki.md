@@ -1,0 +1,80 @@
+<font size='5'> <b>Content</b> </font>
+
+
+# <font color='red'>Generate a list of default plugins when you build Vaa3D</font>
+
+Under Mac or Linux, when you run the respective build.macx or build.linux scripts to build Vaa3D from source code (and assume you have checked out all source code and set up the symbolic links correctly - see explanation on [this page](Vaa3DPlugins.md)), you will have the "released" plugins shown in Table below.
+
+## Find & Invoke Plugins
+### <font color='blue'>How to find the list of plugins</font>
+
+1. If you run command line, you can type the command
+```
+vaa3d -h
+```
+(or a similar way to launch the executable, -- depending on your OS) to print all available modules/plugins.
+
+2. If you use Vaa3D GUI, you can go to main menu -> Plug-In -> Plug-in Manager.
+
+### <font color='blue'>How to run a particular plugin and its modules </font>
+
+1. If you run command line, you can type the command
+```
+vaa3d -h -x <unique_sub_string_of_the_plugin_dynamic_library_file>
+```
+to get the available do\_menu and do\_func lists for this plugin. Then you can directly invoke particular plugin menu or func by using the command
+```
+vaa3d -x <unique_sub_string_of_the_plugin_dynamic_library_file> -m <menu_name>
+vaa3d -x <unique_sub_string_of_the_plugin_dynamic_library_file> -f <func_name> -i <input image> -o <output> -p <parameter list> -pf <parameter_file>
+```
+
+2. If you use Vaa3D GUI, you can go to main menu -> Plug-In and then select any plugin menu you want to run.
+
+## How to compile/build a plugin
+<font color='red'>The instructions for compiling plugins and running them on Vaa3D platform can be found <a href='CompilePlugins.md'>here</a>.</font>
+
+# <font color='red'>Default Plugins</font>
+
+| **Plugin Name** | **Description** | **Developer** |
+|:----------------|:----------------|:--------------|
+|[Vaa3D plugin creator](plugin_creator.md)|A plugin for creating standardized plugin projects|Hang Xiao      |
+|[atlasguided seganno](atlasguided_stranno_partial.md)|Atlas-guided recognition and segmentation of cells|Lei Qu, Hanchuan Peng|
+|[celegans straighten](celegans_straighten.md)|C. elegans straighten|Lei Qu, Hanchuan Peng|
+|[bioimageIO Bioformat](imageIO_Bioformat.md)|Simple image reading using Bioformats library|Yang Yu, Yinan Wan, Hanchuan Peng|
+|[5D stack Converter](movieZCswitch.md)|5D stack converter|Yang Yu        |
+|[datatype converter](datatypeconvert.md)| Datatype Converting plugin| Yang Yu       |
+|[Convert Image to AtlasViewMode](convert_img_to_atlasview.md)|Extracts an image's channels and save each of them as a separate image file, and then generates a linker file to link all of them, so that one can use Vaa3D's AtlasViewer to blend/see the data in a more flexible way|Hanchuan Peng  |
+|[blend multiscanstcks](blend_multiscanstacks.md)|Blend multiple image stacks with various number of color channels, which share a common color channel (reference).|Yang Yu, Hanchuan Peng|
+|[edge of maskimg](edge_of_maskimg.md)|Label the edge of a mask image (label field image)'s edge using either the original label values or white (255)|Hanchuan Peng  |
+|[Distance Transform](dt.md)|Image filter - distance transform|Fuhui Long, Hanchuan Peng|
+|[Gaussian Filter](gaussianfilter.md)|Image filter - Gaussian filter|Yang Yu        |
+|[Greyscale Distance Transform](gsdt.md)|Image filter - greyscale distance transform|Hang Xiao      |
+|[minMaxfilter](minMaxfilter.md)|Image filter - min/Max filter| Yang Yu       |
+|[montage image sections](montage_image_sections.md)|Produces a montage view of all z slices|Jinzhu Yang, Hanchuan Peng|
+|[recenterimage](recenterimage.md)|Recenter an image| Yang Yu       |
+|[Rotate Image](rotateimg90.md)|A demo plugin to rotate image in certain plane|Hanchuan Peng  |
+|[ssd registration](plugin_PQ_imagereg.md)|Non-rigid image registration|Lei Qu         |
+|[XYZ Resolution](example_reset_xyz_resolution.md)| Check and set image voxel xyz resolution --a plugin to show Vaa3D plugin capability|Hanchuan Peng  |
+|[ROI Editor](roi_editor.md)|Edit Regions of Interests (ROIs) of the image of the current window|Jinzhu Yang    |
+|[Label Image Objects](regiongrow.md)|Image segmentation - label image objects by region growing|Yang Yu        |
+|[lobeseger](lobeseg.md)|segments the two optic lobes (OLs) and the center brain (CB) of  3D confocal images of fluit fly brains. It can also segment just one lobe andthe center brain with suitable parameters. | Hanchuan Peng, Hang Xiao|
+|[ifusion](ifusion.md)|Image fusion     |Yang Yu        |
+|[istitch](imageStitch.md)|Image Stiching   |Yang Yu        |
+|[Map View](mapviewer.md)|Mapview version 0.1|Jinzhu Yang    |
+|[Simple adaptive thresholding](ada_threshold.md)|Image thresholding - Simple adaptive thresholding: for each voxel, compute a threshold which is the average intensity of its neighboring voxels and then subtract the threshold from the current voxel's intensity value.|Jinzhu Yang, Hanchuan Peng|
+|[Linker File Generator](linker_file_generator.md)|Generate an ano file for all image/object files (sec, apo, tif, lsm, v3draw) in the given directory|Lei Qu, Hanchuan Peng|
+|[Simple Movie Maker](moviefrom3dviewer.md)|Simple Movie maker from 3D Viewer|Lei Qu         |
+|[Enhanced SWC Format Converter](eswc_converter.md)|Convert between swc and eswc, check eswc correctness|Yinan Wan      |
+|[Global Neuron Feature](global_neuron_feature.md)|Compute global features for a certain neuron|Yinan Wan      |
+|[Resample SWC](resample_swc.md)|Resample neuron swc subject to a fixed step length|Yinan Wan      |
+|[Sort SWC](sort_neuron_swc.md)|Reallocate id for the points in 1 neuron (.swc) or mutiple neurons (.ano). Set a new root and sort the SWC file into a new order, where the newly set root has the id of 1, and the parent's id is less than its child's.|Yinan Wan      |
+|[SWC to Maskimage](swc_to_maskimage.md)|Convert a SWC file to a mask image, where the area of the swc tubes will have non-zero values, and other area will have 0s.|Jinzhu Yang    |
+|[Canvas Eraser](canvas_eraser.md)|Canvas Eraser. An early version of plugin demo to show plugin capability|Hanchuan Peng  |
+|[Change Single Pixel Value](updatepxlval.md)|Change the value of a single pixel in the image|Yang Yu        |
+|[Principal Skeleton Detection](principalskeleton_detection.md)|Detecting the principal skeleton of an image object|Lei Qu         |
+|[refextract](refExtract.md)|Reference extraction|Yang Yu        |
+|[3D viewer data push and display](ex_push.md)|Push plugin      |Hanchuan peng, Zongcai Ruan|
+|[Plugin Call Each Other](ex_call.md)|Vaa3D Plugin Interface Demo - an example plugin (ex\_matrix) called by another plugin (ex\_call)|Zongcai Ruan   |
+|[Mouse Event Monitor](mouse_monitor.md)|Vaa3D Plugin Interface Demo - a demo plugin to monitor the mouse event|Hang Xiao      |
+|[Multi Image Interface](newwindow.md)|Vaa3D Plugin Interface Demo - V3DPluginInterface demo|Zongcai Ruan   |
+|[Single Image interface](extrafilters.md)|Vaa3D Plugin Interface Demo - V3DSingleImageInterface demo |Zongcai Ruan   |
