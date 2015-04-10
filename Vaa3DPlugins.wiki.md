@@ -25,13 +25,15 @@ You can also find the available plugins using the following three convenient met
   * On command line console (e.g. Linux or Mac terminal), type the command (assuming you are running Linux. If you run Mac, you may need to use 'vaa3d64.app/Contents/MacOS/vaa3d64' to replace 'vaa3d' below)
 
 ```
-vaa3d -h
+vaa3d -h (Mac OS and Linux)
+vaa3d /h (Windows)
 ```
 
 and you can have a complete list of all available plugins. You can then get individual help information of a plugin using
 
 ```
-vaa3d -h -x <plugin_name>
+vaa3d -h -x <plugin_name> (Mac OS and Linux)
+vaa3d /h /x <plugin_name> (Mac OS and Linux)
 ```
 
 ## <font color='blue'>Where to find Vaa3D plugins' source code? How to batch-compile these plugins?</font>
@@ -49,9 +51,18 @@ ln -s ../v3d_external/v3d_main v3d_main
 ln -s ../v3d_external/bin bin
 cd ../v3d_external
 ln -s ../vaa3d_tools/released_plugins released_plugins_more
-build.macx -B -m -j4
-# or running the alterative for Linux
-# build.linux -B -j4
+cd ../vaa3d_tools/released_plugins
+sh build_plugindemo.sh 
+```
+for Windows
+```
+cd vaa3d_tools
+mklink /j  v3d_main ../v3d_external/v3d_main
+mklink /j  bin ../v3d_external/bin
+cd ../v3d_external
+mklink /j  released_plugins_more  ../vaa3d_tools/released_plugins
+cd ../vaa3d_tools/released_plugins
+build_plugindemo_msvc.bat
 ```
 
 The last few lines create symbolic links for necessary header files and output plugins.
