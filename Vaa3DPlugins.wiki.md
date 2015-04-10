@@ -22,18 +22,18 @@ You can also find the available plugins using the following three convenient met
 
   * Go to Vaa3D GUI main menu and select the "Plug-In" menu, then select "Plugin Manager". You will see a tree-list of all plugins, including their locations and version information.
   * Go to Vaa3D GUI main window, left side control button and select the "A" button (means "applications"). Then you can see a toolbar appears on the top of the main window. You can then click this toolbar button, and you can define short-cuts to all plugins and their internal menu functions.
-  * On command line console (e.g. Linux , Mac or Windows terminal), type the command (assuming you are running Linux. If you run Mac or Windows, you may need to use 'vaa3d64.app/Contents/MacOS/vaa3d64' or "vaa3d_msvc.exe" to replace 'vaa3d' below). 
+  * On command line console (e.g. Linux , Mac or Windows terminal), type the command (assuming you are running Linux. If you run Mac, you may need to use 'vaa3d64.app/Contents/MacOS/vaa3d64' to replace 'vaa3d' below). 
 
 ```
 vaa3d -h (Mac OS and Linux)
-vaa3d /h (Windows)
+vaa3d_msvc.exe /h (Windows)
 ```
 
 and you can have a complete list of all available plugins. You can then get individual help information of a plugin using
 
 ```
 vaa3d -h -x <plugin_name> (Mac OS and Linux)
-vaa3d /h /x <plugin_name> (Windows)
+vaa3d_msvc.exe /h /x <plugin_name> (Windows)
 ```
 
 ## <font color='blue'>Where to find Vaa3D plugins' source code? How to batch-compile these plugins?</font>
