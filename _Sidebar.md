@@ -1,34 +1,34 @@
 # For Users
 **[Demo Movies](DemoMovies.wiki)**
 
-**[User Manual](UserManual.wiki.md)**
+**[User Manual](UserManual.wiki)**
 
-**[Command Line Access](commandLineAccess.wiki.md)**
+**[Command Line Access](commandLineAccess.wiki)**
 
-**[Major Functions](Majorfunctions.wiki.md)**
+**[Major Functions](Majorfunctions.wiki)**
 
-**[Testing Data](TestData.wiki.md)**
+**[Testing Data](TestData.wiki)**
 
-**[Neuron Tracing](NeuronTracing.wiki.md)**
+**[Neuron Tracing](NeuronTracing.wiki)**
 
-**[Vaa3d Plugins](Vaa3DPlugins.wiki.md)**
+**[Vaa3d Plugins](Vaa3DPlugins.wiki)**
 
-**[Plugin List](PluginList.wiki.md)**
+**[Plugin List](PluginList.wiki)**
 
 # For Developers
-**[Build Vaa3d](BuildVaa3d.wiki.md)**
+**[Build Vaa3d](BuildVaa3d.wiki)**
 
-**[Compile Plugins](CompilePlugins.wiki.md)**
+**[Compile Plugins](CompilePlugins.wiki)**
 
-**[Plugin APIs](PluginAPI.wiki.md)**
+**[Plugin APIs](PluginAPI.wiki)**
 
-**[Plugin Design Guide](PluginDesignGuide.wiki.md)**
+**[Plugin Design Guide](PluginDesignGuide.wiki)**
 
-**[Matlab IO](MatlabIO.wiki.md)**
+**[Matlab IO](MatlabIO.wiki)**
 
 # Others
-**[Publications](PUblications.wiki.md)**
+**[Publications](PUblications.wiki)**
 
-**[Using Vaa3d](UsingVaa3D.wiki.md)**
+**[Using Vaa3d](UsingVaa3D.wiki)**
 
-**[FAQ](FAQ.wiki.md)**
+**[FAQ](FAQ.wiki)**
