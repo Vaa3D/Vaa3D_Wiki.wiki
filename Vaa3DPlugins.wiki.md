@@ -41,6 +41,9 @@ If you check out Vaa3D source code, you can find the plugins source code in the 
 ```
 svn co https://svn.janelia.org/penglab/projects/vaa3d/trunk v3d_external
 svn co https://svn.janelia.org/penglab/projects/vaa3d_tools vaa3d_tools
+```
+for Unix (Mac OS and Linux)
+```
 cd vaa3d_tools
 ln -s ../v3d_external/v3d_main v3d_main
 ln -s ../v3d_external/bin bin
