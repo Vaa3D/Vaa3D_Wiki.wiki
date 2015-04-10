@@ -15,4 +15,4 @@ You can also check it separately from
 svn co https://svn.janelia.org/penglab/projects/vaa3d_tools/released_plugins/v3d_plugins/bioformatio_simple_bind
 ```
 
-See the [plugin](imageIO_Bioformat.md) page for more detail.
+See the [plugin](imageIO_Bioformat.wiki) page for more detail.

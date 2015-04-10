@@ -55,7 +55,7 @@ The last few lines create symbolic links for necessary header files and output p
 
 ## <font color='blue'>Other Vaa3D plugins</font>
 
-Many plugins have been developed by various parties. Some of them can be checked out as [[toolboxes](Vaa3DToolbox.md)].
+Many plugins have been developed by various parties. Some of them can be checked out as [[toolboxes](Vaa3DToolbox.wiki)].
 
 ### <font color='purple'>Vaa3D-ITK plugins</font>
 
@@ -89,13 +89,13 @@ You can run Vaa3D plugins via the following ways:
   * create short-cut buttons from the main Vaa3D GUI window to access various menus of plugins directly;
   * access plugins' internal functions/menus from command line directly;
   * access plugins' internal functions/menus from other programs (e.g. Matlab) if a binding toolbox is available.
-  * from another plugin: you can also let plugins call each other, please consult [[applications](advanced.md)] to see the instructions.
+  * from another plugin: you can also let plugins call each other, please consult [[applications](advanced.wiki)] to see the instructions.
 
 An interesting advantage of using Vaa3D plugins for large image data sets is that if you are developing a plugin from source code, and build the binary form and run from Vaa3D GUI, normally you do NOT even need to restart Vaa3D every time you recompile the plugin. This means that you don't have to close your already opened large images (as loading from files can be very time-consuming or non-repeatable). What you need to do is to <font color='red'>go to Vaa3D main menu -> Plug-In -> Rescan all plugins</font>. Sometimes you may not even need to rescan (if the plugin folder structure has not been changed and the loaded dynamic library has been unloaded from memory)!
 
 # <font color='red'>How to write a plugin?</font>
 
-It is quite easy to develop your own plugins by following the [guideline](PluginDesignGuide.md). You can build the plugin's executable form using the following way.
+It is quite easy to develop your own plugins by following the [guideline](PluginDesignGuide.wiki). You can build the plugin's executable form using the following way.
 
 ## <font color='blue'>What you need before you start</font>
 
@@ -104,7 +104,7 @@ Before writing a Vaa3D plugin, please make sure that on your computer you have
   * Vaa3D source code;
   * a c++ compiler (e.g. gcc)
 
-If you have any questions regarding the installation and configuration of Vaa3D, please see the instructions [[here](InstallVaa3D.md)].
+If you have any questions regarding the installation and configuration of Vaa3D, please see the instructions [[here](InstallVaa3D.wiki)].
 
 ## <font color='blue'>How to compile a plugin from source code?</font>
 
@@ -121,4 +121,4 @@ After compiling a new plugin, just put it into the "plugins" folder of the Vaa3D
 
 # <font color='red'>Advanced topic: what are exactly provided in the Vaa3D plugin interface?</font>
 
-To learn the details in Vaa3D plugin API, check the [advanced plugin API](PluginAPI.md).
+To learn the details in Vaa3D plugin API, check the [advanced plugin API](PluginAPI.wiki).

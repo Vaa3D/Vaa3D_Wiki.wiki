@@ -4,7 +4,7 @@
 
 # <font color='red'>What you need before you start</font>
 
-Before you read this page, we suppose you have known what Vaa3D plugin is. For a brief introduction and description of plugin project structure, please see [here](Vaa3DPlugins.md). For an instruction of how to compile plugins and run on Vaa3D platform, please see [here](CompilePlugins.md).
+Before you read this page, we suppose you have known what Vaa3D plugin is. For a brief introduction and description of plugin project structure, please see [here](Vaa3DPlugins.wiki). For an instruction of how to compile plugins and run on Vaa3D platform, please see [here](CompilePlugins.wiki).
 
 1. Qt. Download at http://qt.nokia.com/products/ if you don't have on your system.
 
@@ -31,16 +31,16 @@ The key concept you should remember is that Vaa3D Plugin creates a interface tha
 
 For beginners who are not familiar with the coding styles of Vaa3D plugins, an easy way to create a Vaa3D plugin is to use another plugin called <font color='red'><b>Plugin Creator</b></font>, which provides basic template and examples for you to customize your plugin.
 
-The Plugin Creator is now available in our [Existing Plugin List](PluginList.md). You can download and run it in the same way as any other plugin, described [here](CompilePlugins.md).
+The Plugin Creator is now available in our [Existing Plugin List](PluginList.wiki). You can download and run it in the same way as any other plugin, described [here](CompilePlugins.wiki).
 
 
 ## <font color='blue'>An example plugin</font>
 
 Once you have built the necessary template of a plugin (either by Plugin Creator or manually), you can move on to add your own functions in it. This section describes a typical example of plugin project, which is designed to perform binary thresholding on an image. You can use it as a demo. Reading the example may also help you learn more about the function organization in Vaa3D plugins.
 
-If you already know how to write a simple plugin and want to extend it, you can skip this part and go directly to [advanced fucntions](AdvancedPluginDesign.md), where you can find a complete list describing the input and output from the interface. Also, reading our [existing plugins](PluginList.md) will also be very useful in your development.
+If you already know how to write a simple plugin and want to extend it, you can skip this part and go directly to [advanced fucntions](AdvancedPluginDesign.wiki), where you can find a complete list describing the input and output from the interface. Also, reading our [existing plugins](PluginList.wiki) will also be very useful in your development.
 
-In order to build a clear framework, we show a typical project consisting of 5 files, in which the plugin framework (example\_plugin.h, example\_plugin.cpp) is separated from the functions (example\_func.h, example\_func.cpp). You are not required to do so--remember previously we have stated that a plugin can consist of only 3 files--but you are strongly encouraged to do so to better arrange your project structure. Also, the example shown here has an organization consistant with the project created by [Plugin Creator](PluginDesignGuide#Plugin_Creator.md).
+In order to build a clear framework, we show a typical project consisting of 5 files, in which the plugin framework (example\_plugin.h, example\_plugin.cpp) is separated from the functions (example\_func.h, example\_func.cpp). You are not required to do so--remember previously we have stated that a plugin can consist of only 3 files--but you are strongly encouraged to do so to better arrange your project structure. Also, the example shown here has an organization consistant with the project created by [Plugin Creator](PluginDesignGuide#Plugin_Creator.wiki).
 
 
 ### Plugin interface/framework
@@ -161,7 +161,7 @@ bool ExamplePlugin::dofunc(const QString & func_name, const V3DPluginArgList & i
 
 ### Plugin functions: domenu and dofunc
 
-The following 2 files are the virtual functions you run to perform binary thresholding. It shows you how to acquire image (both from windows and from file), to do simple manipulations, and to save or present the result. Note the functions used here are only a small proportion of all the functions provided in the interface. Please refer to the [complete list of our functions](AdvancedPluginDesign.md) for your own use.
+The following 2 files are the virtual functions you run to perform binary thresholding. It shows you how to acquire image (both from windows and from file), to do simple manipulations, and to save or present the result. Note the functions used here are only a small proportion of all the functions provided in the interface. Please refer to the [complete list of our functions](AdvancedPluginDesign.wiki) for your own use.
 
 
 <font color='blue'>example_func.h</font>

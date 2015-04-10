@@ -1,6 +1,6 @@
 # Before you download
 
-The following Vaa3D-related software packages are free, but you will have to agree to the [license & user agreement terms](LicenseAndAgreement.md) before downloading, using, running, editing, or changing any portion of codes in this package. Downloading any of the parts of the software means you have read and agreed to the conditions. If you do not agree, please do NOT download.
+The following Vaa3D-related software packages are free, but you will have to agree to the [license & user agreement terms](LicenseAndAgreement.wiki) before downloading, using, running, editing, or changing any portion of codes in this package. Downloading any of the parts of the software means you have read and agreed to the conditions. If you do not agree, please do NOT download.
 
 
 # Vaa3D FileIO Matlab Toolbox 1.0

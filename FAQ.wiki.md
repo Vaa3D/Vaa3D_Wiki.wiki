@@ -60,9 +60,9 @@ In the Tri-view window control panel, now we add a new color manager for multi-c
 
 # <font color='red'> Viewing Images </font>
 ## <font color='blue'>How to define, remove, copy and paste a 3D region-of-interest (ROI)?</font>
-You can define a 3D roi using one mouse stroke in the 3d viewer. you can also define an roi in the tri-view by pressing ctrl/cmd + left mouse key. In the tri-view window, you can also remove the just-defined corner of the ROI by pressing alt + left mouse key.
+You can define a 3D roi using one mouse stroke in the 3d viewer. you can also define an roi in the tri-view by pressing ctrl/.wiki + left mouse key. In the tri-view window, you can also remove the just-defined corner of the ROI by pressing alt + left mouse key.
 
-You can also use the main menu to clear the entire ROIs (for XY, YZ, and ZX views), and also copy and paste ROIs from images to each other using a standard Vaa3D [ROI plugin](roi_editor.md).
+You can also use the main menu to clear the entire ROIs (for XY, YZ, and ZX views), and also copy and paste ROIs from images to each other using a standard Vaa3D [ROI plugin](roi_editor.wiki).
 
 
 ---
@@ -71,14 +71,14 @@ You can also use the main menu to clear the entire ROIs (for XY, YZ, and ZX view
 ## <font color='blue'>How to trace neurons?</font>
 A detailed instruction for tracing neurons is described in our wiki page:
 
-[Vaa3DNeuron1](Vaa3DNeuron1.md)
+[Vaa3DNeuron1](Vaa3DNeuron1.wiki)
 
-You can also refer to our [neuron tracing example movies](DemoMovies#3D_neuron_tracing_movie_example_1.md) to trace neurons.
+You can also refer to our [neuron tracing example movies](DemoMovies#3D_neuron_tracing_movie_example_1.wiki) to trace neurons.
 
 ## <font color='blue'>How to merge swc files into one?</font>
 you can merge multiple swc files into one using the plugins->neuron\_utilies->sort neuron.
 
-This function is provided in the latest vaa3d\_tool repository. For more information regarding check-out location and usage, please see [this page](sort_neuron_swc.md).
+This function is provided in the latest vaa3d\_tool repository. For more information regarding check-out location and usage, please see [this page](sort_neuron_swc.wiki).
 
 ## <font color='blue'>How to segment a multi-channel image to find regions that have high intensity for particular channels at the same time?</font>
 You can use the image modulation plugin. To do so, go to the main menu, select "Image/Data" -> "color channel" -> "split color channels", then you can have multiple images, each corresponding to a separate channel.
@@ -88,4 +88,4 @@ Then, you go to main menu -> "Plugins" -> "Vaa3D\_PluginInterface\_Demos" -> "Mu
 Then you go to main menu -> "Plugins" -> "image\_segmentation" -> "Label\_Objects" -> "Label image objects", and fill in information in the dialog and you can produce a segmentation image, which can be used for collecting statistics.
 
 ## <font color='blue'>How to export statistics of segmented image objects to a spreadsheet file?</font>
-Assume you have an original grayscale / multicolor image opened, and also a segmented mask image opened, you can go to the main menu, select "File" -> "Export" -> "Export 3D ... " and then generate a pointcloud annotation file. The actual statistics has been saved in the file. You can load the file using plain text editor, or the [Vaa3D Matlab file IO toolbox function "load\_v3d\_pointcloud\_file"](MatlabIO.md).
+Assume you have an original grayscale / multicolor image opened, and also a segmented mask image opened, you can go to the main menu, select "File" -> "Export" -> "Export 3D ... " and then generate a pointcloud annotation file. The actual statistics has been saved in the file. You can load the file using plain text editor, or the [Vaa3D Matlab file IO toolbox function "load\_v3d\_pointcloud\_file"](MatlabIO.wiki).

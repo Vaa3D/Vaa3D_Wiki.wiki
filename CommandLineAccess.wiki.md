@@ -45,7 +45,7 @@ Usage: v3d -h -M moduleCode [all other options specific to different modules]
     -pf <configuration>          a string read from configuration file indicates parameters that plugin function use
     -v                           force to open a 3d viewer when loading an image, otherwise use the default v3d global setting (from "Adjust Preference")
     -na                          open NeuronAnnotator work-mode directly
-    -cmd  [headless command-line arguments, intended for compute grid use. Try '-cmd -h' for more information on this option]
+    -.wiki  [headless command-line arguments, intended for compute grid use. Try '-.wiki -h' for more information on this option]
 Searching in ./plugins ...... 
 Searching ./plugins done.
 
@@ -121,7 +121,7 @@ vaa3d -x <unique_sub_string_of_the_plugin_dynamic_library_file> -m <menu_name>
 vaa3d -x <unique_sub_string_of_the_plugin_dynamic_library_file> -f <func_name> -i <input image> -o <output> -p <parameter list> -pf <parameter_file>
 ```
 
-<font color='red'>Note, a useful feature is to locate a plugin using a unique sub-string of the entire path (or name of the dynamic linked library file).</font> For example, if you want to access the ["Enhanced\_SWC\_Format\_Converter"](eswc_converter.md) plugin, you can find the plugin library file in the "vaa3d -h" print out as ".../libeswc\_converter\_debug.dylib". Then you can directly run it using something like the following (where "eswc\_converter" is a unique substring of the entire path):
+<font color='red'>Note, a useful feature is to locate a plugin using a unique sub-string of the entire path (or name of the dynamic linked library file).</font> For example, if you want to access the ["Enhanced\_SWC\_Format\_Converter"](eswc_converter.wiki) plugin, you can find the plugin library file in the "vaa3d -h" print out as ".../libeswc\_converter\_debug.dylib". Then you can directly run it using something like the following (where "eswc\_converter" is a unique substring of the entire path):
 
 ```
 vaa3d -h -x eswc_converter
