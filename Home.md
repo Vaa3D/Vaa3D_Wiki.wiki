@@ -15,8 +15,10 @@ The pronunciation of the English name is similar to 'vē-ä-thrē-dē'.
 The pronunciation of the Chinese name is similar to ‘Wa-San-Wei’.
 
 **Why there is a new name**
+
 This program was formerly referred to as V3D, which may confuse with other ‘V3D’ names on Internet. Thus from Nov 7, 2011, this program changes to the new name(s) of ‘Vaa3D’ and ‘挖三维’.
 
 **Contact & Help**
+
 If you have a question, you are encouraged to search for an answer first at the[ NITRC Vaa3D Discussion Forum](http://www.nitrc.org/forum/forum.php?forum_id=1553). You can also report bugs or request new features there.
 
