@@ -1,15 +1,3 @@
-
-# For Developers
-**[Build Vaa3d](BuildVaa3d.wiki.md)**
-
-**[Compile Plugins](CompilePlugins.wiki.md)**
-
-**[Plugin APIs](PluginAPI.wiki.md)**
-
-**[Plugin Design Guide](PluginDesignGuide.wiki.md)**
-
-**[Matlab IO](MatlabIO.wiki.md)**
-
 # For Users
 **[Demo Movies](DemoMovies.wiki.md)**
 
@@ -26,6 +14,17 @@
 **[Vaa3d Plugins](Vaa3DPlugins.wiki.md)**
 
 **[Plugin List](PluginList.wiki.md)**
+
+# For Developers
+**[Build Vaa3d](BuildVaa3d.wiki.md)**
+
+**[Compile Plugins](CompilePlugins.wiki.md)**
+
+**[Plugin APIs](PluginAPI.wiki.md)**
+
+**[Plugin Design Guide](PluginDesignGuide.wiki.md)**
+
+**[Matlab IO](MatlabIO.wiki.md)**
 
 # Others
 **[Publications](PUblications.wiki.md)**
