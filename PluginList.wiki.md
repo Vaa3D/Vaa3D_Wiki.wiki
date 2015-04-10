@@ -3,7 +3,7 @@
 
 # <font color='red'>Generate a list of default plugins when you build Vaa3D</font>
 
-Under Mac or Linux, when you run the respective build.macx or build.linux scripts to build Vaa3D from source code (and assume you have checked out all source code and set up the symbolic links correctly - see explanation on [this page](Vaa3DPlugins.md)), you will have the "released" plugins shown in Table below.
+Under Mac or Linux, when you run the respective build.macx or build.linux scripts to build Vaa3D from source code (and assume you have checked out all source code and set up the symbolic links correctly - see explanation on [this page](Vaa3DPlugins.wiki)), you will have the "released" plugins shown in Table below.
 
 ## Find & Invoke Plugins
 ### <font color='blue'>How to find the list of plugins</font>
@@ -31,18 +31,18 @@ vaa3d -x <unique_sub_string_of_the_plugin_dynamic_library_file> -f <func_name> -
 2. If you use Vaa3D GUI, you can go to main menu -> Plug-In and then select any plugin menu you want to run.
 
 ## How to compile/build a plugin
-<font color='red'>The instructions for compiling plugins and running them on Vaa3D platform can be found <a href='CompilePlugins.md'>here</a>.</font>
+<font color='red'>The instructions for compiling plugins and running them on Vaa3D platform can be found <a href='CompilePlugins.wiki'>here</a>.</font>
 
 # <font color='red'>Default Plugins</font>
 
 | **Plugin Name** | **Description** | **Developer** |
 |:----------------|:----------------|:--------------|
-|[Vaa3D plugin creator](plugin_creator.md)|A plugin for creating standardized plugin projects|Hang Xiao      |
-|[atlasguided seganno](atlasguided_stranno_partial.md)|Atlas-guided recognition and segmentation of cells|Lei Qu, Hanchuan Peng|
-|[celegans straighten](celegans_straighten.md)|C. elegans straighten|Lei Qu, Hanchuan Peng|
-|[bioimageIO Bioformat](imageIO_Bioformat.md)|Simple image reading using Bioformats library|Yang Yu, Yinan Wan, Hanchuan Peng|
-|[5D stack Converter](movieZCswitch.md)|5D stack converter|Yang Yu        |
-|[datatype converter](datatypeconvert.md)| Datatype Converting plugin| Yang Yu       |
+|[Vaa3D plugin creator](plugin_creator.wiki)|A plugin for creating standardized plugin projects|Hang Xiao      |
+|[atlasguided seganno](atlasguided_stranno_partial.wiki)|Atlas-guided recognition and segmentation of cells|Lei Qu, Hanchuan Peng|
+|[celegans straighten](celegans_straighten.wiki)|C. elegans straighten|Lei Qu, Hanchuan Peng|
+|[bioimageIO Bioformat](imageIO_Bioformat.wiki)|Simple image reading using Bioformats library|Yang Yu, Yinan Wan, Hanchuan Peng|
+|[5D stack Converter](movieZCswitch.wiki)|5D stack converter|Yang Yu        |
+|[datatype converter](datatypeconvert.wiki)| Datatype Converting plugin| Yang Yu       |
 |[Convert Image to AtlasViewMode](convert_img_to_atlasview.md)|Extracts an image's channels and save each of them as a separate image file, and then generates a linker file to link all of them, so that one can use Vaa3D's AtlasViewer to blend/see the data in a more flexible way|Hanchuan Peng  |
 |[blend multiscanstcks](blend_multiscanstacks.md)|Blend multiple image stacks with various number of color channels, which share a common color channel (reference).|Yang Yu, Hanchuan Peng|
 |[edge of maskimg](edge_of_maskimg.md)|Label the edge of a mask image (label field image)'s edge using either the original label values or white (255)|Hanchuan Peng  |
