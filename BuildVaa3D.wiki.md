@@ -150,8 +150,8 @@ sudo yum whatprovides xext<br>
 <hr />
 <i>for Windows</i><br><br>
 
-<ol><li>Check out Vaa3D src from<br>
-</li></ol><blockquote><a href='https://svn.janelia.org/penglab/projects/vaa3d/trunk'>https://svn.janelia.org/penglab/projects/vaa3d/trunk</a></blockquote>
+<ol>Check out Vaa3D src from<br>
+</ol><blockquote><a href='https://svn.janelia.org/penglab/projects/vaa3d/trunk'>https://svn.janelia.org/penglab/projects/vaa3d/trunk</a></blockquote>
 
 
 To build Vaa3D (32bit and 64bit) on Windows 7 (64bit) using MS Visual Studio 2008 / Visual C++ Express / etc, please follow the instructions below:<br>
