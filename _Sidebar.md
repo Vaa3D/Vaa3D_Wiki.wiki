@@ -26,6 +26,10 @@
 
 **[Matlab IO](MatlabIO.wiki)**
 
+**[Make Releases](MakeReleases.wiki)**
+
+**[Testing Plugins](TestingPlugins.wiki)**
+
 # Others
 **[Publications](PUblications.wiki)**
 
