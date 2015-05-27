@@ -2,5 +2,7 @@ To test the installation of the plugins: detecting empty folders, testing instan
 just run the bash script as follows:
 
 cd v3d_external/testing
+
 ./test_plugin_installation.sh
+
 
