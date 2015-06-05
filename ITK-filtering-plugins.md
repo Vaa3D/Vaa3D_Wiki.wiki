@@ -4,7 +4,10 @@
 There are currently 108 ITK filter plugins available from Vaa3D.
 82 of them are standalone ITK filters.
 26 of them are ITK filters that can be put into the super ITK plugin pipeline.
+More tests need to be done to fine tuning each plugins.
 
+The pipeline filter plugins are in the subfolder "Plugin2Call", which contains a little bit
+specialization (than single filtering  ITK plugins) to pass the output data to the next filter in the pipeline. 
 
 # Simple build process
 
