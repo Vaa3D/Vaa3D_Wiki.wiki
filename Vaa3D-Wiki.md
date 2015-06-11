@@ -23,5 +23,5 @@ This program was formerly referred to as V3D, which may confuse with other ‘V3
 
 **Contact & Help**
 
-If you have a question, you are encouraged to search for an answer first at the[ NITRC Vaa3D Discussion Forum](http://www.nitrc.org/forum/forum.php?forum_id=1553). You can also report bugs or request new features there.
+If you have questions, you are encouraged to search for an answer first at the[ NITRC Vaa3D Discussion Forum](http://www.nitrc.org/forum/forum.php?forum_id=1553). You can also report bugs or request new features there.
 
