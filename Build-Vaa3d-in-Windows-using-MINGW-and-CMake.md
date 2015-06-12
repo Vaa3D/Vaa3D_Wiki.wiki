@@ -7,7 +7,8 @@ Here are the step-by-step instructions (thanks to Mark Bolstad):
 * 5. open a VS 2013 x64 native compile command shell
 * 6. cd to c:\MinGW\MSYS\1.0
 * 7. run msys.bat. This opens a mingw shell.
-* 8. in mingw sheel, add qt path to system path variable: export PATH=C:/Qt/<your qt version>/bin:$PATH
+* 8. in mingw sheel, add qt path to system path variable: 
+``export PATH=C:/Qt/<your qt version>/bin:$PATH``
 * 8. cd to the v3d_external directory ( note that the path to the v3d folder needs to be short to avoid long-path errors. Suggest to directly put v3d source code in C:) 
 * 9. run ./build.cmake -platform windows-x86_64 install (add -h5j before the install command if you want to build the HDF5 container containing FFMPEG compressed stacks. FYI, on the other platforms (os x, linux) it auto detects the OS, but running under mingw makes the script think it 32-bit windows)
 * 10. It’ll print “Done” when finished. If it fails, there will be an “all_build.txt” file in build_windows-x86_64 directory that shows the compile output.
