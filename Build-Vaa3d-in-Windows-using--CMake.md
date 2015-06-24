@@ -34,6 +34,7 @@ Here are the step-by-step instructions (thanks to Mark):
 ```
  ./build.cmake -platform windows-x86_64 install
 ```
+ Your visual studio will automatically start up and it's recommended to change the configuration type from "Debug" to "Release" to optimize run time speed.
  Add -h5j before the install command if you want to build the HDF5 container containing FFMPEG compressed stacks.
  
 * 9.It’ll print “Done” when finished. If it fails, there will be an “all_build.txt” file in build_windows-x86_64 directory that shows the compile output.
