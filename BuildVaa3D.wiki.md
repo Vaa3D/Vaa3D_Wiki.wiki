@@ -107,10 +107,10 @@ ln -s ../vaa3d_tools/released_plugins released_plugins_more<br>
 <i>for Windows</i><br><br>
 
 <pre><code>cd vaa3d_tools<br>
-mklink /j  v3d_main ../v3d_external/v3d_main<br>
-mklink /j  bin ../v3d_external/bin<br>
-cd ../v3d_external<br>
-mklink /j  released_plugins_more  ../vaa3d_tools/released_plugins<br>
+mklink /j  v3d_main ..\v3d_external\v3d_main<br>
+mklink /j  bin ..\v3d_external\bin<br>
+cd ..\v3d_external<br>
+mklink /j  released_plugins_more  ..\vaa3d_tools\released_plugins<br>
 </code></pre>
 
 <h3>Build Instructions</h3>
