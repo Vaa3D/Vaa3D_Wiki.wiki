@@ -1,4 +1,4 @@
-<font size='5'> <b>Content</b> </font>
+<font size='5'> <b>Zuoming's annotations are preceded by a bold "Z"</b> </font>
 
 
 # <font color='red'>Build From Source</font>
@@ -16,6 +16,7 @@ http://qt-project.org/downloads
 ---
 
 _Supported Qt versions_<br><br>
+**Z:** Skip this step, each of the install methods has it's own recommended Qt version.
 Note, some of the newer versions of Qt (e.g. Qt 4.8.7 +) might not be compatible with some of operating systems (e.g. Mac 10.10). To avoid these problems, you can download a relatively stable  Qt version, e.g. 4.8.6, from the following link.<br>
 <br>
 <pre><code>https://download.qt.io/archive/qt/<br>
@@ -159,7 +160,7 @@ To build Vaa3D (32bit and 64bit) on Windows 7 (64bit) using MS Visual Studio 200
 <br>
 <ol><li>Open "Visual Studio 2008 Command Prompt" (for 32bit building) window or "Visual Studio 2008 x64 Win64 Command Prompt" (for 64bit building) window from "MS Visual Studio 2008 -> Visual Studio Tools" menu item in Windows Start menu<br>
 </li><li>Make sure you have the correct Qt 32bit or 64bit versions installed, as the "qmake" command below will have an impact of whether x86 or x86_64 (x64) MSVC project files would be generated! (Note: we recommend you use the Qt 4.7.2 binary downloadable from here <a href='https://qt-msvc-installer.googlecode.com/files/qt-win64-opensource-4.7.2-vs2008.exe'>https://qt-msvc-installer.googlecode.com/files/qt-win64-opensource-4.7.2-vs2008.exe</a> as newer versions of Qt for Windows, e.g. 4.8, seemingly has changed the plugin interface which makes our plugins difficult to unload and re-instantiate!)<br>
-</li><li>Make sure you have "boost" library header files in the "v3d_main\common_lib\include" folder. If not, you can copy the "boost" folder into "v3d_main\common_lib\include" after you untar the boost_1_46_0.tar.gz file in the "v3d_main\common_lib\src_packages" folder.<br>
+</li><li>Make sure you have "boost" library header files in the "v3d_main\common_lib\include" folder. If not, you can copy the "boost" folder into "v3d_main\common_lib\include" after you untar the boost_1_46_0.tar.gz file in the "v3d_main\common_lib\src_packages" folder.<br> **Z**: This and the next two steps can be replaced by downloading the include folder at https://www.nitrc.org/forum/message.php?msg_id=11953 and merging it with the existing include folder in common_lib.
 </li><li>Make sure you have libtiff header files in the "v3d_main\common_lib\include" folder. If not, you can extract the all tiff header (.h) files in the "tiff-4.0.2\libtiff" folder after you untar the tiff-4.0.2.tar.gz file in the "v3d_main\common_lib\src_packages" folder.<br>
 </li><li>Make sure you have fftw header file (fftw3.h) in  "v3d_main\common_lib\include" folder. If not, you can copy  the header from "fftw_3.3_header" in the "v3d_main\common_lib\src_packages" folder.  Pugins like istitch relies on fftw library.<br>
 </li><li>Enter "v3d_main\v3d" folder<br>
