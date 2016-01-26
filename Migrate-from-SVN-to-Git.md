@@ -13,7 +13,7 @@ v3d_external
     svn2git https://svn.janelia.org/penglab/projects/vaa3d  --trunk trunk --nobranches --notags
 
 vaa3d_tools 
-    svn2git https://svn.janelia.org/penglab/projects/vaa3d_tools  --verbose
+    svn2git https://svn.janelia.org/penglab/projects/vaa3d_tools  --trunk .  --verbose
 
 
 ## Identified large files  (ref: http://naleid.com/blog/2012/01/17/finding-and-purging-big-files-from-git-history)
