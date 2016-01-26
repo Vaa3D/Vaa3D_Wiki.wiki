@@ -8,7 +8,10 @@ Time to migrate to Git !  Ongoing....
 `svn log https://my-repo.url/svn/ | grep -E '^r[0-9]+' | cut -d '|' -f2 | sort | uniq | xargs -I {} echo '{} = name <email>'`
 
 ## svn2git  (ref: https://github.com/nirvdrum/svn2git#readme)
- svn2git https://svn.janelia.org/penglab/projects/vaa3d/  --trunk trunk --nobranches --notags
+v3d_external
+ svn2git https://svn.janelia.org/penglab/projects/vaa3d  --trunk trunk --nobranches --notags
+vaa3d_tools 
+svn2git https://svn.janelia.org/penglab/projects/vaa3d_tools  --verbose
 
 
 ## Identified large files  (ref: http://naleid.com/blog/2012/01/17/finding-and-purging-big-files-from-git-history)
