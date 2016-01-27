@@ -91,7 +91,7 @@ ln -s ../vaa3d_tools/released_plugins released_plugins_more<br>
 <h3>Build Instructions</h3>
 <hr />
 <pre><code><br>
-build.macx -B -m -j4<br>
+build.macx -j4<br>
 </code></pre>
 
 
