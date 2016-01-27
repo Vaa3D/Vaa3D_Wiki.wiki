@@ -7,7 +7,8 @@ Time to migrate to Git !  Ongoing....
 ## author list mapping
 `svn log https://my-repo.url/svn/ | grep -E '^r[0-9]+' | cut -d '|' -f2 | sort | uniq | xargs -I {} echo '{} = name <email>'`
 
-## svn2git  (ref: https://github.com/nirvdrum/svn2git#readme)
+## svn2git  
+(ref: https://github.com/nirvdrum/svn2git#readme)
 
 v3d_external:
     `svn2git https://svn.janelia.org/penglab/projects/vaa3d  --trunk trunk --nobranches --notags`
@@ -16,12 +17,16 @@ vaa3d_tools:
     `svn2git https://svn.janelia.org/penglab/projects/vaa3d_tools  --trunk .  --verbose`
 
 
-## Identified large files  (ref: http://naleid.com/blog/2012/01/17/finding-and-purging-big-files-from-git-history)
+## Identified large files  
+(ref: http://naleid.com/blog/2012/01/17/finding-and-purging-big-files-from-git-history)
+
 `git rev-list --objects --all | sort -k 2 > allfileshas.txt`
 
 `git gc && git verify-pack -v .git/objects/pack/pack-*.idx | egrep "^\w+ blob\W+[0-9]+ [0-9]+ [0-9]+$" | sort -k 3 -n -r > bigobjects.txt`
 
-`for SHA in `cut -f 1 -d\  < bigobjects.txt`; do echo $(grep $SHA bigobjects.txt) $(grep $SHA allfileshas.txt) | awk '{print $1,$3,$7}' >> bigtosmall.txt done;`
+`for SHA in `cut -f 1 -d\  < bigobjects.txt`; do`
+`echo $(grep $SHA bigobjects.txt) $(grep $SHA allfileshas.txt) | awk '{print $1,$3,$7}' >> bigtosmall.txt`
+`done;`
 
 247df80a278db0cdc7cabc6b885b0e2f30587bac 186494271 v3d_main/common_lib/src_packages/InsightToolkit-4.0.0.tar.gz
 af4789782604eb68b81d556718062542bfa47f68 81884985 v3d_main/common_lib/src_packages/opencv-2.4.5.tar.gz
