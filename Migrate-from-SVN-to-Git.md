@@ -91,3 +91,6 @@ remove:
 `git filter-branch -f --prune-empty --index-filter 'git rm -rf --cached --ignore-unmatch bigneuron_ported/zhihao/VaaPortTest.sdf' --tag-name-filter cat -- --all`
 
 `git filter-branch -f --prune-empty --index-filter 'git rm -rf --cached --ignore-unmatch hackathon/ting_neutube/neutube.zip ' --tag-name-filter cat -- --all`
+
+`git filter-branch -f --prune-empty --index-filter 'git rm -rf --cached --ignore-unmatch `
+`bigneuron_ported/AmosSironi_PrzemyslawGlowacki/sep_conv2/filters/cropped_N2_scaled_radial_gt.nrrd' --tag-name-filter cat -- --all`
