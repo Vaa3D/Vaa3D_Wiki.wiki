@@ -70,5 +70,20 @@ remove:
 `git filter-branch -f --prune-empty --index-filter 'git rm -rf --cached --ignore-unmatch `
 `hackathon/ITK-V3D-Plugins/InsightToolkit-4.1.0.tar.gz' --tag-name-filter cat -- --all`
 
+`git filter-branch -f --prune-empty --index-filter 'git rm -rf --cached --ignore-unmatch `
+`hackathon/zhi/snake_tracing/VXL.zip' --tag-name-filter cat -- --all`
 
+`git filter-branch -f --prune-empty --index-filter 'git rm -rf --cached --ignore-unmatch `
+`hackathon/zhi/snake_tracing/ITK4.3.2.zip' --tag-name-filter cat -- --all`
 
+`git filter-branch -f --prune-empty --index-filter 'git rm -rf --cached --ignore-unmatch `
+`hackathon/ting_neutube/NeuTu.zip' --tag-name-filter cat -- --all`
+
+`git filter-branch -f --prune-empty --index-filter 'git rm -rf --cached --ignore-unmatch `
+`bigneuron_ported/siqi/stalker_matlab/scripts/modelcache.mat' --tag-name-filter cat -- --all`
+
+`git filter-branch -f --prune-empty --index-filter 'git rm -rf --cached --ignore-unmatch `
+`bigneuron_ported/AmosSironi_PrzemyslawGlowacki/sep_conv/filters/cropped_N2_scaled_radial_gt.nrrd' --tag-name-filter cat -- --all`
+
+`git filter-branch -f --prune-empty --index-filter 'git rm -rf --cached --ignore-unmatch `
+`bigneuron_ported/pengyu_zhihao/3DTrace_Binary/Windows/VSproject/VaaPortTest.sdf' --tag-name-filter cat -- --all`
