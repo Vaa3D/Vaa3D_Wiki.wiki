@@ -16,9 +16,9 @@ v3d_external:
 
 vaa3d_tools:
 
-    `svn2git https://svn.janelia.org/penglab/projects/vaa3d_tools  --trunk .   --authors authors.txt --verbose`
+    `svn2git https://svn.janelia.org/penglab/projects/vaa3d_tools  --trunk .  --nobranches --notags --authors authors.txt --verbose`
 
-
+ 
 ## Identified large files  
 (ref: http://naleid.com/blog/2012/01/17/finding-and-purging-big-files-from-git-history)
 
@@ -28,7 +28,7 @@ vaa3d_tools:
 
 `for SHA in `cut -f 1 -d\  < bigobjects.txt`; do echo $(grep $SHA bigobjects.txt) $(grep $SHA allfileshas.txt) | awk '{print $1,$3,$7}' >> bigtosmall.txt; done;`
 
-#v3d_external big files:
+#v3d_external big files (1G total before purging):
 247df80a278db0cdc7cabc6b885b0e2f30587bac 186494271 v3d_main/common_lib/src_packages/InsightToolkit-4.0.0.tar.gz
 af4789782604eb68b81d556718062542bfa47f68 81884985 v3d_main/common_lib/src_packages/opencv-2.4.5.tar.gz
 628d8bce22160146777e61e35464cab01cc837a5 73472080 v3d_main/common_lib/src_packages/boost_1_57_0.tar.gz
@@ -56,7 +56,7 @@ Remove them from history:
 Alternative (ref: http://blog.jessitron.com/2013/08/finding-and-removing-large-files-in-git.html )
 
 
-# vaa3d_tools  bigfiles:
+# vaa3d_tools  bigfiles (3.4G before purging):
 59ba2953f1ec71429bc731cf79af50573d8baeb8 203491002 hackathon/ITK-V3D-Plugins/InsightToolkit-4.1.0.tar.gz
 584b812b6ed1d0c9415b61839f3a9b5f234b1e82 159328604 hackathon/zhi/snake_tracing/VXL.zip
 795fb8c7c36057294200631854e2a207f57f0654 118458923 hackathon/zhi/snake_tracing/ITK4.3.2.zip
