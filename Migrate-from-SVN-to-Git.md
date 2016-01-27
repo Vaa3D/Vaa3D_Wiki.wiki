@@ -87,3 +87,5 @@ remove:
 
 `git filter-branch -f --prune-empty --index-filter 'git rm -rf --cached --ignore-unmatch `
 `bigneuron_ported/pengyu_zhihao/3DTrace_Binary/Windows/VSproject/VaaPortTest.sdf' --tag-name-filter cat -- --all`
+
+git filter-branch -f --prune-empty --index-filter 'git rm -rf --cached --ignore-unmatch bigneuron_ported/zhihao/VaaPortTest.sdf' --tag-name-filter cat -- --all
