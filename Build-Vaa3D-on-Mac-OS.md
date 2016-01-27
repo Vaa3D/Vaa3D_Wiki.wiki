@@ -98,4 +98,4 @@ build.macx -B -m -j4<br>
 
 The last few lines create symbolic links for necessary header files and output plugins.<br>
 <br>
-You may replace the "-j4" using "-j8", "-j2", or "-j16", depending on how many CPU cores your have on your machine. Note that the "make" command on some systems (e.g. Ubuntu) may not recognize the "-j" parameter. In such as case, you can just run "build.linux" without that parameter.<br>
+You may replace the "-j4" using "-j8", "-j2", or "-j16", depending on how many CPU cores your have on your machine. Note that the "make" command on some systems (e.g. Ubuntu) may not recognize the "-j" parameter. In such as case, you can just run "build.macx" without that parameter.<br>
