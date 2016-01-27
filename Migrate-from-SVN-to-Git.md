@@ -19,7 +19,7 @@ vaa3d_tools:
     `svn2git https://svn.janelia.org/penglab/projects/vaa3d_tools  --trunk .  --nobranches --notags --authors authors.txt --verbose`
 
  
-## Identified large files  
+## Identified large files  (github does not like big filles that are >50MB)
 (ref: http://naleid.com/blog/2012/01/17/finding-and-purging-big-files-from-git-history)
 
 `git rev-list --objects --all | sort -k 2 > allfileshas.txt`
