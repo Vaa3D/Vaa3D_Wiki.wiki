@@ -21,7 +21,8 @@ Similar to `svn up`, you can do :
 
 `git pull`
 
-If you have local commits that are older than the upstream master branch commits, it's better to use:
+If you have local commits that are older than the upstream master branch commits, to avoid merge commits, 
+it's better to use:
 
 `git pull --rebase`
 
