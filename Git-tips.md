@@ -2,12 +2,12 @@
 
 ## SSH Access
 
-Once you have the push access, make sure your remote origin is set up accordingly so that
-you don't have to enter password every time when you check in your code.
+Once you have the developer push access, make sure your remote origin is set up accordingly so that
+you don't have to enter password every time when you check in your code:
 
 [https://help.github.com/articles/generating-an-ssh-key/](https://help.github.com/articles/generating-an-ssh-key/)
 
-Do `git remote -v`, you should see the following (instead of the https url):
+If you do `git remote -v`, you should see the following (instead of the https url):
 
 `git@github.com:Vaa3D/vaa3d_tools.git`
 
