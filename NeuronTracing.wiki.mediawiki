@@ -1,1 +1,0 @@
-See information at "How to trace, visualize, measure, and compare neurons?"
