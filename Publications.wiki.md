@@ -5,7 +5,7 @@
   1. Hanchuan Peng, et al. (2014) "Virtual finger boosts three-dimensional imaging and microsurgery as well as terabyte volume image visualization and analysis," _**Nature Communications**_, 5: 4342. [PDF](http://www.nature.com/ncomms/2014/140711/ncomms5342/full/ncomms5342.html)    <u>(<i>The third major Vaa3D paper; introduces Virtual Finger functions and applications of Vaa3D for a wide range of applications</i>)</u>
   1. Alessandro Bria, Giulio Iannello, Onofri, Hanchuan Peng, et al. (2016) "TeraFly: real-time 3D visualization and 3D annotation of terabytes of multidimensional volumetric images," _**Nature Methods**_ (in press)   <u>(<i>The TeraFly engine for very large scale image visualization and annotation</i>)</u>
 
-A few other publications that use Vaa3D:
+# <font color='red'>A few other publications that use Vaa3D</font>
 
   1. Hanchuan Peng, Phuong Chung, Fuhui Long, Lei Qu, Arnim Jenett, Andrew Seeds, Eugene Myers, and Julie Simpson (2011) "BrainAligner: 3D registration atlases of Drosophila brains," _**Nature Methods**_, 8(6): 493-498. [PDF](http://home.penglab.com/papersall/docpdf/2011_NM_brainaligner.pdf)    <u>(<i>Introduce the Vaa3D-AtlasViewer for very large set of 3D registered/aligned images</i>)</u>
   1. Lei Qu, Fuhui Long, Xiao Liu, Stuart Kim, Gene Myers, and Hanchuan Peng (2011) ""Simultaneous recognition and segmentation of cells: application in C. elegans," _**Bioinformatics**_, 27(20): 2895-2902, 2011. [PDF](http://bioinformatics.oxfordjournals.org/content/27/20/2895.full)    <u>(<i>Vaa3D plugin on the simultaneous segmentation of recognition of cells</i>)</u>
