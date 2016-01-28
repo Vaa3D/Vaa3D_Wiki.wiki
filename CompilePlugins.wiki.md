@@ -96,9 +96,5 @@ If you follow the above instructions but cannot see the full drop-down menu-list
 
 
 ## <font color='blue'> CMake</font>
-
 If you are using CMake, the compilation will be more sophisticated to explain. You can check out the open-source Vaa3D-ITK project source code and follow the instruction in the respective README file. You may directly contact us if you are interested in this topic.
 
-## <font color='blue'> Use qmake for Vaa3D-ITK plugins</font>
-
-Usually, ITK code can be (and should be) compiled using CMake. However, as qmake is indeed a very good system to organize project files (and to many people, qmake pro files are more readable), there is a need to build ITK code using qmake, followed by make. This can be done for some Vaa3D-ITK plugins. Further detail is to be released.
