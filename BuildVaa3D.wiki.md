@@ -131,8 +131,8 @@ Note that for some Linux systems, such as CentOS, the standard OpenGL and GLUT l
 yum install mesa-libGL-devel mesa-libGLU-devel<br>
 </code></pre>
 
-On a fresh Linux (e.g. CentOS) system, you may not even have svn, g++, Xext, etc. You can install them via the following commands:<br>
-<pre><code>sudo yum install svn<br>
+On a fresh Linux (e.g. CentOS) system, you may not even have git, g++, Xext, etc. You can install them via the following commands:<br>
+<pre><code>sudo yum install git<br>
 sudo yum install gcc-c++<br>
 sudo yum install libXext-devel.x86_64<br>
 sudo yum install libXrender-devel.x86_64<br>
@@ -147,8 +147,8 @@ sudo yum whatprovides xext<br>
 <hr />
 <i>for Windows</i><br><br>
 
-<ol>Check out Vaa3D src from<br>
-</ol><blockquote><a href='https://svn.janelia.org/penglab/projects/vaa3d/trunk'>https://svn.janelia.org/penglab/projects/vaa3d/trunk</a></blockquote>
+<ol>Check out Vaa3D source code from github<br>
+</ol><blockquote><a href='https://github.com/Vaa3D/v3d_external.git'>https://github.com/Vaa3D/v3d_external.git</a></blockquote>
 
 
 To build Vaa3D (32bit and 64bit) on Windows 7 (64bit) using MS Visual Studio 2008 / Visual C++ Express / etc, please follow the instructions below:<br>
@@ -180,15 +180,14 @@ If you are using Visual Studio 2010, then you may need to rebuild Qt before you 
 
 The following procedure has been working well for us on Mac.  (For Windows builds, use the cmake build system, described in the next section, below).<br>
 <br>
-<ol><li>Checkout code from SVN Branch Location</li></ol>
+<ol><li>Checkout code from GITHUB Branch Location</li></ol>
 
-<pre><code>    https://svn.janelia.org/penglab/projects/vaa3d/trunk<br>
+<pre><code>    https://github.com/Vaa3D/v3d_external.git<br>
 </code></pre>
 
 <ol><li>Start Qt Creator<br>
 </li><li>File -> New File Or Project -> Other Project -> Import Existing Project<br>
 </li><li>Name the project (for the files) and choose the development dir<br>
-</li><li>Set Add to SVN? to "None"<br>
 </li><li>In Qt Creator, on left select Projects and Remove "make all"<br>
 </li><li>Add build step: Command is "./build.macx", Command args are "-m -j4" (some of this comes from the README file of the project)</li></ol>
 
@@ -209,7 +208,7 @@ In addition to the shell script/qmake based build system described above, there 
 
 <ol><li>Install Visual Studio 2010 Professional.  You need the "Professional" version to be able to build 64-bit binaries.  NeuronAnnotator needs to be built in 64-bit mode.<br>
 </li><li>Install CMake. CMake is the meta build system we use for Vaa3D.  Instead of using qmake.<br>
-</li><li>Install TortoiseSVN.  TortoiseSVN is a convenient graphical subversion source control client for Windows.<br>
+</li><li>Install git.  You can search for a convenient graphical git source control client for Windows.<br>
 </li><li>Install 7zip.  7zip is a great free tool for unpacking zip, gz, and tar files on Windows.<br>
 </li><li>Install NSIS.  NSIS is a free Windows installer maker.  Building the PACKAGE target in our Visual Studio project will create an NSIS Vaa3D installer.<br>
 </li><li>Install Perl.  Make sure perl is on your PATH.  I like to use Path Editor to manipulate the Windows path.  Perl is needed for the Qt build from source process.<br>
@@ -228,8 +227,8 @@ In addition to the shell script/qmake based build system described above, there 
 
 <h3>Process for building Vaa3D using CMake</h3>
 
-<ol><li>Check out Vaa3D source code from the subversion repository, using TortoiseSVN.  URL:<br>
-<pre><code>https://svn.janelia.org/penglab/projects/vaa3d/trunk<br>
+<ol><li>Check out Vaa3D source code from the github repository.  URL:<br>
+<pre><code>https://github.com/Vaa3D/v3d_external.git<br>
 </code></pre>
 </li><li>(Windows) Inside the Vaa3D v3d_main/common_lib/src_packages/ folder,<br>
 <ul><li>unpack boost_1_46_0.tar.gz to create the folder boost_1_46_0/ (using 7zip).<br>
