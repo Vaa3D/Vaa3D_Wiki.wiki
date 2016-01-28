@@ -38,11 +38,11 @@ vaa3d_msvc.exe /h /x <plugin_name> (Windows)
 
 ## <font color='blue'>Where to find Vaa3D plugins' source code? How to batch-compile these plugins?</font>
 
-If you check out Vaa3D source code, you can find the plugins source code in the “released\_plugins” folders. Since Vaa3D has been used in several different projects, and different contributors may have different licenses, currently the "standard released plugins" are arranged into two different SVN repositories, but can be batch-complied together following the instructions below. Assuming you are using Linux or Mac, and use the command version of svn (if you are using Windows, or other SVN clients, it is easy to figure the alternatives by yourself!)
+If you check out Vaa3D source code, you can find the plugins source code in the “released\_plugins” folders. Since Vaa3D has been used in several different projects, and different contributors may have different licenses, currently the "standard released plugins" are arranged into two different code repositories, but can be batch-complied together following the instructions below. Assuming you are using Linux or Mac, and use the command version of git (if you are using Windows, or other git clients, it is easy to figure the alternatives by yourself!)
 
 ```
-svn co https://svn.janelia.org/penglab/projects/vaa3d/trunk v3d_external
-svn co https://svn.janelia.org/penglab/projects/vaa3d_tools vaa3d_tools
+git clone https://github.com/Vaa3D/v3d_external.git
+git clone https://github.com/Vaa3D/vaa3d_tools.git
 ```
 for Unix (Mac OS and Linux)
 ```
@@ -73,10 +73,10 @@ Many plugins have been developed by various parties. Some of them can be checked
 
 ### <font color='purple'>Vaa3D-ITK plugins</font>
 
-  * More than 100 ITK filters of more than 10 major categories of image analysis functions (e.g. registration, segmentation, etc) were converted to Vaa3D plugins. This project was started in a Vaa3D-ITK hackathon (June 1-4, 2010) participated by Luis Ibaniz, Yang Yu, Lei Qu, and Hanchuan Peng, and later refined by Ping Yu and Yun Li. The project is a continuing effort to develop a useful open-source library based on ITK and Vaa3D; the source code can be checked-out as follows and can be built using both ITK 3.2 and 4.0.
+  * More than 100 ITK filters of more than 10 major categories of image analysis functions (e.g. registration, segmentation, etc) were converted to Vaa3D plugins. This project was started in a Vaa3D-ITK hackathon (June 1-4, 2010) participated by Luis Ibaniz, Yang Yu, Lei Qu, and Hanchuan Peng, and later refined by Ping Yu. The project is a continuing effort to develop a useful open-source library based on ITK and Vaa3D; the source code can be checked-out as follows and can be built using both ITK 3.2 and 4.0. After you check out the code from the following site, the source code of these plugins can be found from "hackathon/2010/ITK-V3D-Plugins" sub-folder.
 
 ```
-svn co https://svn.janelia.org/penglab/projects/vaa3d_tools/hackathon/2010/ITK-V3D-Plugins
+git clone https://github.com/Vaa3D/vaa3d_tools.git/
 ```
 
   * Another more than 100 ITK example programs were converted to Vaa3D plugins primarily by Hang Xiao. The code is yet to be released.
@@ -85,16 +85,16 @@ svn co https://svn.janelia.org/penglab/projects/vaa3d_tools/hackathon/2010/ITK-V
 
 [LOCI Bioformats](http://loci.wisc.edu/software/bio-formats) is a useful Java-based library to load many image formats. Vaa3D has two plugins to invoke Bioformats library.
 
-  * Simple bioformats binding. A plugin implemented by Yang Yu, Yinan Wan, et al to invoke the Java library using a system call to convert an image file to a temporary TIFF file, and then load the TIFF file into computer memory. This plugin is provided as a "standard" released plugin when you build Vaa3D. The source code can be checked out at
+  * Simple bioformats binding. A plugin implemented by Yang Yu, Yinan Wan, et al to invoke the Java library using a system call to convert an image file to a temporary TIFF file, and then load the TIFF file into computer memory. This plugin is provided as a "standard" released plugin when you build Vaa3D. The source code can be found in the subfolder checked out at
 
 ```
-svn co https://svn.janelia.org/penglab/projects/vaa3d_tools/released_plugins/v3d_plugins/bioformatio_simple_bind
+released_plugins/v3d_plugins/bioformatio_simple_bind
 ```
 
-  * Calling Bioformats in memory directly via JNI. This was primarily implemented by Yang Yu. But it may take some efforts to build for different operating systems. This is obsolete at this moment; interested people are encouraged to refine it and contribute back. The source code can be checked out at
+  * Calling Bioformats in memory directly via JNI. This was primarily implemented by Yang Yu. But it may take some efforts to build for different operating systems. This is obsolete at this moment; interested people are encouraged to refine it and contribute back. The source code can be found at subfolder
 
 ```
-svn co https://svn.janelia.org/penglab/projects/vaa3d_tools/released_plugins/special_v3d_plugins/bioformat
+released_plugins/special_v3d_plugins/bioformat
 ```
 
 # <font color='red'>How to run plugins?</font>
