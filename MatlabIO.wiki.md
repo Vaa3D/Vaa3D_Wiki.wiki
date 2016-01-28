@@ -7,10 +7,10 @@ This Matlab toolbox is for reading/writing basic Vaa3D data file formats (image 
 
 # <font color='red'>Get the Toolbox</font>
 
-The toolbox is available as a sub-folder after you check out Vaa3D's source code. You can also directly check it out from SVN
+The toolbox is available as a sub-folder after you check out Vaa3D's source code. You can also directly check it out from the subfolder
 
 ```
-svn co https://svn.janelia.org/penglab/projects/vaa3d/trunk/matlab_io_basicdatatype vaa3d_matlab_io
+matlab_io_basicdatatype 
 ```
 
 # <font color='red'>What Are Included</font>
