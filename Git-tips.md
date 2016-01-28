@@ -31,10 +31,22 @@ Similar to 'svn ci -m ', you can do:
  
 `git commit`
 
-You need to push your local commits to the public repo, you can do :
+It should  pop up a page (default usually is vim for mac and linx) for you to enter the commit message.
+The header should be a one-liner description, and you could write detailed descriptions starting a separate line
+to explain the changes if you will. 
+
+Then, after reviewing your commit msg using :
+
+`git log`
+
+You need to push your local commits to the public repo by :
 
 `git push`
 
+It's easy to see a specific commit changes by:
+
+`git show <SHA commit ID> `
 
 
-For more git tips, please check : [https://www.atlassian.com/git/tutorials/](https://www.atlassian.com/git/tutorials/)
+
+### For more git tips, please check : [https://www.atlassian.com/git/tutorials/](https://www.atlassian.com/git/tutorials/)
