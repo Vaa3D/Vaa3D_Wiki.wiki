@@ -9,7 +9,7 @@
 
 **[Testing Data](TestData.wiki)**
 
-**[Neuron Tracing](NeuronTracing.wiki)**
+**[Neuron Tracing](Vaa3DNeuron1.wiki)**
 
 **[Vaa3d Plugins](Vaa3DPlugins.wiki)**
 
