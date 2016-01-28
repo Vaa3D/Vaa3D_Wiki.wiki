@@ -16,7 +16,9 @@
 **[Plugin List](PluginList.wiki)**
 
 # For Developers
-**[Build Vaa3d](BuildVaa3d.wiki)**
+**[Build Vaa3D on Linux(Ubuntu,CentOS,etc.)](Build-Vaa3D-on-Linux-(Ubuntu,-CentOS,-etc.).wiki)**
+
+**[Build Vaa3d On Mac](Build-Vaa3D-on-Mac-OS.wiki)**
 
 **[Git tips](Git-tips.wiki)**
 
