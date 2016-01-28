@@ -77,13 +77,13 @@ Ensure that if you have a 32bit system, you will need the 32bit installer; if yo
 
 <h2><font color='blue'>Download Source Code and Build  </font></h2>
 
-You need to check out source code from two  SVN code repositories, one for main Vaa3D code and one for some released plugins. You can following the instructions for both Vaa3D program and its default plugins.<br>
+You need to check out source code from github code repositories, one for main Vaa3D code and one for some released plugins. You can following the instructions for both Vaa3D program and its default plugins.<br>
 <br>
-First, make sure you have <a href='http://en.wikipedia.org/wiki/Apache_Subversion'>SVN</a> installed.<br>
+First, make sure you have <a href='https://en.wikipedia.org/wiki/Git_%28software%29'>GIT</a> installed.<br>
 <br>
 <h3>Vaa3D Source Download</h3>
-<pre><code>svn co https://svn.janelia.org/penglab/projects/vaa3d/trunk v3d_external<br>
-svn co https://svn.janelia.org/penglab/projects/vaa3d_tools vaa3d_tools<br>
+<pre><code>git clone https://github.com/Vaa3D/v3d_external.git<br>
+git clone https://github.com/Vaa3D/vaa3d_tools.git<br>
 </code></pre>
 
 
