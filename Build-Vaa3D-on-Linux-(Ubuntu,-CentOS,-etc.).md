@@ -13,19 +13,15 @@ http://qt-project.org/downloads
 ---
 
 _Supported Qt versions_<br><br>
-Note, some of the newer versions of Qt (e.g. Qt 4.8.7 +) might not be compatible with some of operating systems (e.g. Mac 10.10). To avoid these problems, you can download a relatively stable  Qt version, e.g. 4.8.6, from the following link.<br>
+Note, some of the newer versions of Qt (e.g. Qt 4.8.7 +) might not be compatible with some of operating systems . To avoid these problems, you can download a relatively stable  Qt version, e.g. 4.8.6, from the following link.<br>
 <br>
 <pre><code>https://download.qt.io/archive/qt/<br>
 </code></pre>
 
-In case you cannot compile the required Qt library with the latest Command Line Tools (XCode 6.0 or higher), you can grab a pre-compiled binary library, which has been tested for most common OS platforms using the  qmake and shell script (when building using CMake, qt 4.7.1 may not work with some of the default c++ compilers, for example Mac OS X 10.9.5 and its LLVM 3.5) ,  as follows:<br>
-<br>
-<hr />
 
-
-1.  Download the precompiled Qt 4.7.1 library from <a '>this</a> link<br>
+1.  Download the precompiled Qt 4.7.3 library from <a '>this</a> [link](https://drive.google.com/open?id=0B-tCY4Yc_WZTZngzMld0TlZwUlU)<br>
 <br>
-2. Unpack it to <code>/usr/local/Trolltech</code> such that your qmake path is <code>/usr/local/Trolltech/Qt-4.7.1/bin/qmake</code>.<br>
+2. Unpack it to <code>/usr/local/Trolltech</code> such that your qmake path is <code>/usr/local/Trolltech/Qt-4.7.3/bin/qmake</code>.<br>
 <br>
 3. Permanently add your qmake path to the system path:<br>
 <ul><li>open the Terminal and go to your <code>home</code> directory<br>
@@ -33,30 +29,30 @@ In case you cannot compile the required Qt library with the latest Command Line 
 <pre><code>  nano .bash_profile<br>
 </code></pre>
 </li><li>add the line<br>
-<pre><code>  export PATH="/usr/local/Trolltech/Qt-4.7.1/bin:$PATH"<br>
+<pre><code>  export PATH="/usr/local/Trolltech/Qt-4.7.3/bin:$PATH"<br>
 </code></pre>
-</li></ul><blockquote>which declares the new location <code>/usr/local/Trolltech/Qt-4.7.1/bin</code> as well as the original path declared as <code>$PATH</code>.<br>
+</li></ul><blockquote>which declares the new location <code>/usr/local/Trolltech/Qt-4.7.3/bin</code> as well as the original path declared as <code>$PATH</code>.<br>
 </blockquote><ul><li>save the file in <code>nano</code> by clicking <code>control+o</code> and confirming the name of the file is <code>.bash_profile</code> by hitting return. And the <code>control+x</code> to exit <code>nano</code>
 </li><li>relaunch the Terminal and check that your <code>qmake</code> works by typing<br>
 <pre><code>  qmake --version<br>
 </code></pre>
 </li></ul><blockquote>which should produce<br>
 <pre><code> QMake version 2.01a<br>
- Using Qt version 4.7.1 in /usr/local/Trolltech/Qt-4.7.1/lib<br>
+ Using Qt version 4.7.3 in /usr/local/Trolltech/Qt-4.7.3/lib<br>
 </code></pre></blockquote>
 
 
 
 <b>Note</b>:<br>
 <br>
-For those who have installed Qtlib using Qt Installer directly, and at the same time also have other Qt versions installed, the computer might be messed up in a way it might not be clear which Qt library would be linked during building.  To resolve the issue, one can revise the  corresponding building script (build.macx for Mac and build.linux for Linux) by adding the following statements at the beginning (let's use Qt 4.7.1 as an example)<br>
+For those who have installed Qtlib using Qt Installer directly, and at the same time also have other Qt versions installed, the computer might be messed up in a way it might not be clear which Qt library would be linked during building.  To resolve the issue, one can revise the  corresponding building script (build.macx for Mac and build.linux for Linux) by adding the following statements at the beginning (let's use Qt 4.7.3 as an example)<br>
 <br>
-<pre><code>QT4=&lt;QT_4.7.1_PATH&gt;<br>
+<pre><code>QT4=&lt;QT_4.7.3_PATH&gt;<br>
 PATH=$QT4/bin:$PATH<br>
 QMAKESPEC=$QT4/mkspecs/&lt;spec&gt;<br>
 </code></pre>
 
-Here <QT_4.7.1_PATH> is the placeholder for the directory where Qt 4.7.1 is installed and <code>&lt;spec</code>> is the placeholder for specification. For example, <code>&lt;spec</code>> can be macx-g++ for Mac OS and linux-g++ for Linux, depending on what C++ complier you want to use.<br>
+Here <QT_4.7.3_PATH> is the placeholder for the directory where Qt 4.7.3 is installed and <code>&lt;spec</code>> is the placeholder for specification. For example, <code>&lt;spec</code>> can be macx-g++ for Mac OS and linux-g++ for Linux, depending on what C++ complier you want to use.<br>
 <br>
 <br>
 <br>
@@ -128,7 +124,7 @@ But before you run "./bin/vaa3d" executable, please make sure you set the LD_LIB
 `export LD_LIBRARY_PATH= <your/local/patt/to/v3d_external>/v3d_main/common_lib/lib/`
 
 Otherwise you might see the following error:
-
+`v3d_external/bin/vaa3d: error while loading shared libraries: libtiff.so.5: cannot open shared object file: No such file or directory`
 You can put this line to your .bashrc file to avoid typing when opening a new terminal.
 
 <hr />
