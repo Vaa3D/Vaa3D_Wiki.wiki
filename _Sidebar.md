@@ -18,6 +18,8 @@
 # For Developers
 **[Build Vaa3d](BuildVaa3d.wiki)**
 
+**[Git tips](Git-tips.wiki)**
+
 **[Compile Plugins](CompilePlugins.wiki)**
 
 **[Plugin APIs](PluginAPI.wiki)**
