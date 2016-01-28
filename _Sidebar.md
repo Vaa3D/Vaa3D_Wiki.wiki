@@ -16,11 +16,11 @@
 **[Plugin List](PluginList.wiki)**
 
 # For Developers
-**[Build Vaa3D on Linux(Ubuntu,CentOS,etc.)](Build-Vaa3D-on-Linux-(Ubuntu,-CentOS,-etc.).wiki)**
+**[Build Vaa3D on Linux(Ubuntu,CentOS,etc.)](Build-Vaa3D-on-Linux-(Ubuntu,-CentOS,-etc.))**
 
-**[Build Vaa3d On Mac](Build-Vaa3D-on-Mac-OS.wiki)**
+**[Build Vaa3d On Mac](Build-Vaa3D-on-Mac-OS)**
 
-**[Git tips](Git-tips.wiki)**
+**[Git tips](Git-tips)**
 
 **[Compile Plugins](CompilePlugins.wiki)**
 
