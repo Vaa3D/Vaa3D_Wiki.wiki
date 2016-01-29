@@ -91,10 +91,11 @@ ln -s ../vaa3d_tools/released_plugins released_plugins_more<br>
 <h3>Build Instructions</h3>
 <hr />
 <pre><code><br>
-build.macx -j4<br>
+# for 64 bit builds, use -m 
+build.macx -m -j4  <-B> <br>
+# for 32 bit builds, use -n 
+build.macx -n -j4  <-B> <br>
 </code></pre>
-
-
 
 The last few lines create symbolic links for necessary header files and output plugins.<br>
 <br>
