@@ -9,9 +9,10 @@ you don't have to enter password every time when you check in your code:
 
 If you do `git remote -v`, you should see the following (instead of the https url):
 
-`git@github.com:Vaa3D/vaa3d_tools.git`
 
 `git@github.com:Vaa3D/v3d_external.git`
+
+`git@github.com:Vaa3D/vaa3d_tools.git`
 
 
 ## Daily workflow
