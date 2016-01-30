@@ -3,7 +3,7 @@
 
 # <font color='red'>How to trace, visualize, measure, and compare neurons?</font>
 
-There are several ways in the Vaa3D-Neuron module to trace, visualize, and measure the morphology of the 3D structure of a neuron. There are also some built-in functions for comparing various neurons or geometrically transform them.
+There are several ways in the Vaa3D-Neuron module to trace, visualize, and measure the morphology of the 3D structure of a neuron. There are also some built-in functions for comparing various neurons or geometrically transform them. Note, in addition to the information shown below, recently the BigNeuron project (http://bigneuron.org) has used Vaa3D as the platform to develop a whole range of neuron tracing and utility functions. Please check BigNeuron project's GitHub page for more information (https://github.com/BigNeuron). 
 
 ## Vaa3D-Neuron 1.0
 
