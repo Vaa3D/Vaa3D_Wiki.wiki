@@ -1,9 +1,6 @@
 <font size='5'> <b>Content</b> </font>
 
-
-
 # Test Data
-https://github.com/Vaa3D/Vaa3D_Data/releases/download/data_v1.0/2189201.CNG.swc
 
   * [3D image of an adult fruit fly brain - 3D tif format](https://github.com/Vaa3D/Vaa3D_Data/releases/download/data_v1.0/tt2.tif.zip) (need to be unzipped first on Windows, and can be directly opened for Mac and Linux)
   * [3D image stack of late embryonic fruit fly nervous system - 3D tif format](https://github.com/Vaa3D/Vaa3D_Data/releases/download/data_v1.0/ex_Repo_hb9_eve.tif)
