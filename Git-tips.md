@@ -50,6 +50,9 @@ It's easy to see a specific commit changes by:
 
 `git show <SHA commit ID> `
 
+Some helpful tools for visualizing branch status, identifying merge conflicts, etc are available from the command line with most git installs:
+ `gitk`  shows the repo history, diffs, branches and merges
+ `git gui` is a simple interface for the basic operations 
 
 
-### For more git tips, please check : [https://www.atlassian.com/git/tutorials/](https://www.atlassian.com/git/tutorials/)
+### For more git tips, please check : [https://www.atlassian.com/git/tutorials/](https://www.atlassian.com/git/tutorials/) and [http://rogerdudler.github.io/git-guide/](git- the simple guide)
