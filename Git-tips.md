@@ -55,4 +55,4 @@ Some helpful tools for visualizing branch status, identifying merge conflicts, e
  `git gui` is a simple interface for the basic operations 
 
 
-### For more git tips, please check : [https://www.atlassian.com/git/tutorials/](https://www.atlassian.com/git/tutorials/) and [http://rogerdudler.github.io/git-guide/](git- the simple guide)
+### For more git tips, please check : [https://www.atlassian.com/git/tutorials/](https://www.atlassian.com/git/tutorials/) and [git- the simple guide](http://rogerdudler.github.io/git-guide/)
