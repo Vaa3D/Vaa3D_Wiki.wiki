@@ -1,3 +1,5 @@
+NEEDS TO BE UPDATED
+
 Here are the step-by-step instructions (thanks to Mark):
 
 * 1.CMake needs to be installed and in your path ( anything in the 3.x series should work. 2.9.x should but wasn’t tested)
