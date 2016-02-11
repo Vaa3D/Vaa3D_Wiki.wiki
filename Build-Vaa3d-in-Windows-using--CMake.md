@@ -1,4 +1,4 @@
-NEEDS TO BE UPDATED
+# This page NEEDS TO BE Tested and UPDATED
 
 Here are the step-by-step instructions (thanks to Mark):
 
