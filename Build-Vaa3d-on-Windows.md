@@ -1,10 +1,27 @@
 <hr />
-<i>for Windows</i><br><br>
+<h2><font color='blue'>Download Source Code </font></h2>
 
-<ol>Check out Vaa3D source code from github<br>
-</ol><blockquote><a href='https://github.com/Vaa3D/v3d_external.git'>https://github.com/Vaa3D/v3d_external.git</a></blockquote>
+You need to check out source code from github code repositories, one for main Vaa3D code and one for some released plugins. You can following the instructions for both Vaa3D program and its default plugins.<br>
+<br>
+First, make sure you have <a href='https://en.wikipedia.org/wiki/Git_%28software%29'>GIT</a> installed.<br>
+<br>
+<pre><code>git clone https://github.com/Vaa3D/v3d_external.git<br>
+git clone https://github.com/Vaa3D/vaa3d_tools.git<br>
+</code></pre>
 
 
+<h3>Setup Symbolic Directory links for Building Plugins</h3>
+The vaa3d_tools contains the majority of the plugins. The plugin sources are separated from the trunk, so in order to build the plugins in vaa3d_tools into the main program using QMake (If you are using CMake, you don't need to set up the folder cross linkes, you could configure the install directories during CMake configuration time. However, many of the existing plugins can only be built with QMake right now.) The following folder setting needs to be done:<br>
+
+
+<pre><code>cd vaa3d_tools<br>
+mklink /j  v3d_main ..\v3d_external\v3d_main<br>
+mklink /j  bin ..\v3d_external\bin<br>
+cd ..\v3d_external<br>
+mklink /j  released_plugins_more  ..\vaa3d_tools\released_plugins<br>
+</code></pre>
+
+<h3>Build</h3>
 To build Vaa3D (32bit and 64bit) on Windows 7 (64bit) using MS Visual Studio 2008 / Visual C++ Express / etc, please follow the instructions below:<br>
 <br>
 <br>
@@ -44,4 +61,3 @@ The following procedure has been working well for us on Mac.  (For Windows build
 </li><li>Name the project (for the files) and choose the development dir<br>
 </li><li>In Qt Creator, on left select Projects and Remove "make all"<br>
 </li><li>Add build step: Command is "./build.macx", Command args are "-m -j4" (some of this comes from the README file of the project)</li></ol>
-
