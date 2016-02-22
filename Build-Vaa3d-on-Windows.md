@@ -24,31 +24,30 @@ mklink /j  released_plugins_more  ..\vaa3d_tools\released_plugins<br>
 <h3>Build steps</h3>
 To build Vaa3D (32bit and 64bit) on Windows 7 (64bit) using MS Visual Studio 2008 / Visual C++ Express / etc, please follow the instructions below:<br>
 
-***Command Prompt**
+**Command Prompt**
 
  Open "Visual Studio 2008 Command Prompt" (for 32bit building) window or "Visual Studio 2008 x64 Win64 Command Prompt" (for 64bit building) window from "MS Visual Studio 2008 -> Visual Studio Tools" menu item in Windows Start menu<br>
 
-
-
-***Qt**
+**Qt**
 
 Make sure you have the correct Qt 32bit or 64bit versions installed, as the "qmake" command below will have an impact of whether x86 or x86_64 (x64) MSVC project files would be generated! (Note: we recommend you use the Qt 4.7.2 binary downloadable from here <a href='https://qt-msvc-installer.googlecode.com/files/qt-win64-opensource-4.7.2-vs2008.exe'>https://qt-msvc-installer.googlecode.com/files/qt-win64-opensource-4.7.2-vs2008.exe</a> as newer versions of Qt for Windows, e.g. 4.8, seemingly has changed the plugin interface which makes our plugins difficult to unload and re-instantiate!)<br>
 
 
-***Boost library**
+**Boost library**
 
 Make sure you have "boost" library header files in the "v3d_main\common_lib\include" folder. If not, you can copy the "boost" folder into "v3d_main\common_lib\include" after you uncompress the boost_1_46_0.tar.gz file in the "v3d_main\common_lib\src_packages" folder. 
 
 
-***TIFF**
+**TIFF**
 
 Make sure you have libtiff header files in the "v3d_main\common_lib\include" folder. If not, you can extract the all tiff header (.h) files in the "tiff-4.0.2\libtiff" folder after you untar the tiff-4.0.2.tar.gz file in the "v3d_main\common_lib\src_packages" folder.<br>
 
-***fftw library**
+**fftw library**
 
 Make sure you have fftw header file (fftw3.h) in  "v3d_main\common_lib\include" folder. If not, you can copy  the header from "fftw_3.3_header" in the "v3d_main\common_lib\src_packages" folder.  Pugins like istitch relies on fftw library.
 
-***Compile via qmake**
+**Compile via qmake**
+
 * Enter "v3d_main\v3d" folder<br>
 * Run "qmake -tp vc vaa3d_msvc.pro". This command creates a MS Visual Studio 2008 project file "vaa3d_msvc.vcproj" in "v3d_main\v3d" folder<br>
 * Double click "vaa3d_msvc.vcproj" in "v3d_main\v3d" folder and open it in MS Visual Studio 2008<br>
@@ -62,21 +61,3 @@ Make sure you have fftw header file (fftw3.h) in  "v3d_main\common_lib\include" 
 The building method works for both 32bit and 64bit buildings.<br>
 <br>
 If you are using Visual Studio 2010, then you may need to rebuild Qt before you build Vaa3D.<br>
-<br>
-<br>
-<h1><font color='red'>Additional Instructions on Building Vaa3D</font></h1>
-
-<h2><font color='blue'>Primary Vaa3D build system using shell script and qmake</font></h2>
-
-The following procedure has been working well for us on Mac.  (For Windows builds, use the cmake build system, described in the next section, below).<br>
-<br>
-<ol><li>Checkout code from GITHUB Branch Location</li></ol>
-
-<pre><code>    https://github.com/Vaa3D/v3d_external.git<br>
-</code></pre>
-
-<ol><li>Start Qt Creator<br>
-</li><li>File -> New File Or Project -> Other Project -> Import Existing Project<br>
-</li><li>Name the project (for the files) and choose the development dir<br>
-</li><li>In Qt Creator, on left select Projects and Remove "make all"<br>
-</li><li>Add build step: Command is "./build.macx", Command args are "-m -j4" (some of this comes from the README file of the project)</li></ol>
