@@ -38,11 +38,11 @@ Make sure you have the correct Qt 32bit or 64bit versions installed, as the "qma
 Make sure you have "boost" library header files in the "v3d_main\common_lib\include" folder. If not, you can copy the "boost" folder into "v3d_main\common_lib\include" after you uncompress the boost_1_46_0.tar.gz file in the "v3d_main\common_lib\src_packages" folder. 
 
 
-**TIFF**
+**TIFF library**
 
 Make sure you have libtiff header files in the "v3d_main\common_lib\include" folder. If not, you can extract the all tiff header (.h) files in the "tiff-4.0.2\libtiff" folder after you untar the tiff-4.0.2.tar.gz file in the "v3d_main\common_lib\src_packages" folder.<br>
 
-**fftw library**
+**FFTW library**
 
 Make sure you have fftw header file (fftw3.h) in  "v3d_main\common_lib\include" folder. If not, you can copy  the header from "fftw_3.3_header" in the "v3d_main\common_lib\src_packages" folder.  Pugins like istitch relies on fftw library.
 
