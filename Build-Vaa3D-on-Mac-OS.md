@@ -68,6 +68,7 @@ Here <QT_4.7.1_PATH> is the placeholder for the directory where Qt 4.7.1 is inst
 You need to check out source code from two  github code repositories, one for main Vaa3D code and one for some released plugins. You can following the instructions for both Vaa3D program and its default plugins.<br>
 
 <h3>Vaa3D Source Download</h3>
+** Please use "--recursive" to clone the terafly submodule.
 <pre><code>git clone --recursive https://github.com/Vaa3D/v3d_external <br>
 git clone https://github.com/Vaa3D/vaa3d_tools <br>
 </code></pre>
