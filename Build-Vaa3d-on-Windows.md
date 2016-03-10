@@ -5,6 +5,7 @@ You need to check out source code from github code repositories, one for main Va
 <br>
 First, make sure you have <a href='https://en.wikipedia.org/wiki/Git_%28software%29'>GIT</a> installed.<br>
 <br>
+** Please use "--recursive" to clone the terafly submodule.
 <pre><code>git clone --recursive https://github.com/Vaa3D/v3d_external.git<br>
 git clone https://github.com/Vaa3D/vaa3d_tools.git<br>
 </code></pre>
