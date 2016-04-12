@@ -12,7 +12,7 @@ Vaa3D is a handy, fast, and versatile 3D Image Visualization & Analysis System f
     * Tiff stack (.tif, .tiff)
     * Zeiss LSM (.lsm)
     * MRC (used for electron microscopy images) (.mrc)
-    * Vaa3D's raw file (.v3draw, .raw)
+    * Vaa3D's raw file (.v3draw, .raw, *.v3dpbd, *.vaa3dpbd) (The PBD files are compressed raw files)
     * Any other image formats (e.g. jpeg, PNP, BMP, ...) supported by LOCI Bioinformats Java library (through a Vaa3D-bioformats plugin, see the plugin pages)
   * 5D time series of color image stacks
     * Each time point saved as a separate file (end with suffix like 000.tif, 001.tif, ...)
