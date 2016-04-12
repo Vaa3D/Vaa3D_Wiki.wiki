@@ -6,7 +6,7 @@
 Vaa3D is a handy, fast, and versatile 3D Image Visualization & Analysis System for Bioimages & Surface Objects. It also provides many unique functions for 3D real-time interactive visualization and 3D image analysis.
 
 
-# Data Type
+# Data Types
 
   * 3D color image stacks
     * Tiff stack (.tif, .tiff)
