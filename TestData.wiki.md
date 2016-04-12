@@ -4,6 +4,7 @@
 
   * [3D image of an adult fruit fly brain - 3D tif format](https://github.com/Vaa3D/Vaa3D_Data/releases/download/data_v1.0/tt2.tif.zip) (need to be unzipped first on Windows, and can be directly opened for Mac and Linux)
   * [3D image stack of late embryonic fruit fly nervous system - 3D tif format](https://github.com/Vaa3D/Vaa3D_Data/releases/download/data_v1.0/ex_Repo_hb9_eve.tif)
+  * [3D fruitfly brain compartments and surface mesh generation example - 3D tif format](https://github.com/Vaa3D/Vaa3D_Data/releases/download/data_v1.0/fly_brain_comparment_label_field.zip)
   * [3D straightened C. elegans - 3D raw format](https://github.com/Vaa3D/Vaa3D_Data/releases/download/data_v1.0/L1DS1_crop_straight.raw) (Vaa3D's raw, can be converted/saved-as to 3D tif stack)
   * [3D point cloud representing segmented nuclei of the above C. elegans stack - apo](https://github.com/Vaa3D/Vaa3D_Data/releases/download/data_v1.0/L1DS1.ano.apo) format, good for test the point cloud display, annotation, and editing
   * [3D reconstructed neuron 1 - swc format, test for neuron display, editing, etc.](https://github.com/Vaa3D/Vaa3D_Data/releases/download/data_v1.0/2189201.CNG.swc)
