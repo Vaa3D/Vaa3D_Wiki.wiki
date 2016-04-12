@@ -22,14 +22,15 @@ Vaa3D is a handy, fast, and versatile 3D Image Visualization & Analysis System f
     * Vaa3D’s surface format (.v3ds)
   * 3D neuron structures or any relational data that can be described as a graph
     * SWC file (.swc)
+    * Enhanced SWC file (*.eswc)
   * 3D point cloud
     * .apo file (a simple CSV format with fixed number of columns)
   * 3D landmarks
     * .marker (indeed a simple CSV format)
     * .csv
   * Linker files
-    * simple link files (.ano)
-    * atlas files (.atlas)
+    * linker files (.ano) that enables opening many data files of different types easily
+    * atlas files (.atlas) for managing colocalized/registered image files
 
 # 3D Real-Time Interactive Visualization
   * Intentisity projections
