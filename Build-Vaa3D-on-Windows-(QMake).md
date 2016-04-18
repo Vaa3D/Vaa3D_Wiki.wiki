@@ -1,5 +1,5 @@
 <hr />
-<h2><font color='blue'>Download Source Code </font></h2>
+<h3><font color='blue'>Download Vaa3D Source Code </font></h3>
 
 You need to check out source code from github code repositories, one for main Vaa3D code and one for some released plugins. You can follow the instructions for both Vaa3D program and its default plugins.<br>
 <br>
@@ -9,6 +9,8 @@ First, make sure you have <a href='https://en.wikipedia.org/wiki/Git_%28software
 <pre><code>git clone --recursive https://github.com/Vaa3D/v3d_external.git<br>
 git clone https://github.com/Vaa3D/vaa3d_tools.git<br>
 </code></pre>
+
+Alternatively, you can clone both "v3d_external" and "vaa3d_tools" via GitHub Desktop, which could be obtained at: https://desktop.github.com/ .
 
 
 <h3>Setup Symbolic Directory links for Building Plugins</h3>
