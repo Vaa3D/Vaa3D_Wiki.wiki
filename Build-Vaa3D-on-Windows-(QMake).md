@@ -10,7 +10,7 @@ First, make sure you have <a href='https://en.wikipedia.org/wiki/Git_%28software
 git clone https://github.com/Vaa3D/vaa3d_tools.git<br>
 </code></pre>
 
-Alternatively, you can clone both "v3d_external" and "vaa3d_tools" via GitHub Desktop, which could be obtained at: https://desktop.github.com/ .
+Alternatively, you can clone both "v3d_external" and "vaa3d_tools" via GitHub Desktop, which can be obtained at: https://desktop.github.com/ .
 
 
 <h3>Setup Symbolic Directory links for Building Plugins</h3>
