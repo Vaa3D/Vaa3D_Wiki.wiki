@@ -24,13 +24,7 @@ cd ..\v3d_external<br>
 mklink /j  released_plugins_more  ..\vaa3d_tools\released_plugins<br>
 </code></pre>
 
-<h3>Build steps</h3>
-To build Vaa3D (32bit and 64bit) on Windows 7 (64bit) using MS Visual Studio 2008 / Visual C++ Express / etc, please follow the instructions below:<br>
-
-**Command Prompt**
-
- Open "Visual Studio 2008 Command Prompt" (for 32bit building) window or "Visual Studio 2008 x64 Win64 Command Prompt" (for 64bit building) window from "MS Visual Studio 2008 -> Visual Studio Tools" menu item in Windows Start menu<br>
-
+<h3>Prepare the pre-requisites</h3>
 **Qt**
 
 Make sure you have the correct Qt 32bit or 64bit versions installed, as the "qmake" command below will have an impact of whether x86 or x86_64 (x64) MSVC project files would be generated! (Note: we recommend you use the Qt 4.7.2 binary downloadable from here <a href='https://qt-msvc-installer.googlecode.com/files/qt-win64-opensource-4.7.2-vs2008.exe'>https://qt-msvc-installer.googlecode.com/files/qt-win64-opensource-4.7.2-vs2008.exe</a> as newer versions of Qt for Windows, e.g. 4.8, seemingly has changed the plugin interface which makes our plugins difficult to unload and re-instantiate!)<br>
@@ -43,11 +37,21 @@ Make sure you have "boost" library header files in the "v3d_main\common_lib\incl
 
 **TIFF library**
 
-Make sure you have libtiff header files in the "v3d_main\common_lib\include" folder. If not, you can extract the all tiff header (.h) files in the "tiff-4.0.2\libtiff" folder after you untar the tiff-4.0.2.tar.gz file in the "v3d_main\common_lib\src_packages" folder.<br>
+Make sure you have libtiff header files in the "v3d_main\common_lib\include" folder. If not, you can copy all the tiff header (.h) files from the "tiff-4.0.2\libtiff" folder into "v3d_main\common_lib\include" after you untar the tiff-4.0.2.tar.gz file in the "v3d_main\common_lib\src_packages" folder. 
 
 **FFTW library**
 
-Make sure you have fftw header file (fftw3.h) in  "v3d_main\common_lib\include" folder. If not, you can copy  the header from "fftw_3.3_header" in the "v3d_main\common_lib\src_packages" folder.  Pugins like istitch relies on fftw library.
+Make sure you have fftw header file (fftw3.h) in "v3d_main\common_lib\include" folder. If not, you can copy "fftw3.h" from the "fftw-3.1.2\api" folder into "v3d_main\common_lib\include" after you untar the fftw-3.1.2.tar.gz file in the "v3d_main\common_lib\src_packages" folder. Pugins like istitch relies on fftw library.<br>
+
+_you can copy the header from "fftw_3.3_header" in the "v3d_main\common_lib\src_packages" folder. _
+
+<h3>Build steps</h3>
+To build Vaa3D (32bit and 64bit) on Windows 7 (64bit) using MS Visual Studio 2008 / Visual C++ Express / etc, please follow the instructions below:<br>
+
+**Command Prompt**
+
+ Open "Visual Studio 2008 Command Prompt" (for 32bit building) window or "Visual Studio 2008 x64 Win64 Command Prompt" (for 64bit building) window from "MS Visual Studio 2008 -> Visual Studio Tools" menu item in Windows Start menu<br>
+
 
 **Compile via qmake**
 
