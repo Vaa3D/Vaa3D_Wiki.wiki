@@ -20,7 +20,7 @@
 
 **[Build Vaa3d On Mac](Build-Vaa3D-on-Mac-OS)**
 
-**[Build Vaa3d On Windows](Build-Vaa3d-on-Windows)**
+**[Build Vaa3d On Windows](Build-Vaa3D-on-Windows-(QMake))**
 
 **[Git tips](Git-tips)**
 
