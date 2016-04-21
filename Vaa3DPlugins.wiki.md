@@ -57,10 +57,10 @@ sh build_plugindemo.sh
 for Windows
 ```
 cd vaa3d_tools
-mklink /j  v3d_main ../v3d_external/v3d_main
-mklink /j  bin ../v3d_external/bin
+mklink /j  v3d_main ..\v3d_external\v3d_main
+mklink /j  bin ..\v3d_external\bin
 cd ../v3d_external
-mklink /j  released_plugins_more  ../vaa3d_tools/released_plugins
+mklink /j  released_plugins_more  ..\vaa3d_tools\released_plugins
 cd ../vaa3d_tools/released_plugins
 build_plugindemo_msvc.bat
 ```
