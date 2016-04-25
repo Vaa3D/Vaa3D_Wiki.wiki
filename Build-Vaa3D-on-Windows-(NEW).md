@@ -83,7 +83,7 @@ Make sure you have fftw header file (fftw3.h) in "v3d_main\common_lib\include" f
 Sometimes, an error might occurring relating to libnewmat occur during the build process of Vaa3D. To solve the problem, 
 * Go to “\v3d_main\jba”.
 * Create a Visual Studio solution file for libnewmat through cmake GUI.
-* Build the solution in Visual Studio.
+* Build the solution in Visual Studio. Make sure it's in the "Release" and "x64" mode.
 * Copy the generated lib file to “\v3d_main\common_lib\winlib64” and rename it to “libnewmat.lib”.
 
 <h4>HDF5 library</h4>
