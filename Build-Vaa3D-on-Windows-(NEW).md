@@ -11,13 +11,16 @@ Below commands in this instruction should be executed in this command prompt.
 You need to check out source code from github code repositories, one for main Vaa3D code and one for some released plugins. You can follow the instructions for both Vaa3D program and its default plugins. Choose one of the below approaches at your convenience.
 
 _Approach 1_ – via git commands
+
 First, make sure you have GIT installed.
+
 ** Please use "--recursive" to clone the terafly submodule.
 <pre><code>git clone --recursive https://github.com/Vaa3D/v3d_external.git<br>
 git clone https://github.com/Vaa3D/vaa3d_tools.git<br>
 </code></pre>
 
 _Approach 2_ – via GitHub Desktop GUI
+
 Alternatively, you can clone both "v3d_external" and "vaa3d_tools" via GitHub Desktop, which can be obtained at: https://desktop.github.com/ .
 
 
