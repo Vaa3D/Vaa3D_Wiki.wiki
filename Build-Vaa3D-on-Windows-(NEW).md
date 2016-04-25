@@ -60,14 +60,54 @@ For more information on building Qt, please refer to http://www.holoborodko.com/
 bjam</code></pre>
 For more information on building boost, please refer to http://www.boost.org/doc/libs/1_60_0/more/getting_started/windows.html#simplified-build-from-source.
 
-* Copy the "boost" folder into "v3d_main\common_lib\include".
+* Copy the **"boost" folder** into "v3d_main\common_lib\include".
 * (To be done later): In Configuration Properties > Linker > Additional Library Directories, enter the path to the Boost binaries, e.g. "..\common_lib\src_packages\boost_1_46_0\stage\lib"
 
 <h4>TIFF library</h4>
+* Download tiff-4.0.6.zip from http://download.osgeo.org/libtiff/tiff-4.0.6.zip. 
+* Uncompress the libtiff package in “v3d_external\v3d_main\common_lib\src_packages”.
+* Go to the root directory of libtiff.
+* To build libtiff, type the following commands: 
+<pre><code>nmake /f makefile.vc clean
+nmake /f makefile.vc</code></pre>
+* Copy all the **tiff header (.h) files** from the "tiff-4.0.2\libtiff" folder into "v3d_main\common_lib\include".
+
 <h4>FFTW library</h4>
+Make sure you have fftw header file (fftw3.h) in "v3d_main\common_lib\include" folder. If not, you can copy **"fftw3.h"** from the "fftw-3.1.2\api" folder into "v3d_main\common_lib\include" after you untar the fftw-3.1.2.tar.gz file in the "v3d_main\common_lib\src_packages" folder. Pugins like istitch relies on fftw library.
+
+
 <h4>libnewmat library</h4>
+Sometimes, an error might occurring relating to libnewmat occur during the build process of Vaa3D. To solve the problem, 
+* Go to “\v3d_main\jba”.
+* Create a Visual Studio solution file for libnewmat through cmake GUI.
+* Build the solution in Visual Studio.
+* Copy the generated lib file to “\v3d_main\common_lib\winlib64” and rename it to “libnewmat.lib”.
+
 <h4>HDF5 library</h4>
+Sometimes, an error regarding “cannot find inttypes.h” may occur during the build process of Vaa3D. Download one from https://code.google.com/archive/p/msinttypes/downloads and put it in the HDF5 header folder.
+Also, add
+<pre><code>..\common_lib\winlib64\libhdf5.lib
+..\common_lib\winlib64\libszip.lib
+..\common_lib\winlib64\libzlib.lib</code></pre>
+to Configuration Properties > Linker > Input > Additional Dependencies.
+And add `\common_lib\include\hdf5-win64`
+to Configuration Properties > C/C++ > General > Additional Include Directories.
 
 <h3>Build Vaa3D</h3>
+* Enter "v3d_main\v3d" folder.
+* Run "qmake -tp vc vaa3d_msvc.pro". This command creates a MS Visual Studio 2010 project file " vaa3d_msvc.vcxproj" in "v3d_main\v3d" folder.
+* Double click "vaa3d_msvc.vcxproj" in "v3d_main\v3d" folder and open it in MS Visual Studio 2010.
+* Choose building in "Release" mode in MS Visual Studio 2010.
+* Choose building in "x64" (for 64bit building) mode in vaa3d_msvc Property Pages (by right-click v3d_msvc project icon in the left column in workspace in MS Visual Studio 2010) or just on the toolbar. If “x64” mode does not exist, create one.
+* Choose menu "Build->Build Solution F7" to build the solution. A popup dialog will appear to ask to save solution file for this project. Just click "OK" in this dialog.
+
+*Note that if a previous MSVC solution file already exists, and you constantly have trouble to link to the latest compiling modules successfully, then you may need to manually delete the previously generated MSVC solution file first, and then use the "vaa3d_msvc.vcxproj" following the above instructions!
+
 <h3>Build plugins</h3>
+Execute the following commands:
+<pre><code>cd vaa3d_tools
+build_plugindemo_msvc.bat</code></pre>
+
 <h3>Run Vaa3D</h3>
+* Now Vaa3D has been built. You can find the executable from the location "v3d_main\v3d\release\vaa3d_msvc.exe". Copy it to “\v3d_external\bin”.
+* To run the executable, you will have to make the dependency Qt library files etc available to it. Copy “QtCore4.dll”, “QtGui4.dll”, “QtNetwork4.dll”, “QtOpenGL4.dll”, “QtXml4.dll” from “C:\Qt\4.7.2\bin” to “\v3d_external\bin”.
