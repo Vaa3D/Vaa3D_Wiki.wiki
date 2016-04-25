@@ -84,7 +84,7 @@ Sometimes, an error might occurring relating to libnewmat occur during the build
 * Go to “\v3d_main\jba”.
 * Create a Visual Studio solution file for libnewmat through cmake GUI.
 * Build the solution in Visual Studio. Make sure it's in the "Release" and "x64" mode.
-* Copy the generated lib file to “\v3d_main\common_lib\winlib64” and rename it to “libnewmat.lib”.
+* Rename the generated "\newmat11\Release\newmat11.lib" to “libnewmat.lib” and copy it to “\v3d_main\common_lib\winlib64”.
 
 <h4>HDF5 library</h4>
 Sometimes, an error regarding “cannot find inttypes.h” may occur during the build process of Vaa3D. Download one from https://code.google.com/archive/p/msinttypes/downloads and put it in the HDF5 header folder.
