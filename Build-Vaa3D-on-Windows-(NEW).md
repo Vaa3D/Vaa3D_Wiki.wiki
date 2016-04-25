@@ -67,7 +67,7 @@ For more information on building boost, please refer to http://www.boost.org/doc
 * (To be done later): In Configuration Properties > Linker > Additional Library Directories, enter the path to the Boost binaries, e.g. "..\common_lib\src_packages\boost_1_46_0\stage\lib"
 
 <h4>TIFF library</h4>
-* Download tiff-4.0.6.zip from http://download.osgeo.org/libtiff/tiff-4.0.6.zip. 
+* Download tiff-4.0.2.zip from http://download.osgeo.org/libtiff/tiff-4.0.2.zip. 
 * Uncompress the libtiff package in “v3d_external\v3d_main\common_lib\src_packages”.
 * Go to the root directory of libtiff.
 * To build libtiff, type the following commands: 
