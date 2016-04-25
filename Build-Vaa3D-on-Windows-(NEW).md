@@ -108,7 +108,7 @@ to Configuration Properties > C/C++ > General > Additional Include Directories.
 
 <h3>Build plugins</h3>
 Execute the following commands:
-<pre><code>cd vaa3d_tools
+<pre><code>cd vaa3d_tools/released_plugins
 build_plugindemo_msvc.bat</code></pre>
 
 <h3>Run Vaa3D</h3>
