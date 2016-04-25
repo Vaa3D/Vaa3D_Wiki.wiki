@@ -31,5 +31,22 @@ cd ..\v3d_external
 mklink /j  released_plugins_more  ..\vaa3d_tools\released_plugins
 </code></pre>
 
-Prepare the pre-requisites
+<h3>Prepare the pre-requisites</h3>
+<h4>Qt</h4>
+* Download the source code of Qt 4.7.2 from http://download.qt.io/archive/qt/4.7/qt-everywhere-opensource-src-4.7.2.zip and uncompress it.
+* Copy contents of the folder "qt-everywhere-opensource-src-4.7.2" to the directory where you intend to install Qt. In our case this is "C:\Qt\4.7.2".
+* Set up environmental variables
+<pre><code>QTDIR=C:\Qt\4.7.2
+QMAKESPEC=win32-msvc2010
+</code></pre>
+* Update PATH variable to include `%QTDIR%\bin`.
+* Download the latest version of jom at: http://download.qt.io/official_releases/jom/jom.zip. 
+* Extract jom files to "C:\Qt\jom" folder
+* Run following commands in it (every line is a different command: type it then press Enter):
+<pre><code>cd c:\Qt\4.7.2
+configure -debug-and-release -opensource -platform win32-msvc2010
+..\jom\jom.exe -j N
+</code></pre>
+Where N is number of CPU cores you want to utilize for Qt compilation. Larger is better. 
 
+For more information on building Qt, please refer to http://www.holoborodko.com/pavel/2011/02/01/how-to-compile-qt-4-7-with-visual-studio-2010/.
