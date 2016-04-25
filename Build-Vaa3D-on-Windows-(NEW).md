@@ -50,3 +50,24 @@ configure -debug-and-release -opensource -platform win32-msvc2010
 Where N is number of CPU cores you want to utilize for Qt compilation. Larger is better. 
 
 For more information on building Qt, please refer to http://www.holoborodko.com/pavel/2011/02/01/how-to-compile-qt-4-7-with-visual-studio-2010/.
+
+<h4>Boost library</h4>
+* Download boost from https://sourceforge.net/projects/boost/files/boost/1.46.0/. 
+* Uncompress boost package in “v3d_external\v3d_main\common_lib\src_packages”.
+* Go to the root directory of boost.
+* To build boost, type the following commands: 
+<pre><code>bootstrap
+bjam</code></pre>
+For more information on building boost, please refer to http://www.boost.org/doc/libs/1_60_0/more/getting_started/windows.html#simplified-build-from-source.
+
+* Copy the "boost" folder into "v3d_main\common_lib\include".
+* (To be done later): In Configuration Properties > Linker > Additional Library Directories, enter the path to the Boost binaries, e.g. "..\common_lib\src_packages\boost_1_46_0\stage\lib"
+
+<h4>TIFF library</h4>
+<h4>FFTW library</h4>
+<h4>libnewmat library</h4>
+<h4>HDF5 library</h4>
+
+<h3>Build Vaa3D</h3>
+<h3>Build plugins</h3>
+<h3>Run Vaa3D</h3>
