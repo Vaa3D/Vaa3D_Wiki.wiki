@@ -1,4 +1,5 @@
-Here are the step-by-step instructions (thanks to Mark):
+Here are the step-by-step instructions (thanks to Mark) to build **the main GUI (v3d program) of vaa3d **:
+(To build the plugins in vaa3d_tools, please use qmake.)
 
 * 1.CMake needs to be installed and in your path ( cmake version after 2.8.x series should work)
 
