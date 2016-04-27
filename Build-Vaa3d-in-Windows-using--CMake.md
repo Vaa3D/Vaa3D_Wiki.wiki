@@ -6,9 +6,9 @@ Here are the step-by-step instructions (thanks to Mark) to build **the main GUI 
 * 2.**Visual Studio 2009/2010/2013** (community/free version) [download] (https://www.visualstudio.com/downloads/download-visual-studio-vs). (Those are tested VS versions, other version might work too)
 
 * 3.A pre-compiled 64-bit version of Qt 4.7.x/4.8.x that are consistent with your Visual Studio Version (Qt 5 is not well tested with Vaa3D)
-[You can download the prebuilt QT version here:
-
-Here is an example instructions on how to build qt 4.8.6 with vs2013](https://dootaini.wordpress.com/2014/12/11/building-qt-4-8-6-x64-on-windows-with-vs2013-so-that-it-works-on-win7/) 
+[You can download the pre-built QT version here:
+*
+*Here is an example instructions on how to build qt 4.8.6 with vs2013](https://dootaini.wordpress.com/2014/12/11/building-qt-4-8-6-x64-on-windows-with-vs2013-so-that-it-works-on-win7/) 
 
 * 4.A bare minimum minGW install (the default plus msys, no compilers are necessary)
 
