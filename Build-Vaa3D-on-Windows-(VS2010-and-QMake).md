@@ -108,8 +108,11 @@ to Configuration Properties > C/C++ > General > Additional Include Directories.
 
 <h3>Build plugins</h3>
 Execute the following commands:
-<pre><code>cd vaa3d_tools/released_plugins
-build_plugindemo_msvc.bat</code></pre>
+<pre><code>cd v3d_external/released_plugins
+build_plugindemo_msvc.bat
+cd vaa3d_tools/released_plugins
+build_plugindemo_msvc.bat
+</code></pre>
 
 <h3>Run Vaa3D</h3>
 * Now Vaa3D has been built. You can find the executable from the location "v3d_main\v3d\release\vaa3d_msvc.exe". Copy it to “\v3d_external\bin”.
