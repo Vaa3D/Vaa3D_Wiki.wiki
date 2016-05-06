@@ -118,7 +118,7 @@ In case you don't know the exact names of the missing system library files, you 
 sudo yum whatprovides xext<br>
 </code></pre>
 
-## !Caveat:
+## Caveat:
 After the building,you will see the vaa3d executable under "bin" folder.
 
 But before you run "./bin/vaa3d" executable, please make sure you set the LD_LIBRARY_PATH:
