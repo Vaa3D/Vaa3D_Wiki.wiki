@@ -37,6 +37,8 @@
 **[Testing Plugins](TestingPlugins.wiki)**
 
 # Others
+**[License](LicenseAndAgreement.wiki)**
+
 **[Publications](PUblications.wiki)**
 
 **[Using Vaa3d](UsingVaa3D.wiki)**
