@@ -1,9 +1,3 @@
-# #DEPRECATED
-# This page contains outdated build instructions, which are very confusing to new users.
-# We are working on updated build instructions on three different platforms separately.
-# This page will be removed once the new instructions are completed. (Xiaoxiao)
-
-
 # <font color='red'>Build From Source</font>
 
 ## <font color='blue'> PREREQUISITES: Qt and C++ compilier </font>
