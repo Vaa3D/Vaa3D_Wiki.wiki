@@ -1,3 +1,11 @@
+Note: If you encounter problems you may want to first check the new "How to build" pages on the right side bar of the github. Literally you may want to check the following pages:
+
+https://github.com/Vaa3D/Vaa3D_Wiki/wiki/Build-Vaa3D-on-Linux
+https://github.com/Vaa3D/Vaa3D_Wiki/wiki/Build-Vaa3D-on-Mac-OS
+https://github.com/Vaa3D/Vaa3D_Wiki/wiki/Build-Vaa3D-on-Windows-%28QMake%29
+
+Read on for general information.
+
 # <font color='red'>Build From Source</font>
 
 ## <font color='blue'> PREREQUISITES: Qt and C++ compilier </font>
