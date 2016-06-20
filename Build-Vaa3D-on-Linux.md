@@ -45,7 +45,7 @@ Note, some of the newer versions of Qt (e.g. Qt 4.8.7 +) might not be compatible
 
 <b>Note</b>:<br>
 <br>
-For those who have installed Qtlib using Qt Installer directly, and at the same time also have other Qt versions installed, the computer might be messed up in a way it might not be clear which Qt library would be linked during building.  To resolve the issue, one can revise the  corresponding building script (build.macx for Mac and build.linux for Linux) by adding the following statements at the beginning (let's use Qt 4.7.3 as an example)<br>
+For those who have installed Qtlib using Qt Installer directly, and at the same time also have other Qt versions installed, the computer might be messed up in a way it might not be clear which Qt library would be linked during building.  To resolve the issue, one can revise the  corresponding building script located inside the v3d_external repository (see the download instructions in the next session): v3d_external/build.macx for Mac and v3d_external/build.linux for Linux, by adding the following statements at the beginning (let's use Qt 4.7.3 as an example)<br>
 <br>
 <pre><code>QT4=&lt;QT_4.7.3_PATH&gt;<br>
 PATH=$QT4/bin:$PATH<br>
