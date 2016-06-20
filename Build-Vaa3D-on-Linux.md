@@ -92,7 +92,7 @@ ln -s ../vaa3d_tools/released_plugins released_plugins_more<br>
 <h3>Build Instructions</h3>
 
 <pre><code><br>
-build.linux -j4<br>
+./build.linux -j4<br>
 </code></pre>
 
 
