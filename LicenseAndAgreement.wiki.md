@@ -12,4 +12,3 @@ Copyright (c) 2006-2012 Howard Hughes Medical Institute - Janelia Research Campu
  
 * Neither the name of the authors, the Allen Institute nor Howard Hughes Medical Institute - Janelia Research Campus may be used to endorse or promote products derived from this Software without specific prior written permission.
 
-* The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. 
