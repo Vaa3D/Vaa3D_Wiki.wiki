@@ -1,4 +1,4 @@
-After successfully compiling the v3d executable (from "v3d_external") and all the plugins
+After successfully compiling the Vaa3d executable (from "v3d_external") and all the plugins
  (from "vaa3d_tools"), follow the instructions below to build release package for Vaa3D in
 different platforms.
 
@@ -15,7 +15,7 @@ CMake scripts (to manage installed components and change the library paths to re
 Step 2: Ideally, we can run "make package" to make the Mac bundle directly after step 1. However, due to the
 inconsistent plugin source paths ( a lot of plugins define relative paths in the pro files and the include headers in the source code), it is not straightforward to use the bundle created this way.  Instead, for now, we are making a hybrid APP release folder (not a formal installer bundle) by combining the cmake-built v3d main app with the qmake-built plugins.  
 
-Please refer the shell scripts below:
+Please refer to the shell scripts below:
 
 `#!/bin/bash`
 
