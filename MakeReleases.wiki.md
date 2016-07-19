@@ -26,6 +26,7 @@ Please refer to the shell scripts below:
 `package_dir="/Users/xiaoxiaoliu/Downloads/Vaa3d_V3.20_MacOSX10.9_64bit"`
 
 `# update the CMake build directory:`
+
 `cd $cmake_build_dir`
 
 `make -j8`
