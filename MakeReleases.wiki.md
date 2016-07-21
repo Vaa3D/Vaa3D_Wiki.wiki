@@ -67,8 +67,11 @@ Please refer to the following steps to build windows installer:
 
 Step 1: Please follow the instructions [https://github.com/Vaa3D/Vaa3D_Wiki/wiki/Build-Vaa3d-in-Windows-using--CMake] to build the v3d_external source code.
 * create folder "binary_plugins"  and "DEPENDENTS" under the CMake-built directory:
+
 `mkdir <....>/v3d_external/build_windows-x86_64/binary_plugins`
+
 `mkdir <....>/v3d_external/build_windows-x86_64/DEPENDENTS`
+
 * copy bioformats_tools and windows_ffmpeg.exe from previous releases  to  the new folder "DEPENDENTS"
 
 Step 2: Please build the plugins in vaa3d_tools using qmake.
