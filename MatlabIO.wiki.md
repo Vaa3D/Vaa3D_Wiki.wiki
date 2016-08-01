@@ -63,3 +63,7 @@ Note, if you cannot compile this toolbox using makeosmex function, then you may 
 Then what you can do is to go to /Path-to-matlab/bin/maci (or maci64 or similar folder for a linux system), and list all **libtiff** files. And then rename or remove the original "libtiff.3.dylib" file. Then you can create a symbolic link to the correct one in the /usr/local/lib folder.
 
 Then it should work (w/o need to re-start Matlab).
+
+## Issue with upgrading to XCode 7 and Matlab 2014+ for the Compiler cannot be found bug.
+
+Please check this page http://www.mathworks.com/matlabcentral/answers/246507-why-can-t-mex-find-a-supported-compiler-in-matlab-r2015b-after-i-upgraded-to-xcode-7-0
