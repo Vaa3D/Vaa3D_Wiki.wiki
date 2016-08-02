@@ -34,18 +34,13 @@ Note: these links are not necessary if you plan to use CMake. However many of th
 
 I will use PATH to indicate the path to where the Vaa3D code is stored. Make sure you replace this variable with the path to your copy of Vaa3D.
 
+Run the following lines of code in the Visual Studio command line:
+
     cd PATH\vaa3d_tools
     mklink /j  v3d_main ..\v3d_external\v3d_main
     mklink /j  bin ..\v3d_external\bin
     cd ..\v3d_external
     mklink /j  released_plugins_more  ..\vaa3d_tools\released_plugins
-
-<pre><code>cd vaa3d_tools
-mklink /j  v3d_main ..\v3d_external\v3d_main
-mklink /j  bin ..\v3d_external\bin
-cd ..\v3d_external
-mklink /j  released_plugins_more  ..\vaa3d_tools\released_plugins
-</code></pre>
 
 <h3>Prepare the pre-requisites</h3>
 <h4>Qt</h4>
@@ -68,15 +63,24 @@ Where N is number of CPU cores you want to utilize for Qt compilation. Larger is
 For more information on building Qt, please refer to http://www.holoborodko.com/pavel/2011/02/01/how-to-compile-qt-4-7-with-visual-studio-2010/.
 
 <h4>Boost library</h4>
-* Download boost from https://sourceforge.net/projects/boost/files/boost/1.46.0/. 
-* Uncompress boost package in “v3d_external\v3d_main\common_lib\src_packages”.
-* Go to the root directory of boost.
-* To build boost, type the following commands: 
-<pre><code>bootstrap
-bjam</code></pre>
+A zipped version of boost should exist in the following place:
+
+    PATH\vaa3d_tools\v3d_main\common_lib\src_packages\boost_1_46_0.tar.gz
+
+This can be unzipped in the Visual Studio command line if you have installed tar. Else it can be easily unzipped in the visual view of you files or in Cygwin with the command tar zxvf boost_1_46_0.tar.gz.
+
+If boost is not present, you can download it from https://sourceforge.net/projects/boost/files/boost/1.46.0/. 
+
+After decompressing the boost library execute the following lines of code in the Visual Studio Command Tool:
+
+    cd boost_1_46_0
+    bootstrap
+    bjam
+
 For more information on building boost, please refer to http://www.boost.org/doc/libs/1_60_0/more/getting_started/windows.html#simplified-build-from-source.
 
-* Copy the **"boost" folder** into "v3d_main\common_lib\include".
+Copy the **"boost" folder** into "v3d_main\common_lib\include".
+
 * (To be done later): In Configuration Properties > Linker > Additional Library Directories, enter the path to the Boost binaries, e.g. "..\common_lib\src_packages\boost_1_46_0\stage\lib"
 
 <h4>TIFF library</h4>
