@@ -84,21 +84,31 @@ Copy the **"boost" folder** into "v3d_main\common_lib\include".
 * (To be done later): In Configuration Properties > Linker > Additional Library Directories, enter the path to the Boost binaries, e.g. "..\common_lib\src_packages\boost_1_46_0\stage\lib"
 
 <h4>TIFF library</h4>
-* Download tiff-4.0.2.zip from http://download.osgeo.org/libtiff/tiff-4.0.2.zip. 
-* Uncompress the libtiff package in “v3d_external\v3d_main\common_lib\src_packages”.
-* Go to the root directory of libtiff.
-* To build libtiff, type the following commands: 
-<pre><code>nmake /f makefile.vc clean
-nmake /f makefile.vc</code></pre>
-* Copy all the **tiff header (.h) files** from the "tiff-4.0.2\libtiff" folder into "v3d_main\common_lib\include".
+A zipped version of the TIFF library should exist in the following place:
+
+    PATH\vaa3d_tools\v3d_main\common_lib\src_packages\tiff-4.0.2.tar.gz
+
+This can be unzipped in the Visual Studio command line if you have installed tar. Else it can be easily unzipped in the visual view of you files or in Cygwin with the command tar zxvf tiff-4.0.2.tar.gz.
+
+If the tiff library is not present, you can download it from http://download.osgeo.org/libtiff/tiff-4.0.2.zip 
+
+After decompressing the package in PATH\vaa3d_tools\v3d_main\common_lib\src_packages\ execute the following lines of code in the Visual Studio Command Tool to build the library:
+
+    cd tiff-4.0.2
+    nnmake /f makefile.vc clean
+    nmake /f makefile.vc
+
+Copy all the **tiff header (.h) files** from the "tiff-4.0.2\libtiff" folder directly into "v3d_main\common_lib\include".
 
 <h4>FFTW library</h4>
-Make sure you have fftw header file (fftw3.h) in "v3d_main\common_lib\include" folder. If not, you can copy **"fftw3.h"** from the "fftw-3.1.2\api" folder into "v3d_main\common_lib\include" after you untar the fftw-3.1.2.tar.gz file in the "v3d_main\common_lib\src_packages" folder. Pugins like istitch relies on fftw library.
+Make sure you have fftw header file (fftw3.h) in "v3d_main\common_lib\include" folder. If not, you can copy **"fftw3.h"** from the "fftw-3.1.2\api" folder into "v3d_main\common_lib\include" after you untar the fftw-3.1.2.tar.gz file in the "v3d_main\common_lib\src_packages" folder. Plugins like istitch relies on fftw library.
 
 
 <h4>libnewmat library</h4>
-Sometimes, an error might occurring relating to libnewmat occur during the build process of Vaa3D. To solve the problem, 
+Sometimes, an error relating to libnewmat occurs during the build process of Vaa3D. To solve the problem, 
 * Go to “\v3d_main\jba”.
+* Run the following line on the VS Command tool
+    cmake newmat11
 * Create a Visual Studio solution file for libnewmat through cmake GUI.
 * Build the solution in Visual Studio. Make sure it's in the "Release" and "x64" mode.
 * Rename the generated "\newmat11\Release\newmat11.lib" to “libnewmat.lib” and copy it to “\v3d_main\common_lib\winlib64”.
