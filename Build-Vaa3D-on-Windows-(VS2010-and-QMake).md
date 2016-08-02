@@ -81,8 +81,6 @@ For more information on building boost, please refer to http://www.boost.org/doc
 
 Copy the **"boost" folder** into "v3d_main\common_lib\include".
 
-* (To be done later): In Configuration Properties > Linker > Additional Library Directories, enter the path to the Boost binaries, e.g. "..\common_lib\src_packages\boost_1_46_0\stage\lib"
-
 <h4>TIFF library</h4>
 A zipped version of the TIFF library should exist in the following place:
 
@@ -116,29 +114,31 @@ Sometimes, an error relating to libnewmat occurs during the build process of Vaa
 <h4>HDF5 library</h4>
 Sometimes, an error regarding “cannot find inttypes.h” occurs during the build process of Vaa3D. To prevent this, download  it from https://code.google.com/archive/p/msinttypes/downloads and put it in the HDF5 header folder, which is at PATH\vaa3d_tools\v3d_main\common_lib\include\hdf5.
 
-<pre><code>..\common_lib\winlib64\libhdf5.lib
-..\common_lib\winlib64\libszip.lib
-..\common_lib\winlib64\libzlib.lib</code></pre>
-to Configuration Properties > Linker > Input > Additional Dependencies.
-And add `\common_lib\include\hdf5-win64`
-to Configuration Properties > C/C++ > General > Additional Include Directories.
-
 <h3>Build Vaa3D</h3>
 * Enter "PATH\v3d_external\v3d_main\v3d" folder.
 * Run "qmake -tp vc vaa3d_msvc.pro". This command creates a MS Visual Studio 2010 project file " vaa3d_msvc.vcxproj" in "v3d_main\v3d" folder.
 * Double click "vaa3d_msvc.vcxproj" in "v3d_main\v3d" folder to open it in MS Visual Studio 2010.
 * Under Build -> Configuration Manager:
-* * Choose building in "Release" mode in MS Visual Studio 2010.
-**  Choose building in "x64" (for 64bit building) mode in vaa3d_msvc Property Pages (by right-click v3d_msvc project icon in the left column in workspace in MS Visual Studio 2010) or just on the toolbar. If “x64” mode does not exist, create one by choosing 'New' and then copying the previous configuration settings.
-* Choose menu "Build->Build Solution F7" to build the solution. A popup dialog will appear to ask to save solution file for this project. Just click "OK" in this dialog.
+  * Choose building in "Release" mode in MS Visual Studio 2010.
+  * Choose building in "x64" (for 64bit building) mode in vaa3d_msvc Property Pages (by right-click v3d_msvc project icon in the left column in workspace in MS Visual Studio 2010) or just on the toolbar. If “x64” mode does not exist, create one by choosing 'New' and then copying the previous configuration settings.
+* Before running, the following libraries and files need to be linked in. Make sure in the Solution Explorer, vaa3d_msvc is highlighted. Then click the Properties button (upper left of Solution Explorer). Within this window:
+  * To add boost: 
+    * In Configuration Properties > Linker > General > Additional Library Directories, enter the path to the Boost binaries, e.g. "..\common_lib\src_packages\boost_1_46_0\stage\lib"
+  * To add hdf5:
+    * In Configuration Properties > Linker > Input > Additional Dependencies, add:
+<pre><code>..\common_lib\winlib64\libhdf5.lib
+..\common_lib\winlib64\libszip.lib
+..\common_lib\winlib64\libzlib.lib</code></pre>
+    * In Configuration Properties > C/C++ > Additional Include Directories, add: "..\common_lib\include\hdf5-win64"
+* Now build the solution, Build->Build Solution. A popup dialog will appear to ask to save solution file for this project. Just click "OK" in this dialog.
 
 *Note that if a previous MSVC solution file already exists, and you constantly have trouble to link to the latest compiling modules successfully, then you may need to manually delete the previously generated MSVC solution file first, and then use the "vaa3d_msvc.vcxproj" following the above instructions!
 
 <h3>Build plugins</h3>
-Execute the following commands:
-<pre><code>cd v3d_external/released_plugins
+Execute the following commands in the Visual Studio Command Tool:
+<pre><code>cd PATH\v3d_external\released_plugins_more
 build_plugindemo_msvc.bat
-cd vaa3d_tools/released_plugins
+cd PATH\vaa3d_tools\released_plugins
 build_plugindemo_msvc.bat
 </code></pre>
 
