@@ -107,15 +107,15 @@ Make sure you have fftw header file (fftw3.h) in "v3d_main\common_lib\include" f
 <h4>libnewmat library</h4>
 Sometimes, an error relating to libnewmat occurs during the build process of Vaa3D. To solve the problem, 
 * Go to “\v3d_main\jba”.
-* Run the following line on the VS Command tool
+* Run the following line on the VS Command tool to create a Visual Studio solution file for libnewmat using cmake
     cmake newmat11
-* Create a Visual Studio solution file for libnewmat through cmake GUI.
-* Build the solution in Visual Studio. Make sure it's in the "Release" and "x64" mode.
+* In Visual Studio, first go to Build -> Configuration Manager and make sure you are running in "Release" and "x64" mode. If "x64" does not exist it, simply click 'New' and copy settings from existing conditions.
+* Build the solution in Visual Studio: Build -> Build Solution or Ctrl + Shift + B
 * Rename the generated "\newmat11\Release\newmat11.lib" to “libnewmat.lib” and copy it to “\v3d_main\common_lib\winlib64”.
 
 <h4>HDF5 library</h4>
-Sometimes, an error regarding “cannot find inttypes.h” may occur during the build process of Vaa3D. Download one from https://code.google.com/archive/p/msinttypes/downloads and put it in the HDF5 header folder.
-Also, add
+Sometimes, an error regarding “cannot find inttypes.h” occurs during the build process of Vaa3D. To prevent this, download  it from https://code.google.com/archive/p/msinttypes/downloads and put it in the HDF5 header folder, which is at PATH\vaa3d_tools\v3d_main\common_lib\include\hdf5.
+
 <pre><code>..\common_lib\winlib64\libhdf5.lib
 ..\common_lib\winlib64\libszip.lib
 ..\common_lib\winlib64\libzlib.lib</code></pre>
@@ -124,11 +124,12 @@ And add `\common_lib\include\hdf5-win64`
 to Configuration Properties > C/C++ > General > Additional Include Directories.
 
 <h3>Build Vaa3D</h3>
-* Enter "v3d_main\v3d" folder.
+* Enter "PATH\v3d_external\v3d_main\v3d" folder.
 * Run "qmake -tp vc vaa3d_msvc.pro". This command creates a MS Visual Studio 2010 project file " vaa3d_msvc.vcxproj" in "v3d_main\v3d" folder.
-* Double click "vaa3d_msvc.vcxproj" in "v3d_main\v3d" folder and open it in MS Visual Studio 2010.
-* Choose building in "Release" mode in MS Visual Studio 2010.
-* Choose building in "x64" (for 64bit building) mode in vaa3d_msvc Property Pages (by right-click v3d_msvc project icon in the left column in workspace in MS Visual Studio 2010) or just on the toolbar. If “x64” mode does not exist, create one.
+* Double click "vaa3d_msvc.vcxproj" in "v3d_main\v3d" folder to open it in MS Visual Studio 2010.
+* Under Build -> Configuration Manager:
+* * Choose building in "Release" mode in MS Visual Studio 2010.
+**  Choose building in "x64" (for 64bit building) mode in vaa3d_msvc Property Pages (by right-click v3d_msvc project icon in the left column in workspace in MS Visual Studio 2010) or just on the toolbar. If “x64” mode does not exist, create one by choosing 'New' and then copying the previous configuration settings.
 * Choose menu "Build->Build Solution F7" to build the solution. A popup dialog will appear to ask to save solution file for this project. Just click "OK" in this dialog.
 
 *Note that if a previous MSVC solution file already exists, and you constantly have trouble to link to the latest compiling modules successfully, then you may need to manually delete the previously generated MSVC solution file first, and then use the "vaa3d_msvc.vcxproj" following the above instructions!
