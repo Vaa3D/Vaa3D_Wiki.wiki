@@ -99,8 +99,7 @@ After decompressing the package in PATH\vaa3d_tools\v3d_main\common_lib\src_pack
 Copy all the **tiff header (.h) files** from the "tiff-4.0.2\libtiff" folder directly into "v3d_main\common_lib\include".
 
 <h4>FFTW library</h4>
-Make sure you have fftw header file (fftw3.h) in "v3d_main\common_lib\include" folder. If not, you can copy **"fftw3.h"** from the "fftw-3.1.2\api" folder into "v3d_main\common_lib\include" after you untar the fftw-3.1.2.tar.gz file in the "v3d_main\common_lib\src_packages" folder. Plugins like istitch relies on fftw library.
-
+Make sure you have fftw header file (fftw3.h) in "v3d_main\common_lib\include" folder. If not, first untar the fftw-3.1.2.tar.gz file in the "v3d_main\common_lib\src_packages" folder in the same manner as the boost and tiff libraries. You then can copy **"fftw3.h"** from the "fftw-3.1.2\api" folder into "v3d_main\common_lib\include". Plugins like istitch rely on the fftw library.
 
 <h4>libnewmat library</h4>
 Sometimes, an error relating to libnewmat occurs during the build process of Vaa3D. To solve the problem, 
@@ -125,7 +124,7 @@ Sometimes, an error regarding “cannot find inttypes.h” occurs during the bui
   * To add boost: 
     * In Configuration Properties > Linker > General > Additional Library Directories, enter the path to the Boost binaries, e.g. "..\common_lib\src_packages\boost_1_46_0\stage\lib"
   * To add hdf5:
-    * In Configuration Properties > Linker > Input > Additional Dependencies, add:
+    * In Configuration Properties > Linker > Input > Additional Dependencies, add the following lines:
 <pre><code>..\common_lib\winlib64\libhdf5.lib
 ..\common_lib\winlib64\libszip.lib
 ..\common_lib\winlib64\libzlib.lib</code></pre>
