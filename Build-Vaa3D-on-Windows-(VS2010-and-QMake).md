@@ -10,9 +10,12 @@ Below commands in this instruction should be executed in this command prompt.
 <h3>Download Vaa3D Source Code</h3>
 You need to check out source code from github code repositories, one for main Vaa3D code and one for some released plugins. You can follow the instructions for both Vaa3D program and its default plugins. Choose one of the below approaches at your convenience.
 
+First, enter the directory where you want Vaa3D to be installed.
+
 _Approach 1_ – via git commands
 
-First, make sure you have GIT installed.
+Make sure you have GIT installed.
+If not, it can be downloaded here: https://git-scm.com/downloads.
 
 ** Please use "--recursive" to clone the terafly submodule.
 <pre><code>git clone --recursive https://github.com/Vaa3D/v3d_external.git<br>
@@ -25,7 +28,17 @@ Alternatively, you can clone both "v3d_external" and "vaa3d_tools" via GitHub De
 
 
 <h3>Setup Symbolic Directory links for Building Plugins</h3>
-The vaa3d_tools contains the majority of the plugins. The plugin sources are separated from the trunk, so in order to build the plugins in vaa3d_tools into the main program using QMake (If you are using CMake, you don't need to set up the folder cross linkes, you could configure the install directories during CMake configuration time. However, many of the existing plugins can only be built with QMake right now.), the following folder setting needs to be done:
+The majority of the plug-ins are contained in the vaa3d_tools folder you previously downloaded. They are separated from the rest of the Vaa3D code and so QMake is necessary to link these into the program. To do this, the following links need to set  up. 
+
+Note: these links are not necessary if you plan to use CMake. However many of the existing plug-ins require QMake to build, so that is what we recommend using.
+
+I will use PATH to indicate the path to where the Vaa3D code is stored. Make sure you replace this variable with the path to your copy of Vaa3D.
+
+    cd PATH\vaa3d_tools
+    mklink /j  v3d_main ..\v3d_external\v3d_main
+    mklink /j  bin ..\v3d_external\bin
+    cd ..\v3d_external
+    mklink /j  released_plugins_more  ..\vaa3d_tools\released_plugins
 
 <pre><code>cd vaa3d_tools
 mklink /j  v3d_main ..\v3d_external\v3d_main
