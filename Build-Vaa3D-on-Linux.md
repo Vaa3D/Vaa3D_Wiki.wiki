@@ -122,7 +122,7 @@ sudo yum whatprovides xext<br>
 After the building,you will see the vaa3d executable under "bin" folder.
 
 But before you run "./bin/vaa3d" executable, please make sure you set the LD_LIBRARY_PATH:
-`export LD_LIBRARY_PATH= <your/local/patt/to/v3d_external>/v3d_main/common_lib/lib/`
+`export LD_LIBRARY_PATH= <your/local/path/to/v3d_external>/v3d_main/common_lib/lib/`
 
 Otherwise you might see the following error:
 `v3d_external/bin/vaa3d: error while loading shared libraries: libtiff.so.5: cannot open shared object file: No such file or directory`
