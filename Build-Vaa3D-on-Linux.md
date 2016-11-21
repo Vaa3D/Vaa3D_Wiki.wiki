@@ -53,13 +53,8 @@ QMAKESPEC=$QT4/mkspecs/&lt;spec&gt;<br>
 </code></pre>
 
 Here <QT_4.7.3_PATH> is the placeholder for the directory where Qt 4.7.3 is installed and <code>&lt;spec</code>> is the placeholder for specification. For example, <code>&lt;spec</code>> can be macx-g++ for Mac OS and linux-g++ for Linux, depending on what C++ complier you want to use.<br>
-<br>
-<br>
-<br>
-<hr />
 
-
-## Things to do for Ubuntu
+### Things to do for Ubuntu
 To compile Vaa3D on Ubuntu 16+, your GCC should be downgraded to GCC4.8 to be compatible with ITK packages used in Vaa3D. 
 ```
 $ sudo apt-get install gcc-4.8
@@ -71,6 +66,7 @@ To make sure `opengl-dev` is installed
 sudo apt-get install mesa-common-dev
 sudo apt-get install libglu1-mesa-dev
 ```
+<hr /><br><br><br>
 
 <h2><font color='blue'>Download Source Code and Build  </font></h2>
 
