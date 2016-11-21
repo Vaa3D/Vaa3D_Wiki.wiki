@@ -66,6 +66,24 @@ To make sure `opengl-dev` is installed
 sudo apt-get install mesa-common-dev
 sudo apt-get install libglu1-mesa-dev
 ```
+### Things to do for Centos/Fedora
+Note that for some Redhat based systems, such as CentOS, the standard OpenGL and GLUT library files might be missing. Thus Vaa3D might have some trouble to be built. You may need to run the following commands (or sth similar) to first get these files (also note that you may need to do this even before Qt is built and installed, as on Linux the OpenGL support in Qt is dependent on the status of the operating system)<br>
+<br>
+<pre><code>yum install freeglut<br>
+yum install mesa-libGL-devel mesa-libGLU-devel<br>
+</code></pre>
+
+On a fresh Linux (e.g. CentOS) system, you may not even have git, g++, Xext, etc. You can install them via the following commands:<br>
+<pre><code>sudo yum install git<br>
+sudo yum install gcc-c++<br>
+sudo yum install libXext-devel.x86_64<br>
+sudo yum install libXrender-devel.x86_64<br>
+</code></pre>
+
+In case you don't know the exact names of the missing system library files, you can try to search using the following command (for the xext example) to figure out the exact name(s).<br>
+<pre><code>sudo yum search  xext<br>
+sudo yum whatprovides xext<br>
+</code></pre>
 <hr /><br><br><br>
 
 <h2><font color='blue'>Download Source Code and Build  </font></h2>
@@ -108,23 +126,6 @@ The last few lines create symbolic links for necessary header files and output p
 <br>
 You may replace the "-j4" using "-j8", "-j2", or "-j16", depending on how many CPU cores your have on your machine. Note that the "make" command on some systems (e.g. Ubuntu) may not recognize the "-j" parameter. In such as case, you can just run "build.linux" without that parameter.<br>
 <br>
-Note that for some Linux systems, such as CentOS, the standard OpenGL and GLUT library files might be missing. Thus Vaa3D might have some trouble to be built. You may need to run the following commands (or sth similar) to first get these files (also note that you may need to do this even before Qt is built and installed, as on Linux the OpenGL support in Qt is dependent on the status of the operating system)<br>
-<br>
-<pre><code>yum install freeglut<br>
-yum install mesa-libGL-devel mesa-libGLU-devel<br>
-</code></pre>
-
-On a fresh Linux (e.g. CentOS) system, you may not even have git, g++, Xext, etc. You can install them via the following commands:<br>
-<pre><code>sudo yum install git<br>
-sudo yum install gcc-c++<br>
-sudo yum install libXext-devel.x86_64<br>
-sudo yum install libXrender-devel.x86_64<br>
-</code></pre>
-
-In case you don't know the exact names of the missing system library files, you can try to search using the following command (for the xext example) to figure out the exact name(s).<br>
-<pre><code>sudo yum search  xext<br>
-sudo yum whatprovides xext<br>
-</code></pre>
 
 
 
