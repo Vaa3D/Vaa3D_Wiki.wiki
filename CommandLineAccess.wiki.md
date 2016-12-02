@@ -128,3 +128,10 @@ vaa3d -h -x eswc_converter
 ```
 
 2. You may also access Vaa3D plugins from Matlab console. This depends on a yet-to-release Vaa3D-Matlab toolbox.
+
+## Run Vaa3D on servers without X Server installed
+You may see an error message `: cannot connect to X server` when you run vaa3d command on a server without X server installed. To bypass the X server check, run vaa3d with the following command instead
+
+```export DISPLAY=:30;Xvfb :30 -auth /dev/null & vaa3d -h -x PLUGIN -f ... -p ...```
+
+For further discussions, please refer to this [issue](https://github.com/Vaa3D/v3d_external/issues/6)
