@@ -66,6 +66,11 @@ To make sure `opengl-dev` is installed
 $ sudo apt-get install mesa-common-dev
 $ sudo apt-get install libglu1-mesa-dev
 ```
+To successfully build terafly on Ubuntu16, you may also need to install the libhdf5-dev
+```
+sudo apt-get install libhdf5-dev
+```
+
 ### Things to do for Centos/Fedora
 Note that for some Redhat based systems, such as CentOS, the standard OpenGL and GLUT library files might be missing. Thus Vaa3D might have some trouble to be built. You may need to run the following commands (or sth similar) to first get these files (also note that you may need to do this even before Qt is built and installed, as on Linux the OpenGL support in Qt is dependent on the status of the operating system)<br>
 <br>
