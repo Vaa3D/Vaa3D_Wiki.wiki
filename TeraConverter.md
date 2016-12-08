@@ -6,12 +6,12 @@ TeraConverter is a command-line tool for **converting** terabytes (and more) of 
 <br><br>
 
 ## Quick navigation
-<a href="https://github.com/abria/TeraStitcher/wiki/TeraConverter#download"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon_setup.png"  width="60"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/TeraConverter#download">Download and install</a>
+<a href="https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#download"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon_setup.png"  width="60"></a> | <a href="https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#download">Download and install</a>
 ------------- | -------------
-<a href="https://github.com/abria/TeraStitcher/wiki/TeraConverter#supported-file-formats"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-format.png"  width="60"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/TeraConverter#supported-file-formats">**Supported file formats**</a>
-<a href="https://github.com/abria/TeraStitcher/wiki/TeraConverter#usage"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon_help.png"  width="60"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/TeraConverter#usage">**Usage**</a>
-<a href="https://github.com/abria/TeraStitcher/wiki/TeraConverter#usage"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon_idea.png"  width="60"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/TeraConverter#demo">**Demo**</a>
-<a href="https://github.com/abria/TeraStitcher/wiki/TeraConverter#usage"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-demo.png"  width="60"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/TeraConverter#memory-requirements">**Memory requirements**</a>
+<a href="https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#supported-file-formats"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-format.png"  width="60"></a> | <a href="https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#supported-file-formats">**Supported file formats**</a>
+<a href="https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#usage"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon_help.png"  width="60"></a> | <a href="https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#usage">**Usage**</a>
+<a href="https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#usage"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon_idea.png"  width="60"></a> | <a href="https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#demo">**Demo**</a>
+<a href="https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#usage"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-demo.png"  width="60"></a> | <a href="https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#memory-requirements">**Memory requirements**</a>
 <br><br>
 
 ## Download
@@ -63,17 +63,17 @@ The image below depicts the **general schema** of the 3D (_y_-_x_-_z_) tiled for
 ## Usage
 TeraConverter is a **command line tool**. A user-friendly GUI version including most (but not all) the functionalities of the command-line version is available within [Vaa3D](www.vaa3d.org) under `Vaa3D Menu > Advanced > Big-Image-Data > TeraConverter`. Here, we describe the basic usage options of the command-line version only. For advanced options, type `teraconverter --help`.
 
-`teraconverter -s=<source> -d=<destination>` [`--sfmt`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--sfmtstring) [`--dfmt`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--dfmtstring) [[`--resolutions`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--resolutionsstring)] [[`--width`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--widthinteger---height---depth)] [[`--height`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--widthinteger---height---depth)] [[`--depth`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--widthinteger---height---depth)] [[`--H0`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--h0integer---h1---v0---v1---d0---d1)] [[`--H1`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--h0integer---h1---v0---v1---d0---d1)] [[`--V0`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--h0integer---h1---v0---v1---d0---d1)] [[`--V1`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--h0integer---h1---v0---v1---d0---d1)] [[`--D0`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--h0integer---h1---v0---v1---d0---d1)] [[`--D1`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--h0integer---h1---v0---v1---d0---d1)] [[`--parallel`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--parallel)]
+`teraconverter -s=<source> -d=<destination>` [`--sfmt`](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#--sfmtstring) [`--dfmt`](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#--dfmtstring) [[`--resolutions`](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#--resolutionsstring)] [[`--width`](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#--widthinteger---height---depth)] [[`--height`](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#--widthinteger---height---depth)] [[`--depth`](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#--widthinteger---height---depth)] [[`--H0`](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#--h0integer---h1---v0---v1---d0---d1)] [[`--H1`](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#--h0integer---h1---v0---v1---d0---d1)] [[`--V0`](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#--h0integer---h1---v0---v1---d0---d1)] [[`--V1`](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#--h0integer---h1---v0---v1---d0---d1)] [[`--D0`](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#--h0integer---h1---v0---v1---d0---d1)] [[`--D1`](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#--h0integer---h1---v0---v1---d0---d1)] [[`--parallel`](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#--parallel)]
 
 
 
 ___
 ##### `--sfmt=<string>`
-Any of the supported _input_ formats listed in the [Supported file formats](https://github.com/abria/TeraStitcher/wiki/TeraConverter#supported-file-formats) section. 
+Any of the supported _input_ formats listed in the [Supported file formats](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#supported-file-formats) section. 
 
 ___
 ##### `--dfmt=<string>`
-Any of the supported _output_ formats listed in the [Supported file formats](https://github.com/abria/TeraStitcher/wiki/TeraConverter#supported-file-formats) section.
+Any of the supported _output_ formats listed in the [Supported file formats](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#supported-file-formats) section.
 
 ___
 ##### `--resolutions=<string>`
@@ -104,9 +104,9 @@ alt="Click to play" width="100%" border="10" /></a>
 Let be
 * `Dx` and `Dy` the _x_ and _y_ dimensions of the input image `I`
 * `D` = max(`Dx`, `Dy`)
-* `L` the higher resolution layer in [`--resolutions`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--resolutionsstring)
-* `bx` = [`--width`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--widthinteger---height---depth)
-* `by` = [`--height`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--widthinteger---height---depth)
+* `L` the higher resolution layer in [`--resolutions`](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#--resolutionsstring)
+* `bx` = [`--width`](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#--widthinteger---height---depth)
+* `by` = [`--height`](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#--widthinteger---height---depth)
 * `B` the number of bytes per pixel (e.g. 1 for 8-bit, 2 for 16-bit)
 * `C` the number of channels (e.g. 1 for grayscale, 3 for RGB)
 
