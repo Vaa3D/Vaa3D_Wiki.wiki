@@ -2,7 +2,7 @@ Following is the instruction to build 64-bit Vaa3D and its plugins on Windows us
 
 ## Prerequisites
 * Microsoft Visual Studio 2013 - Free community version can be downloaded [here.](https://www.visualstudio.com/en-us/news/releasenotes/vs2013-community-vs)
-* [Qt4.8.6 source](https://download.qt.io/archive/qt/4.8/4.8.6/) - After download it, rename the folder unzipped to '4.8.6'
+* [Qt4.8.6 source](https://download.qt.io/archive/qt/4.8/4.8.6/) - After download, rename the folder that is unzipped from the package to '4.8.6'.
 * [Git](https://git-scm.com/) - This is the bash you need to communicate with Vaa3D repository. 
 * [CMake](https://cmake.org/download/) - A cross platform makefile program that allows you to generate project files for your compiler. Most program source contains CMake script (CMakeList.txt) in their packages nowadays. If the source does not provide build executable, like boost's bjam, one will need to use CMake to enable the process.
 
