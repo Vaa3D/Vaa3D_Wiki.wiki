@@ -47,7 +47,7 @@ tiff4.0.2.tar.gz is provided in the same place along with boost. Should you wish
 
 Open CMake gui, put the path of `tiff-4.0.2` in both 'Where is the source code:' and the same in 'Where to build the binaries:' fields. Click Configure, select Visual Studio 12 2013 Win64 as the generator, and then click Generate. In the same folder, **ALL_BUILD.vcxproj** will be generated. Open it with VS2013, make sure it's configured Release and x64 as the platform, then build the solution.
 
-After build, copy all headers(.h) in `tiff-4.0.2\libtiff` directly to `v3d_main\common_lib\include`.
+After build, copy all headers(.h) in `tiff-4.0.2\libtiff` to `v3d_main\common_lib\include`.
 
 ### libnewmat
 libnewmat libraries allow us to manipulate a variety of types of matrices with standard matrix operations, and is very useful for Vaa3D. It too requires users to build with their own compiler for correct symbol liking. One can generate the library with the same manner as TIFF. After build, replace the  **libnewmat.lib** in `<your Vaa3D path>\v3d_external\v3d_main\common_lib\winlib64` with the **newly generated libnewmat.lib** in `<your Vaa3D path>\v3d_external\v3d_main\jba\newmat11\Release`.
