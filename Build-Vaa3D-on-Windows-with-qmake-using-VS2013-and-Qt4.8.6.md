@@ -82,6 +82,10 @@ Now we can configure and and build Vaa3D:
 
        `..\common_lib\winlib64\libzlib.lib`
 
+ * Under C/C++ > Additional Include Directories, add the line below to allow Vaa3D to make use of HDF5:
+
+       `..\common_lib\include\hdf5-win64`
+
 5. Now build the solution.
 
 ## Build plugins
