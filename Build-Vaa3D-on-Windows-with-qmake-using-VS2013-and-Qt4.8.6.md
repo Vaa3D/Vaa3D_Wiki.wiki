@@ -58,7 +58,7 @@ Make sure fftw3.h is in `v3d_main\common_lib\include`. If not, unzip fftw-3.1.2.
 ## Configure and build Vaa3D
 The majority of the plug-ins are contained in vaa3d_tools folder. They are separated from the main body of Vaa3D and so it is necessary for qmake to link them first so that Vaa3D build can proceed. To do this, one needs to create directory links with the following lines in VS2013 x64 Native Tools Command Prompt:
 
-    cd PATH\vaa3d_tools
+    cd <your Vaa3D path>\vaa3d_tools
     mklink /j  v3d_main ..\v3d_external\v3d_main
     mklink /j  bin ..\v3d_external\bin
     cd ..\v3d_external
