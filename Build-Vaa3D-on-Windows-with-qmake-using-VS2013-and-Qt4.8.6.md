@@ -40,7 +40,7 @@ We use Boost1.57.0. It can be found at `<your Vaa3D path>\vaa3d_tools\v3d_main\c
 
 Tool set specifying is not necessary. However, it could automatically switch to different compiler even in the VS2013 command prompt instance if you have used other compiler to build boost before. This results in the libraries mistakenly generated and will fail Vaa3D build later on.
 
-Copy the whole **boost** folder to `v3d_main\common_lib\include`. 
+Copy the whole **boost** folder to `v3d_main\common_lib\include` after build finishes.
 
 ### TIFF
 tiff4.0.2.tar.gz is provided in the same place along with boost. Should you wish to use later TIFF library version, please find this page to [download](http://download.osgeo.org/libtiff/). 4.0.2 and above have all been tested and work fine with Vaa3D. 
