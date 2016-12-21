@@ -45,7 +45,7 @@ Copy the whole **boost** folder to `v3d_main\common_lib\include` after build fin
 ### TIFF
 tiff4.0.2.tar.gz is provided in the same place along with boost. Should you wish to use later TIFF library version, please find this page to [download](http://download.osgeo.org/libtiff/). 4.0.2 and above have all been tested and work fine with Vaa3D. 
 
-Open CMake gui, put the path of `tiff-4.0.2` in both 'Where is the source code:' and the same in 'Where to build the binaries:' fields. Click Configure, select Visual Studio 12 2013 Win64 as the generator, and then click Generate. In the same folder, **ALL_BUILD.vcxproj** will be generated. Open it with VS2013, make sure it's configured Release and x64 as the platform, then build the solution.
+Open CMake gui, put the path of **tiff-4.0.2** folder in both 'Where is the source code:' and the same in 'Where to build the binaries:' fields. Click Configure, select Visual Studio 12 2013 Win64 as the generator, and then click Generate. In the same folder, **ALL_BUILD.vcxproj** will be generated. Open it with VS2013, make sure it's configured Release and x64 as the platform, then build the solution.
 
 After build, copy all headers(.h) in `tiff-4.0.2\libtiff` to `v3d_main\common_lib\include`.
 
