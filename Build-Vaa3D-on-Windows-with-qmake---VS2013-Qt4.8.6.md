@@ -64,7 +64,8 @@ The majority of the plug-ins are contained in vaa3d_tools folder. They are separ
     cd ..\v3d_external
     mklink /j  released_plugins_more  ..\vaa3d_tools\released_plugins
 
-Configure and and build:
+Now we can configure and and build Vaa3D:
+
 1. Navigate to `<your Vaa3D path>\v3d_external\v3d_main\v3d`
 2. Run `qmake -tp vc vaa3d_msvc.pro`. This command creates a MS Visual Studio 2013 project file **vaa3d_msvc.vcxproj** in `v3d_main\v3d`.
 3. Open vaa3d_msvc.voxproj with VS2013, configure it Release with x64 platform.
