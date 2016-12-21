@@ -14,7 +14,7 @@ Open Git Bash and navigate to the folder where you wish to build Vaa3D. Then use
 
 ## Build Qt and essentials
 ### Qt
-Before Qt can be built, couple of system paths and environment variable have to be specified. In control panel > system, go to Advanced system settings and click on Environment Variable. Create 2 new variables as shown below:
+Before Qt can be built, couple of system paths and environment variable have to be specified. In control panel > system, go to Advanced system settings and click on Environment Variable. Create 2 new variables with the values as shown below:
 
     QTDIR=<your Qt path>\4.8.6
     QMAKESPEC=win32-msvc2013
