@@ -50,7 +50,7 @@ Open CMake gui, put the path of `tiff-4.0.2` in both 'Where is the source code:'
 After build, copy all headers(.h) in `tiff-4.0.2\libtiff` to `v3d_main\common_lib\include`.
 
 ### libnewmat
-libnewmat libraries allow us to manipulate a variety of types of matrices with standard matrix operations, and is very useful for Vaa3D. It too requires users to build with their own compiler for correct symbol liking. One can generate the library with the same manner as TIFF. After build, replace the  **libnewmat.lib** in `<your Vaa3D path>\v3d_external\v3d_main\common_lib\winlib64` with the **newly generated libnewmat.lib** in `<your Vaa3D path>\v3d_external\v3d_main\jba\newmat11\Release`.
+libnewmat libraries allow us to manipulate a variety of types of matrices with standard matrix operations, and is very useful for Vaa3D. It too requires users to build with their own compiler for correct symbol liking in later stage. One can generate the library with the same manner as TIFF. After build, replace the  **libnewmat.lib** in `<your Vaa3D path>\v3d_external\v3d_main\common_lib\winlib64` with the **newly generated libnewmat.lib** in `<your Vaa3D path>\v3d_external\v3d_main\jba\newmat11\Release`.
 
 ### FFTW
 Make sure fftw3.h is in `v3d_main\common_lib\include`. If not, unzip fftw-3.1.2.tar.gz file in `v3d_main\common_lib\src_packages` and then can copy fftw3.h from the `fftw-3.1.2\api` to `v3d_main\common_lib\include`. Plugins like istitch rely on the fftw library.
