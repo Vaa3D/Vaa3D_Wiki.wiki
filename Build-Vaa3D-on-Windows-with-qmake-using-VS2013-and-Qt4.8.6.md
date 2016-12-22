@@ -31,7 +31,7 @@ Open VS2013 x64 Native Tools Command Prompt and navigate to `<your Qt path>\4.8.
 
 Once the configuration is complete, input `nmake` to initiate the build process. If you have jom in your Qt path, it can be used to speed up building Qt. In such case, input `..\jom\jom.exe -j N` instead of `nmake`, where N refers to the number of CPU cores you wish to utilize, the larger the faster. jom is a clone of nmake that supports multiple independent commands in parallel. It can be downloaded from [here](http://download.qt.io/official_releases/jom/). 
 
-After the build process is finished, input `qmake -v` to see if your VS2013 recognizes qmake. This command should return the version number of qmake. If not, an error message saying "qmake is not recognized internal or external command" will show. It can happen when you play with different versions of Qt on the same machine. Input `PATH = <you Qt path>\4.8.6\bin` to force VS2013 to locate where qmake is.
+After the build process is finished, input `qmake -v` to see if your VS2013 recognizes qmake. This command should return the version number of qmake. If not, an error message saying "qmake is not recognized internal or external command" will show. It can happen when you play with different versions of Qt on the same machine. Navigate to `C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin\amd64` and run `vcvars64.bat` to force VS2013 to have all environment variables settled.
 
 ### Boost
 We use Boost1.57.0. It can be found at `<your Vaa3D path>\vaa3d_tools\v3d_main\common_lib\src_packages\boost_1_46_0.tar.gz`. Extract the **boost_1_57_0** folder from the zip file and navigate into it. Input `bootstrap` to start Boost.Build engine. Then use the following line to build boost libraries:
