@@ -34,7 +34,7 @@ Once the configuration is complete, input `nmake` to initiate the build process.
 After the build process is finished, input `qmake -v` to see if your VS2013 recognizes qmake. This command should return the version number of qmake. If not, an error message saying "qmake is not recognized internal or external command" will show. It can happen when you play with different versions of Qt on the same machine. Navigate to `C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin\amd64` and run `vcvars64.bat` to force VS2013 to have all environment variables settled. **It is necessary to have VS2013 recognize qmake for that Vaa3D and all plugins are created in Qt project format, and VS2013 needs qmake to generate proper visual studio project files so that they can be compiled**.
 
 ### Boost
-We use Boost1.57.0. It can be found at `<your Vaa3D path>\vaa3d_tools\v3d_main\common_lib\src_packages\boost_1_46_0.tar.gz`. Extract the **boost_1_57_0** folder from the zip file and navigate into it. Input `bootstrap` to start Boost.Build engine. Then use the following line to build boost libraries:
+We use Boost1.57.0. It can be found at `<your Vaa3D path>\vaa3d_tools\v3d_main\common_lib\src_packages\boost_1_57_0.tar.gz`. Extract the **boost_1_57_0** folder from the zip file and navigate into it. Input `bootstrap` to start Boost.Build engine. Then use the following line to build boost libraries:
 
     bjam --toolset=msvc-12.0
 
