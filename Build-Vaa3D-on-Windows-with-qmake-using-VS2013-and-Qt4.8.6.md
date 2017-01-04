@@ -12,6 +12,14 @@ Open Git Bash and navigate to the folder where you wish to build Vaa3D. Then use
     git clone --recursive https://github.com/Vaa3D/v3d_external.git
     git clone https://github.com/Vaa3D/vaa3d_tools.git
 
+The majority of the plug-ins are contained in vaa3d_tools folder. They are separated from the main body of Vaa3D and so it is necessary for qmake to link them first so the building process can proceed. To do this, one needs to create directory links with the following lines in VS2013 x64 Native Tools Command Prompt:
+
+    cd <your Vaa3D path>\vaa3d_tools
+    mklink /j  v3d_main ..\v3d_external\v3d_main
+    mklink /j  bin ..\v3d_external\bin
+    cd ..\v3d_external
+    mklink /j  released_plugins_more  ..\vaa3d_tools\released_plugins
+
 ## Build Qt and essentials
 ### Qt
 Before Qt can be built, couple of system paths and environment variable have to be specified. In control panel > system, go to Advanced system settings and click on Environment Variable. Create 2 new variables with the values as shown below:
@@ -56,16 +64,6 @@ Newmat libraries allow us to manipulate a variety of types of matrices with stan
 Make sure fftw3.h is in `v3d_main\common_lib\include`. If not, unzip fftw-3.1.2.tar.gz file in `v3d_main\common_lib\src_packages` and then copy fftw3.h from `fftw-3.1.2\api` to `v3d_main\common_lib\include`. Plugins like istitch rely on the fftw library.
 
 ## Configure and build Vaa3D
-The majority of the plug-ins are contained in vaa3d_tools folder. They are separated from the main body of Vaa3D and so it is necessary for qmake to link them first so that Vaa3D build can proceed. To do this, one needs to create directory links with the following lines in VS2013 x64 Native Tools Command Prompt:
-
-    cd <your Vaa3D path>\vaa3d_tools
-    mklink /j  v3d_main ..\v3d_external\v3d_main
-    mklink /j  bin ..\v3d_external\bin
-    cd ..\v3d_external
-    mklink /j  released_plugins_more  ..\vaa3d_tools\released_plugins
-
-Now we can configure and build Vaa3D:
-
 1. Navigate to `<your Vaa3D path>\v3d_external\v3d_main\v3d`
 2. Run `qmake -tp vc vaa3d_msvc.pro`. This command creates a MS Visual Studio 2013 project file **vaa3d_msvc.vcxproj** in `v3d_main\v3d`.
 3. Open vaa3d_msvc.voxproj with VS2013, configure it Release with x64 platform.
