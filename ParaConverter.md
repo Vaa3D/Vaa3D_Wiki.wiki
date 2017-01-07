@@ -2,12 +2,14 @@
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> see the [Limitations](https://github.com/abria/TeraStitcher/wiki/ParaConverter#limitations) section for more details.<br><br>
 
 ## Prerequisites
-* a working MPI implementation. We suggest Open-MPI v1.10 ([download](https://www.open-mpi.org/software/ompi/v1.10/) and [installation instructions](https://wiki.helsinki.fi/display/HUGG/Open+MPI+install+on+Mac+OS+X)).<br>
-> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> If you are using CentOS or RedHat, there is a [*bug*](https://bugzilla.redhat.com/show_bug.cgi?id=1148992) in the preinstalled `mpich`. Please remove any MPI installation and then install `openmpi` with `yum install mpi4py-openmpi`. To enable `openmpi`, run `module load mpi/openmpi-x86_64` or `module load mpi/openmpi-x86_64` (if you don't have the `module` utility, install it with `yum install environment-modules`). <br>
+1. a working MPI implementation. We suggest Open-MPI v1.10 ([download](https://www.open-mpi.org/software/ompi/v1.10/) and [installation instructions](https://wiki.helsinki.fi/display/HUGG/Open+MPI+install+on+Mac+OS+X)). To check that your MPI works and which implementation is running, just type 'mpirun --version' or 'mpiexec --version'. You should also check that you have a working 'mpicc' compiler: just type 'mpicc' and check if it can execute. <br>
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> If you are using CentOS or RedHat, there is a [known bug](https://bugzilla.redhat.com/show_bug.cgi?id=1148992) in the preinstalled `mpich` which may conflict with the requirement #3. Please remove any existing MPI installation and then install `openmpi` with `yum install mpi4py-openmpi`. To enable `openmpi`, run `module load mpi/openmpi-x86_64` or `module load mpi/openmpi-x86_64` (if you don't have the `module` utility, install it with `yum install environment-modules`). <br> 
 
-* Python 2.6, 2.7, 3.2 or above. We suggest Python 2.7.12 ([download](https://www.python.org/downloads/release/python-2712/)).
-* MPI for Python (`mpi4py`, [installation instructions](https://mpi4py.readthedocs.io/en/stable/install.html))
-* a working TeraConverter executable ([download](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#download)) in the system `PATH` (i.e. you must be able to call `teraconverter` from command-line from any place)<br><br>
+2. Python 2.6, 2.7, 3.2 or above. We suggest Python 2.7.12 ([download](https://www.python.org/downloads/release/python-2712/)).
+*
+3. MPI for Python (`mpi4py`, [installation instructions](https://mpi4py.readthedocs.io/en/stable/install.html))
+
+4. a working TeraConverter executable ([download](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#download)) in the system `PATH` (i.e. you must be able to call `teraconverter` from command-line from any place)<br><br>
 
 ## Download
 Download [`paraconverter.py`](https://www.dropbox.com/s/h5oqeihwg1fqvph/paraconverter.py?dl=1).<br><br>
