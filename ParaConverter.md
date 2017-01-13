@@ -18,9 +18,9 @@ Download [`paraconverter.py`](https://www.dropbox.com/s/h5oqeihwg1fqvph/paraconv
 **`mpirun`** **`-np`** `<number of processes+1>` **`python`** `<paraconverter.py path>` `<teraconverter options>`
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> the number of processes must be increased by 1 because the approach is master/slave and one `mpi` process must be dedicated to act as a master.
 
-> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> any TeraConverter option can be provided (see [Usage](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#usage)) except the data [subset selection](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#--h0integer---h1---v0---v1---d0---d1) options.
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20">you need writing permissions on the path where you launch the mpirun command.
 
-> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20">you need writing permissions on the path where you launch the mpirun command<br><br>
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> any TeraConverter option can be provided (see [Usage](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#usage)) except the data [subset selection](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#--h0integer---h1---v0---v1---d0---d1) options.<br><br>
 
 ## Demo
 * download and unpack the example dataset at [this link](https://drive.google.com/file/d/0Bw_NEuFt5pE6QTNkQ1phSmExaG8/view?usp=sharing)
