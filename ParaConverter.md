@@ -20,7 +20,7 @@ Download [`paraconverter.py`](https://www.dropbox.com/s/h5oqeihwg1fqvph/paraconv
 
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> any TeraConverter option can be provided (see [Usage](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#usage)) except the data [subset selection](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter#--h0integer---h1---v0---v1---d0---d1) options.
 
-> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20">you need writing permissions on the path from which you launch the mpirun command<br><br>
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20">you need writing permissions on the path where you launch the mpirun command<br><br>
 
 ## Demo
 * download and unpack the example dataset at [this link](https://drive.google.com/file/d/0Bw_NEuFt5pE6QTNkQ1phSmExaG8/view?usp=sharing)
