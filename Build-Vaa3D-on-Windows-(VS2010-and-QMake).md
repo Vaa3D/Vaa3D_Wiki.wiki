@@ -44,6 +44,7 @@ Run the following lines of code in the Visual Studio command line:
 
 <h3>Prepare the pre-requisites</h3>
 <h4>Qt</h4>
+* **Note: If there exists a newer version of Visual Studio in your system, you must have VS2010 SP1 installed in order to properly build Qt from VS2010 command prompt. [Download VS2010 Service Pack 1 here.](https://www.microsoft.com/en-us/download/details.aspx?id=23691)**
 * Download the source code of Qt 4.7.2 from http://download.qt.io/archive/qt/4.7/qt-everywhere-opensource-src-4.7.2.zip and uncompress it.
 * Copy contents of the folder "qt-everywhere-opensource-src-4.7.2" to the directory where you intend to install Qt. In our case this is "C:\Qt\4.7.2".
 * Set up environmental variables
@@ -93,7 +94,7 @@ If the tiff library is not present, you can download it from http://download.osg
 After decompressing the package in PATH\vaa3d_tools\v3d_main\common_lib\src_packages\ execute the following lines of code in the Visual Studio Command Tool to build the library:
 
     cd tiff-4.0.2
-    nnmake /f makefile.vc clean
+    nmake /f makefile.vc clean
     nmake /f makefile.vc
 
 Copy all the **tiff header (.h) files** from the "tiff-4.0.2\libtiff" folder directly into "v3d_main\common_lib\include".
