@@ -7,3 +7,5 @@ Please check the following 3 pages:
 The Instructions for using Visual Studio and CMake will be added soon.
 
 If you use other compilers, such as MinGW, the process is simpler and you can check the Mac/Linux build methods as references.
+
+For building the [Mozak version of Vaa3d](https://gitlab.com/cgs-neurons/Vaa3D-CGS), the [Mozak Team](https://www.mozak.science/about) annotated build instructions for their repo [here](https://github.com/zuomingshi/Vaa3D_Wiki/wiki/BuildVaa3d.wiki).  This was confirmed by @berl to work with VS 2008 and Qt 4.7.2 on 2017.02.06
