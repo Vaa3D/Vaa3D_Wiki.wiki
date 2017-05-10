@@ -15,11 +15,7 @@ TeraConverter is a command-line tool for **converting** terabytes (and more) of 
 <br><br>
 
 ## Download
-Platform | O.S.| File                                 
-------------- | ------------- | ------------- 
-`x64`| `Windows 7`+ | [teraconverter.exe](https://www.dropbox.com/s/77bzmyhw5uvrcb3/teraconverter.exe?dl=1)
-`x86_64`| `Linux Redhat`/`Fedora`/`Ubuntu`/`CentOS` | [teraconverter](https://www.dropbox.com/s/xjsjvwz5tpqic61/teraconverter?dl=1)
-`x86_64`| `MacOS X 10.6`+| [teraconverter](https://www.dropbox.com/s/07ujqsrw148ksp6/teraconverter?dl=1)
+You can find the latest TeraConverter build within the `TeraStitcher-portable` package available at [this link](https://github.com/abria/TeraStitcher/wiki/Binary-packages#terastitcher-portable-no-gui--only-command-line-tools).  
 
 Alternatively, you can build TeraConverter [from source](https://github.com/abria/TeraStitcher/wiki/Get-and-build-source-code) along with TeraStitcher by enabling `WITH_UTILITY_MODULE_teraconverter` at CMake time.
 <br><br>
