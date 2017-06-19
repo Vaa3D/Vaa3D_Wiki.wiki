@@ -49,7 +49,7 @@ Note: If there exists a newer version of Visual Studio in your system, you must 
 <h4>Qt</h4>
 
 * Download the source code of Qt 4.7.2 from http://download.qt.io/archive/qt/4.7/qt-everywhere-opensource-src-4.7.2.zip and uncompress it.
-* Copy contents of the folder "qt-everywhere-opensource-src-4.7.2" to the directory where you intend to install Qt. In our case this is "C:\Qt\4.7.2".
+* Copy contents of the folder "qt-everywhere-opensource-src-4.7.2" to the directory where you intend to install Qt. In our case this is **C:\Qt\4.7.2**.
 * Set up environmental variables
 <pre><code>QTDIR=C:\Qt\4.7.2
 QMAKESPEC=win32-msvc2010
