@@ -30,7 +30,7 @@ Alternatively, you can clone both "v3d_external" and "vaa3d_tools" via GitHub De
 <h3>Setup Symbolic Directory links for Building Plugins</h3>
 The majority of the plug-ins are contained in the vaa3d_tools folder that you previously downloaded. They are separated from the rest of the Vaa3D code. Thus it is necessary to link QMake to these program. To do this, the following links need to be set up. 
 
-Note: these links are not necessary if you plan to use CMake. However, many of the plug-ins require QMake to build, hence using QMake is more recommended.
+Note: these links are not necessary if you plan to use CMake. However, many of the plug-ins require QMake to build, hence using QMake is recommended.
 
 Here we use 'PATH' to indicate the path to where the Vaa3D code is stored. Make sure you have this variable set up accordingly to your local machine. Then run the following lines of code in the command prompt window:
 
@@ -81,16 +81,16 @@ Copy the **"boost" folder** into `v3d_main\common_lib\include` after boost is su
 
 A zipped version of the TIFF library should exist in the following place: `PATH\vaa3d_tools\v3d_main\common_lib\src_packages\tiff-4.0.2.tar.gz`. If the tiff library is not present, you can download it from http://download.osgeo.org/libtiff/ Note: You can choose newer version of TIFF library. Our test is up to 4.0.6 at the moment.
 
-After decompressing the package to PATH\vaa3d_tools\v3d_main\common_lib\src_packages\ navigate to your tiff folder in VS command prompt, then execute the following lines to build the library:
+After decompressing the package to `PATH\vaa3d_tools\v3d_main\common_lib\src_packages\` navigate to your tiff folder in VS command prompt, then execute the following lines to build the library:
 
     nmake /f makefile.vc clean
     nmake /f makefile.vc
 
-Copy all the **tiff header (.h) files** from the "tiff-4.0.2\libtiff" folder directly into "v3d_main\common_lib\include".
+Copy all the **tiff header (.h) files** from `tiff-4.0.2\libtiff` directly to `v3d_main\common_lib\include`.
 
 <h4>FFTW library</h4>
 
-Make sure you have fftw header file (fftw3.h) in `v3d_main\common_lib\include` folder. If not, first uncompress the fftw-3.1.2.tar.gz file in the "v3d_main\common_lib\src_packages" folder in the same manner as the boost and tiff libraries. You then can copy **fftw3.h** from **fftw-3.1.2\api** to **v3d_main\common_lib\include**. Plugins like istitch rely on the fftw library.
+Make sure you have fftw header file **fftw3.h** in `v3d_main\common_lib\include`. If not, first uncompress the fftw-3.1.2.tar.gz file in `v3d_main\common_lib\src_packages` with the same manner as the boost and tiff libraries. You then can copy **fftw3.h** from `fftw-3.1.2\api` to `v3d_main\common_lib\include`. Plugins like istitch rely on the fftw library.
 
 <h4>libnewmat library</h4>
 
@@ -109,9 +109,8 @@ Depending on individual case, an error regarding “cannot find inttypes.h” mi
   * Choose building in "Release" mode in MS Visual Studio 2010.
   * Choose building in "x64" (for 64bit building) mode in vaa3d_msvc Property Pages (by right-click v3d_msvc project icon in the left column in workspace in MS Visual Studio 2010) or just on the toolbar. If “x64” mode does not exist, create one by choosing 'New' and then copying the previous configuration settings.
 * Before running, make sure your boost library directory is correctly specified in project settings: 
-    * Properties > Linker > General > Additional Library Directories, check and set your boost version accordingly: **..\common_lib\src_packages\boost_1_<YOUR_BOOST_VERSION_NUMBER>_0\stage\lib**
-
-**_If you are using boost 1.46.0, no changes need to make here._**
+    * **_If you are using boost 1.46.0, no changes need to make here._**
+    * In Properties > Linker > General > Additional Library Directories, check and set your boost version accordingly: **..\common_lib\src_packages\boost_1_<YOUR_BOOST_VERSION_NUMBER>_0\stage\lib**
 
   * Now hit build button to start building process.
 
