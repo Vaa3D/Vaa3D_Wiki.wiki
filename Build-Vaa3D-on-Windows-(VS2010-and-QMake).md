@@ -75,7 +75,7 @@ After decompressing the boost library, in the Visual Studio Command prompt navig
 
 **Note:** If you have previously used other version of VS tool to build boost, it will automatically switch to your last settings. In case that it happens, you need to specify tool set to have boost built with desired VS compiler version: `bjam --toolset=msvc-10.0`.
 
-Copy the **"boost" folder** into "v3d_main\common_lib\include".
+Copy the **"boost" folder** into `v3d_main\common_lib\include` after boost is successfully built. 
 
 <h4>TIFF library</h4>
 
