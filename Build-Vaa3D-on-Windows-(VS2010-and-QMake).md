@@ -1,4 +1,5 @@
 <hr />
+
 This is an instruction to build a **64-bit** Vaa3D and its plugins on **Windows**, using **QMake** and **MS Visual Studio 2010**.
 
 
