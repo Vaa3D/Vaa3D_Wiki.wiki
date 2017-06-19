@@ -5,8 +5,6 @@ This is an instruction to build a **64-bit** Vaa3D and its plugins on **Windows*
 <h3><font color='blue'>Open a 64-bit command prompt</font></h3>
 Open "Visual Studio 2010 x64 Win64 Command Prompt" (for 64bit building) window. **All commands throughout this instruction are meant to be executed in this command prompt.**
 
-Below commands in this instruction should be executed in this command prompt.
-
 <h3>Download Vaa3D Source Code</h3>
 You need to check out source code from github code repositories, one for main Vaa3D code and one for some released plugins. You can follow the instructions for both Vaa3D program and its default plugins. Choose one of the below approaches at your convenience.
 
