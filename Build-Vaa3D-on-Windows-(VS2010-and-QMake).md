@@ -1,9 +1,9 @@
 <hr />
-Follow this instruction to build a **64-bit** Vaa3D and its plugins on **Windows**, using **QMake** and **MS Visual Studio 2010**.
+This is an instruction to build a **64-bit** Vaa3D and its plugins on **Windows**, using **QMake** and **MS Visual Studio 2010**.
 
 
 <h3><font color='blue'>Open a 64-bit command prompt</font></h3>
-Open "Visual Studio 2010 x64 Win64 Command Prompt" (for 64bit building) window from "MS Visual Studio 2010 -> Visual Studio Tools" menu item in Windows Start menu.
+Open "Visual Studio 2010 x64 Win64 Command Prompt" (for 64bit building) window. **All commands throughout this instruction are meant to be executed in this command prompt.**
 
 Below commands in this instruction should be executed in this command prompt.
 
