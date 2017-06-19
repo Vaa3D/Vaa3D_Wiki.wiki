@@ -43,7 +43,7 @@ Here we use 'PATH' to indicate the path to where the Vaa3D code is stored. Make 
 <h3>Prepare the pre-requisites</h3>
 
 <h4>Microsoft Visual Studio 2010</h4> 
-Note: If there exists a newer version of Visual Studio in your system, you must have VS2010 SP1 installed in order to properly build Qt from VS2010 command prompt.
+Note: If there exists a newer version of Visual Studio in your system, you must have **VS2010 SP1** installed in order to properly build Qt from VS2010 command prompt.
 
 <h4>Qt</h4>
 
