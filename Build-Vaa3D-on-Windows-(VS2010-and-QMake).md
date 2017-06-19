@@ -111,6 +111,8 @@ Depending on individual case, an error regarding “cannot find inttypes.h” mi
 * Before running, make sure your boost library directory is correctly specified in project settings: 
     * Properties > Linker > General > Additional Library Directories, check and set your boost version accordingly: **..\common_lib\src_packages\boost_1_<YOUR_BOOST_VERSION_NUMBER>_0\stage\lib**
 
+**_If you are using boost 1.46.0, no changes need to make here._**
+
   * Now hit build button to start building process.
 
 <h3>Build plugins</h3>
