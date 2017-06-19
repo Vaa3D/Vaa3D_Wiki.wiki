@@ -103,8 +103,8 @@ Depending on individual case, an error regarding “cannot find inttypes.h” mi
 <h3>Build Vaa3D</h3>
 
 * Enter "PATH\v3d_external\v3d_main\v3d" folder.
-* Run "qmake -tp vc vaa3d_msvc.pro". This command creates a MS Visual Studio 2010 project file " vaa3d_msvc.vcxproj" in "v3d_main\v3d" folder.
-* Use MS Visual Studio 2010 to open "vaa3d_msvc.vcxproj".
+* Run `qmake -tp vc vaa3d_msvc.pro`. This command creates a MS Visual Studio 2010 project file " vaa3d_msvc.vcxproj" in "v3d_main\v3d" folder.
+* Use MS Visual Studio 2010 to open **vaa3d_msvc.vcxproj**.
 * Under Build -> Configuration Manager:
   * Choose building in "Release" mode in MS Visual Studio 2010.
   * Choose building in "x64" (for 64bit building) mode in vaa3d_msvc Property Pages (by right-click v3d_msvc project icon in the left column in workspace in MS Visual Studio 2010) or just on the toolbar. If “x64” mode does not exist, create one by choosing 'New' and then copying the previous configuration settings.
