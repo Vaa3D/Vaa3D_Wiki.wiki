@@ -88,17 +88,9 @@ After decompressing the package to `PATH\vaa3d_tools\v3d_main\common_lib\src_pac
 
 Copy all the **tiff header (.h) files** from `tiff-4.0.2\libtiff` directly to `v3d_main\common_lib\include`.
 
-<h4>FFTW library</h4>
-
-Make sure you have fftw header file **fftw3.h** in `v3d_main\common_lib\include`. If not, first uncompress the fftw-3.1.2.tar.gz file in `v3d_main\common_lib\src_packages` with the same manner as the boost and tiff libraries. You then can copy **fftw3.h** from `fftw-3.1.2\api` to `v3d_main\common_lib\include`. Plugins like istitch rely on the fftw library.
-
 <h4>libnewmat library</h4>
 
 * Go to `PATH\v3d_external\v3d_main\common_lib\winlib64`, replace the original libnewmat.lib by renaming **libnewmat_VS2010.lib** to **libnewmat.lib**. 
-
-<h4>HDF5 library</h4>
-
-Depending on individual case, an error regarding “cannot find inttypes.h” might occur during the build process of Vaa3D. To prevent this, download  it from https://code.google.com/archive/p/msinttypes/downloads and put it in the HDF5 header folder, which is at `PATH\vaa3d_tools\v3d_main\common_lib\include\hdf5`.
 
 <h3>Build Vaa3D</h3>
 
