@@ -46,7 +46,7 @@ Here we use 'PATH' to indicate the path to where the Vaa3D code is stored. Make 
 
 Note: If there exists a newer version of Visual Studio in your system, you must have **VS2010 SP1** installed in order to properly build Qt from VS2010 command prompt.
 
-<h4>Qt</h4>
+<h4>1. Qt</h4>
 
 * Download the source code of Qt 4.7.2 from http://download.qt.io/archive/qt/4.7/qt-everywhere-opensource-src-4.7.2.zip and uncompress it.
 * Copy contents of the folder "qt-everywhere-opensource-src-4.7.2" to the directory where you intend to install Qt. In our case this is **C:\Qt\4.7.2**.
@@ -64,7 +64,7 @@ configure -debug-and-release -opensource -platform win32-msvc2010
 </code></pre>
 Where N is number of CPU cores you want to utilize for Qt compilation. Larger is better. (If not using jom, just input `nmake` to proceed.) For more information on building Qt, please refer to http://www.holoborodko.com/pavel/2011/02/01/how-to-compile-qt-4-7-with-visual-studio-2010/.
 
-<h4>Boost library</h4>
+<h4>2. Boost library</h4>
 
 A zipped version of boost should exist in the following place: `PATH\vaa3d_tools\v3d_main\common_lib\src_packages\boost_1_46_0.tar.gz`. If boost is not present, you can download it from http://www.boost.org/users/download/#history. Note: You can choose newer version of boost. Our test is up to 1.57.0 at the moment.
 
@@ -77,7 +77,7 @@ After decompressing the boost library, in the Visual Studio Command prompt navig
 
 Copy the **"boost" folder** into `v3d_main\common_lib\include` after boost is successfully built. 
 
-<h4>TIFF library</h4>
+<h4>3. TIFF library</h4>
 
 A zipped version of the TIFF library should exist in the following place: `PATH\vaa3d_tools\v3d_main\common_lib\src_packages\tiff-4.0.2.tar.gz`. If the tiff library is not present, you can download it from http://download.osgeo.org/libtiff/ Note: You can choose newer version of TIFF library. Our test is up to 4.0.6 at the moment.
 
@@ -88,7 +88,7 @@ After decompressing the package to `PATH\vaa3d_tools\v3d_main\common_lib\src_pac
 
 Copy all the **tiff header (.h) files** from `tiff-4.0.2\libtiff` directly to `v3d_main\common_lib\include`.
 
-<h4>libnewmat library</h4>
+<h4>4. libnewmat library</h4>
 
 * Go to `PATH\v3d_external\v3d_main\common_lib\winlib64`, replace the original libnewmat.lib by renaming **libnewmat_VS2010.lib** to **libnewmat.lib**. 
 
