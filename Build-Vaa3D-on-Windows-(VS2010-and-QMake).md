@@ -88,9 +88,13 @@ After decompressing the package to `PATH\vaa3d_tools\v3d_main\common_lib\src_pac
 
 Copy all the **tiff header (.h) files** from `tiff-4.0.2\libtiff` directly to `v3d_main\common_lib\include`.
 
-<h4>4. libnewmat library</h4>
+<h4>4. libnewmat library and other essential headers</h4>
+
+VC++ compilers often require specialized libraries and headers that are only for them, including libnewmat.lib and certain headers. For simplifying the building procedure, we prepared these VC++ required files in the repository. Users only need to go to the locations and rename them so that your VC++ compiler can find them.
 
 * Go to `PATH\v3d_external\v3d_main\common_lib\winlib64`, replace the original libnewmat.lib by renaming **libnewmat_VS2010.lib** to **libnewmat.lib**. 
+
+* Go to `PATH\v3d_external\v3d_main\common_lib\include\hdf5`, replace the original inttypes.h by renaming **inttypes_VS.h** to **inttypes.h**.
 
 <h3>Build Vaa3D</h3>
 
