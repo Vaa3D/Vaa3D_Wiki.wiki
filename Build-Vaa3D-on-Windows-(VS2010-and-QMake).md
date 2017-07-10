@@ -94,7 +94,7 @@ VC++ compilers often require specialized libraries and headers that are only for
 
 * Go to `PATH\v3d_external\v3d_main\common_lib\winlib64`, replace the original libnewmat.lib by renaming **libnewmat_VS2010.lib** to **libnewmat.lib**. 
 
-* Go to `PATH\v3d_external\v3d_main\common_lib\include\hdf5`, replace the original inttypes.h by renaming **inttypes_VS.h** to **inttypes.h**.
+* Go to `PATH\v3d_external\v3d_main\common_lib\include\hdf5`, rename **inttypes_VS.h** to **inttypes.h**.
 
 <h3>Build Vaa3D</h3>
 
