@@ -79,7 +79,9 @@ In case you cannot compile the required Qt library on Windows, you can get Qt fr
 
 Ensure that if you have a 32bit system, you will need the 32bit installer; if you have a 64bit Windows system, you should download the 64bit installer.<br>
 <br>
-2. Add Qt’s bin directory to your system PATH environment variable, so that on a command line window you can find “qmake” command. 3. Select and run the 32bit or 64bit command line Terminal in the Visual Studio 2008 (or similar compilers) folder. This will give you a command line window.<br>
+2. Add Qt’s bin directory to your system PATH environment variable, so that on a command line window you can find “qmake” command.<br>
+<br>
+3. Select and run the 32bit or 64bit command line Terminal in the Visual Studio 2008 (or similar compilers) folder. This will give you a command line window.<br>
 <br><br>
 
 
