@@ -58,8 +58,12 @@ Open CMake gui, put the path of **tiff-4.0.2** folder in both 'Where is the sour
 
 After build, copy all headers(.h) in `tiff-4.0.2\libtiff` to `v3d_main\common_lib\include`.
 
-### Newmat
-Newmat libraries allow us to manipulate a variety of types of matrices with standard matrix operations, and is very useful for Vaa3D. It too requires users to build with their own compiler for correct symbol liking in later stage. One can generate the library with the same manner as TIFF. After build, rename the newly generated **newmat11.lib** in `<your Vaa3D path>\v3d_external\v3d_main\jba\newmat11\Release` to **libnewmat.lib**, and then replace the original **libnewmat.lib** in `<your Vaa3D path>\v3d_external\v3d_main\common_lib\winlib64` with the new one.
+### Newmat and Other Essentials
+Newmat libraries allow us to operate various type of matrices and is very useful for Vaa3D. It also requires users to build with their own compiler for correct symbol liking in later building stage. For simplifying the building procedure, we prepared these VC++ required files in the repository. Users only need to go to the locations and rename them so that your VC++ compiler can find them.
+
+* Go to `PATH\v3d_external\v3d_main\common_lib\winlib64`, replace the original libnewmat.lib by renaming **libnewmat_VS2013.lib** to **libnewmat.lib**. 
+
+* Go to `PATH\v3d_external\v3d_main\common_lib\include\hdf5`, rename **inttypes_VS.h** to **inttypes.h**.
 
 ## Configure and build Vaa3D
 1. Navigate to `<your Vaa3D path>\v3d_external\v3d_main\v3d`
