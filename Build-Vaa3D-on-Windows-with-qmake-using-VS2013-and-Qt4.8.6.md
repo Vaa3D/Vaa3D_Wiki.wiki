@@ -74,7 +74,7 @@ Newmat libraries allow us to operate various type of matrices and is very useful
   * Choose building in "Release" mode in MS Visual Studio 2013.
   * Choose building in "x64" (for 64bit building) mode in vaa3d_msvc Property Pages, or just select from the building platform located in the toolbar. If “x64” mode does not exist, create one by choosing 'New' and then copying the previous configuration settings.
 * Before running, make sure your boost library directory is correctly specified in project settings: 
-    * **_If you are using boost 1.46.0 by default, no need make any changes here._**
+    * **_If you are using boost 1.46.0 by default, no need to make any changes here._**
     * In Properties > Linker > General > Additional Library Directories, check and set your boost version accordingly: **..\common_lib\src_packages\boost_1_<YOUR_BOOST_VERSION_NUMBER>_0\stage\lib**
 
   * Now hit build button to start building process.
