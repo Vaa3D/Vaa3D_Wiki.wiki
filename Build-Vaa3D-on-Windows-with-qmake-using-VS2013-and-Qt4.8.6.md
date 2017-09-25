@@ -21,7 +21,7 @@ The majority of the plug-ins are contained in vaa3d_tools folder. They are separ
     cd ..\v3d_external
     mklink /j  released_plugins_more  ..\vaa3d_tools\released_plugins
 
-## Build Qt and essentials
+## Build Qt and Essentials
 ### Qt
 Before Qt can be built, couple of system paths and environment variable have to be specified. In control panel > system, go to Advanced system settings and click on Environment Variable. Create 2 new variables with the values as shown below:
 
@@ -65,28 +65,19 @@ Newmat libraries allow us to operate various type of matrices and is very useful
 
 * Go to `PATH\v3d_external\v3d_main\common_lib\include\hdf5`, rename **inttypes_VS.h** to **inttypes.h**.
 
-## Configure and build Vaa3D
-1. Navigate to `<your Vaa3D path>\v3d_external\v3d_main\v3d`
-2. Run `qmake -tp vc vaa3d_msvc.pro`. This command creates a MS Visual Studio 2013 project file **vaa3d_msvc.vcxproj** in `v3d_main\v3d`.
-3. Open vaa3d_msvc.voxproj with VS2013, configure it Release with x64 platform.
-4. Open vaa3d_msvc project property pages:
- * Under Linker > Gerneral, add this line to Additional Library Directories to make boost libraries accessible:
+<h3>Configure and Build Vaa3D</h3>
 
-        `..\common_lib\src_packages\boost_1_57_0\stage\lib`
+* Enter "PATH\v3d_external\v3d_main\v3d" folder.
+* Run `qmake -tp vc vaa3d_msvc.pro`. This command creates a MS Visual Studio 2010 project file " vaa3d_msvc.vcxproj" in "v3d_main\v3d" folder.
+* Use MS Visual Studio 2010 to open **vaa3d_msvc.vcxproj**.
+* Under Build -> Configuration Manager:
+  * Choose building in "Release" mode in MS Visual Studio 2010.
+  * Choose building in "x64" (for 64bit building) mode in vaa3d_msvc Property Pages (by right-click v3d_msvc project icon in the left column in workspace in MS Visual Studio 2010) or just on the toolbar. If “x64” mode does not exist, create one by choosing 'New' and then copying the previous configuration settings.
+* Before running, make sure your boost library directory is correctly specified in project settings: 
+    * **_If you are using boost 1.46.0 by default, no need make any changes here._**
+    * In Properties > Linker > General > Additional Library Directories, check and set your boost version accordingly: **..\common_lib\src_packages\boost_1_<YOUR_BOOST_VERSION_NUMBER>_0\stage\lib**
 
- * Under Linker > Input > Additional Dependencies, add the following 3 libraries:
-
-       `..\common_lib\winlib64\libhdf5.lib`
-       
-       `..\common_lib\winlib64\libszip.lib`
-
-       `..\common_lib\winlib64\libzlib.lib`
-
- * Under C/C++ > Additional Include Directories, add the line below to allow Vaa3D to make use of HDF5:
-
-       `..\common_lib\include\hdf5-win64`
-
-5. Now build the solution.
+  * Now hit build button to start building process.
 
 ## Build plugins
 Execute the following commands in the Visual Studio command prompt:
