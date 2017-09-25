@@ -69,10 +69,10 @@ Newmat libraries allow us to operate various type of matrices and is very useful
 
 * Enter "PATH\v3d_external\v3d_main\v3d" folder.
 * Run `qmake -tp vc vaa3d_msvc.pro`. This command creates a MS Visual Studio 2010 project file " vaa3d_msvc.vcxproj" in "v3d_main\v3d" folder.
-* Use MS Visual Studio 2010 to open **vaa3d_msvc.vcxproj**.
+* Use MS Visual Studio 2013 to open **vaa3d_msvc.vcxproj**.
 * Under Build -> Configuration Manager:
-  * Choose building in "Release" mode in MS Visual Studio 2010.
-  * Choose building in "x64" (for 64bit building) mode in vaa3d_msvc Property Pages (by right-click v3d_msvc project icon in the left column in workspace in MS Visual Studio 2010) or just on the toolbar. If “x64” mode does not exist, create one by choosing 'New' and then copying the previous configuration settings.
+  * Choose building in "Release" mode in MS Visual Studio 2013.
+  * Choose building in "x64" (for 64bit building) mode in vaa3d_msvc Property Pages, or just select from the building platform located in the toolbar. If “x64” mode does not exist, create one by choosing 'New' and then copying the previous configuration settings.
 * Before running, make sure your boost library directory is correctly specified in project settings: 
     * **_If you are using boost 1.46.0 by default, no need make any changes here._**
     * In Properties > Linker > General > Additional Library Directories, check and set your boost version accordingly: **..\common_lib\src_packages\boost_1_<YOUR_BOOST_VERSION_NUMBER>_0\stage\lib**
