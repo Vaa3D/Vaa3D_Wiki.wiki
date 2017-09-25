@@ -65,7 +65,7 @@ Newmat libraries allow us to operate various type of matrices and is very useful
 
 * Go to `PATH\v3d_external\v3d_main\common_lib\include\hdf5`, rename **inttypes_VS.h** to **inttypes.h**.
 
-<h3>Configure and Build Vaa3D</h3>
+## Configure and Build Vaa3D
 
 * Enter "PATH\v3d_external\v3d_main\v3d" folder.
 * Run `qmake -tp vc vaa3d_msvc.pro`. This command creates a MS Visual Studio 2010 project file " vaa3d_msvc.vcxproj" in "v3d_main\v3d" folder.
