@@ -61,9 +61,6 @@ After build, copy all headers(.h) in `tiff-4.0.2\libtiff` to `v3d_main\common_li
 ### Newmat
 Newmat libraries allow us to manipulate a variety of types of matrices with standard matrix operations, and is very useful for Vaa3D. It too requires users to build with their own compiler for correct symbol liking in later stage. One can generate the library with the same manner as TIFF. After build, rename the newly generated **newmat11.lib** in `<your Vaa3D path>\v3d_external\v3d_main\jba\newmat11\Release` to **libnewmat.lib**, and then replace the original **libnewmat.lib** in `<your Vaa3D path>\v3d_external\v3d_main\common_lib\winlib64` with the new one.
 
-### FFTW
-Make sure fftw3.h is in `v3d_main\common_lib\include`. If not, unzip fftw-3.1.2.tar.gz file in `v3d_main\common_lib\src_packages` and then copy fftw3.h from `fftw-3.1.2\api` to `v3d_main\common_lib\include`. Plugins like istitch rely on the fftw library.
-
 ## Configure and build Vaa3D
 1. Navigate to `<your Vaa3D path>\v3d_external\v3d_main\v3d`
 2. Run `qmake -tp vc vaa3d_msvc.pro`. This command creates a MS Visual Studio 2013 project file **vaa3d_msvc.vcxproj** in `v3d_main\v3d`.
