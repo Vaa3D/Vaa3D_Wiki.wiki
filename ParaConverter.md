@@ -1,4 +1,5 @@
 **ParaConverter** (developed in collaboration with [CINECA](http://www.cineca.it/) within the [HBP](https://www.humanbrainproject.eu/) project) is a **python** script that launches multiple instances of [TeraConverter](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter) on a different portion of the dataset, ideally reaching perfect speedups (n CPUs = nx faster) of the conversion process if the I/O subsystem provides enough parallelism in both secondary storage access and data transfer.
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> this version is no longer maintained. We have developed a new tool, named ParaConverter 2, that greatly outperforms ParaConverter. If you are interested, please contact the developers.<br><br>
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> see the [Limitations](https://github.com/abria/TeraStitcher/wiki/ParaConverter#limitations) section for more details.<br><br>
 
 ## Prerequisites
@@ -13,6 +14,7 @@
 
 ## Download
 Download [`paraconverter.py`](https://www.dropbox.com/s/h5oqeihwg1fqvph/paraconverter.py?dl=1).<br><br>
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> this version is no longer maintained. We have developed a new tool, named ParaConverter 2, that greatly outperforms ParaConverter. If you are interested, please contact the developers.<br><br>
 
 ## Usage
 **`mpirun`** **`-np`** `<number of processes+1>` **`python`** `<paraconverter.py path>` `<teraconverter options>`
