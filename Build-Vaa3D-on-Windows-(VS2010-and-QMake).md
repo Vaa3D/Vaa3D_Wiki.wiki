@@ -66,16 +66,9 @@ Where N is number of CPU cores you want to utilize for Qt compilation. Larger is
 
 <h4>2. Boost library</h4>
 
-A zipped version of boost should exist in the following place: `PATH\vaa3d_tools\v3d_main\common_lib\src_packages\boost_1_46_0.tar.gz`. If boost is not present, you can download it from http://www.boost.org/users/download/#history. Note: You can choose newer version of boost. Our test is up to 1.57.0 at the moment.
+Vaa3D main program only needs boost headers. Boost binaries (both static and shared libraries) are only required by Vaa3D's [Terafly](https://github.com/abria/TeraStitcher) sub-module and certain plugin that involves deep learning functionalities. We recommend using pre-built binary to save time and effort. Vaa3D does not require any particular version of boost. However, one of Vaa3D's plugin, Deep_Neuron, supports Caffe deep learning framework and needs boost version >= 1.61.0. Hence we use boost 1.61.0 to proceed our Vaa3D building procedure. 
 
-After decompressing the boost library, in the Visual Studio Command prompt navigate to the uncompressed boost folder and then execute the following lines:
-
-    bootstrap
-    bjam
-
-**Note:** If you have previously used other version of VS tool to build boost, it will automatically switch to your last settings. In case that it happens, you need to specify tool set to have boost built with desired VS compiler version: `bjam --toolset=msvc-10.0`.
-
-Copy the **"boost" folder** into `v3d_main\common_lib\include` after boost is successfully built. 
+The binary can be downloaded by clicking [here](https://sourceforge.net/projects/boost/files/boost-binaries/1.61.0/boost_1_61_0-msvc-10.0-64.exe/download). By default, it will execute the installation in the directory of `C:\local\boost_1_61_0`. The path to boost is addressed in v3d project file and does not need any more concern. Note, if you wish to install boost by your own preference, you will need to make changes in `vaa3d_msvc.vcxproj` file accordingly before you can successfully build Vaa3D. 
 
 <h4>3. TIFF library</h4>
 
@@ -104,9 +97,6 @@ VC++ compilers often require specialized libraries and headers that are only for
 * Under Build -> Configuration Manager:
   * Choose building in "Release" mode in MS Visual Studio 2010.
   * Choose building in "x64" (for 64bit building) mode in vaa3d_msvc Property Pages, or just select from the building platform located in the toolbar. If “x64” mode does not exist, create one by choosing 'New' and then copying the previous configuration settings.
-* Before running, make sure your boost library directory is correctly specified in project settings: 
-    * **_If you are using boost 1.46.0 by default, no need to make any changes here._**
-    * In Properties > Linker > General > Additional Library Directories, check and set your boost version accordingly: **..\common_lib\src_packages\boost_1_<YOUR_BOOST_VERSION_NUMBER>_0\stage\lib**
 
   * Now hit build button to start building process.
 
