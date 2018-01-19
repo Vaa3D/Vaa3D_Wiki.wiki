@@ -43,13 +43,9 @@ Once the configuration is complete, input `nmake` to initiate the build process.
 After the build process is finished, input `qmake -v` to see if your VS2013 recognizes qmake. This command should return the version number of qmake. If not, an error message saying "qmake is not recognized internal or external command" will show. It can happen when you play with different versions of Qt on the same machine. Navigate to `C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin\amd64` and run `vcvars64.bat` to force VS2013 to have all environment variables settled. **It is necessary to have VS2013 recognize qmake for that Vaa3D and all plugins are created in Qt project format, and VS2013 needs qmake to generate proper visual studio project files so that they can be compiled**.
 
 ### Boost
-We use Boost1.57.0. It can be found at `<your Vaa3D path>\vaa3d_tools\v3d_main\common_lib\src_packages\boost_1_57_0.tar.gz`. Extract the **boost_1_57_0** folder from the zip file and navigate into it. Input `bootstrap` to start Boost.Build engine. Then use the following line to build boost libraries:
+Vaa3D main program only needs boost headers. Boost binaries (both static and shared libraries) are only required by Vaa3D's [Terafly](https://github.com/abria/TeraStitcher) sub-module and certain plugin that involves deep learning functionalities. We recommend using pre-built binary to save time and effort. Vaa3D does not require any particular version of boost. However, one of Vaa3D's plugin, Deep_Neuron, supports Caffe deep learning framework and needs boost version >= 1.61.0. Hence we use boost 1.61.0 to proceed our Vaa3D building procedure. 
 
-    bjam --toolset=msvc-12.0
-
-Tool set specifying is not necessary. However, it could automatically switch to different compiler even in the VS2013 command prompt instance if you have used other compiler to build boost before. This results in the libraries mistakenly generated and will fail Vaa3D build later on.
-
-Copy the whole **boost** folder to `v3d_main\common_lib\include` after build finishes.
+The binary can be downloaded by clicking [here](https://sourceforge.net/projects/boost/files/boost-binaries/1.61.0/boost_1_61_0-msvc-12.0-64.exe/download). By default, it will execute the installation in the directory of `C:\local\boost_1_61_0`. The path to boost is addressed in v3d project file and does not need any more concern. Note, if you wish to install boost by your own preference, you will need to make changes in `vaa3d_msvc.vcxproj` file accordingly before you can successfully build Vaa3D.
 
 ### TIFF
 tiff4.0.2.tar.gz is provided in the same place along with boost. Should you wish to use later TIFF library version, please find this page to [download](http://download.osgeo.org/libtiff/) and follow the instructions below. 4.0.4 and above have all been tested and work fine with Vaa3D. 
@@ -78,9 +74,6 @@ Newmat libraries allow us to operate various type of matrices and is very useful
 * Under Build -> Configuration Manager:
   * Choose building in "Release" mode in MS Visual Studio 2013.
   * Choose building in "x64" (for 64bit building) mode in vaa3d_msvc Property Pages, or just select from the building platform located in the toolbar. If “x64” mode does not exist, create one by choosing 'New' and then copying the previous configuration settings.
-* Before running, make sure your boost library directory is correctly specified in project settings: 
-    * **_If you are using boost 1.46.0 by default, no need to make any changes here._**
-    * In Properties > Linker > General > Additional Library Directories, check and set your boost version accordingly: **..\common_lib\src_packages\boost_1_<YOUR_BOOST_VERSION_NUMBER>_0\stage\lib**
 
   * Now hit build button to start building process.
 
