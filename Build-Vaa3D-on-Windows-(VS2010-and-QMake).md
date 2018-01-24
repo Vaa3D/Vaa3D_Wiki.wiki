@@ -66,7 +66,7 @@ Where N is number of CPU cores you want to utilize for Qt compilation. Larger is
 
 <h4>2. Boost library</h4>
 
-* Download [Boost C++ Libraries](https://sourceforge.net/projects/boost/files/boost-binaries/1.61.0/boost_1_61_0-msvc-10.0-64.exe/download). After download, double click on the executable to install the libraries. By default, it will install boost libraries in the directory of `C:\local\boost_1_61_0`. Create another environment variable for your system:
+Download [Boost C++ Libraries](https://sourceforge.net/projects/boost/files/boost-binaries/1.61.0/boost_1_61_0-msvc-10.0-64.exe/download). After download, double click on the executable to install the libraries. By default, it will install boost libraries in the directory of `C:\local\boost_1_61_0`. Create another environment variable for your system:
 
     BOOST_PATH=C:\local\boost_1_61_0
 
