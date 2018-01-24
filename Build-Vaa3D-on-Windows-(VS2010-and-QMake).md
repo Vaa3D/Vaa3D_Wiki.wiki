@@ -66,9 +66,11 @@ Where N is number of CPU cores you want to utilize for Qt compilation. Larger is
 
 <h4>2. Boost library</h4>
 
-Vaa3D main program only needs boost headers. Boost binaries (both static and shared libraries) are only required by Vaa3D's [Terafly](https://github.com/abria/TeraStitcher) sub-module and certain plugin that involves deep learning functionalities. We recommend using pre-built binary to save time and effort. Vaa3D does not require any particular version of boost. However, one of Vaa3D's plugin, Deep_Neuron, supports Caffe deep learning framework and needs boost version >= 1.61.0. Hence we use boost 1.61.0 to proceed our Vaa3D building procedure. 
+* Download [Boost C++ Libraries](https://sourceforge.net/projects/boost/files/boost-binaries/1.61.0/boost_1_61_0-msvc-10.0-64.exe/download). After download, double click on the executable to install the libraries. By default, it will install boost libraries in the directory of `C:\local\boost_1_61_0`. Create another environment variable for your system:
 
-The binary can be downloaded by clicking [here](https://sourceforge.net/projects/boost/files/boost-binaries/1.61.0/boost_1_61_0-msvc-10.0-64.exe/download). By default, it will execute the installation in the directory of `C:\local\boost_1_61_0`. The path to boost is addressed in v3d project file and does not need any more concern. Note, if you wish to install boost by your own preference, you will need to make changes in `vaa3d_msvc.vcxproj` file accordingly before you can successfully build Vaa3D. 
+    BOOST_PATH=C:\local\boost_1_61_0
+
+If you chose elsewhere when installing, `BOOST_PATH` would have to be specified accordingly.
 
 <h4>3. TIFF library</h4>
 
