@@ -3,6 +3,7 @@ Following is the instruction to build 64-bit Vaa3D and its plugins on Windows us
 ## Prerequisites
 * Microsoft Visual Studio 2013 - Free community version can be downloaded [here.](https://www.visualstudio.com/en-us/news/releasenotes/vs2013-community-vs)
 * [Qt4.8.6 source](https://download.qt.io/archive/qt/4.8/4.8.6/) - After download, rename the folder that is unzipped from the package to '4.8.6'.
+* [Boost C++ Libraries](https://sourceforge.net/projects/boost/files/boost-binaries/1.61.0/) - After download, just double click the executable to install the libraries. 
 * [Git](https://git-scm.com/) - This is the bash you need to communicate with Vaa3D repository. 
 * [CMake](https://cmake.org/download/) - A cross platform makefile program that allows you to generate project files for your compiler. Today most open source programs or libraries come with CMake script (CMakeList.txt) in their packages. If it does not provide build executable, like boost's bjam, one will need to use CMake to enable the process.
 
@@ -43,9 +44,11 @@ Once the configuration is complete, input `nmake` to initiate the build process.
 After the build process is finished, input `qmake -v` to see if your VS2013 recognizes qmake. This command should return the version number of qmake. If not, an error message saying "qmake is not recognized internal or external command" will show. It can happen when you play with different versions of Qt on the same machine. Navigate to `C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin\amd64` and run `vcvars64.bat` to force VS2013 to have all environment variables settled. **It is necessary to have VS2013 recognize qmake for that Vaa3D and all plugins are created in Qt project format, and VS2013 needs qmake to generate proper visual studio project files so that they can be compiled**.
 
 ### Boost
-Vaa3D main program only needs boost headers. Boost binaries (both static and shared libraries) are only required by Vaa3D's [Terafly](https://github.com/abria/TeraStitcher) sub-module and certain plugin that involves deep learning functionalities. We recommend using pre-built binary to save time and effort. Vaa3D does not require any particular version of boost. However, one of Vaa3D's plugin, Deep_Neuron, supports Caffe deep learning framework and needs boost version >= 1.61.0. Hence we use boost 1.61.0 to proceed our Vaa3D building procedure. 
+By default, the boost libraries will be installed in the directory of `C:\local\boost_1_61_0`. Create another environment variable for your system:
 
-The binary can be downloaded by clicking [here](https://sourceforge.net/projects/boost/files/boost-binaries/1.61.0/boost_1_61_0-msvc-12.0-64.exe/download). By default, it will execute the installation in the directory of `C:\local\boost_1_61_0`. The path to boost is addressed in v3d project file and does not need any more concern. Note, if you wish to install boost by your own preference, you will need to make changes in `vaa3d_msvc.vcxproj` file accordingly before you can successfully build Vaa3D.
+    BOOST_PATH=C:\local\boost_1_61_0
+
+Note, if you chose elsewhere when installing the boost libraries, your `BOOST_PATH` would have to be specified accordingly.
 
 ### TIFF
 tiff4.0.2.tar.gz is provided in the same place along with boost. Should you wish to use later TIFF library version, please find this page to [download](http://download.osgeo.org/libtiff/) and follow the instructions below. 4.0.4 and above have all been tested and work fine with Vaa3D. 
