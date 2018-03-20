@@ -40,5 +40,26 @@ After all this , set the password and username.
 ### Note
 Remember not to pull out the usb flash driver in the first reboot.After the first reboot,you can pull out the usb flash driver and the centos system is on your computer now!
 
+# Install NVIDIA drivers
+1. Download drivers (named Nvidia_file.run) from [here](http://www.nvidia.com/Download/index.aspx?lang=en-us), and select "Linux 64-bit" option. 
+2. Update system and build tools. <br>
+<pre><code>yum update<br>
+yum install kernel-devel kernel-headers gcc make<br>
+</code></pre>
+3. Blacklist Nouveau
+* Edit /etc/default/grub. Append "rd.driver.blacklist=nouveau nouveau.modeset=0"  to “GRUB_CMDLINE_LINUX”
+* Generate a new grub configuration to include the above changes.
+<pre><code>grub2-mkconfig -o /boot/grub2/grub.cfg<br>
+</code></pre>
+* Edit or create /etc/modprobe.d/blacklist.conf and append "blacklist nouveau"
+* Backup your old initramfs and then build a new one<br>
+<pre><code>mv /boot/initramfs-$(uname -r).img /boot/initramfs-$(uname -r)-nouveau.img<br>
+dracut /boot/initramfs-$(uname -r).img $(uname -r)<br>
+reboot
+</code></pre>
 
-
+4. Install NVIDIA driver<br>
+<pre><code>init 3<br>
+chmod +x Nvidia_file.run<br>
+./Nvidia_file.run<br>
+init 5<br>
