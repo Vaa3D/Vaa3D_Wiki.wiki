@@ -72,7 +72,7 @@ sudo apt-get install libhdf5-dev
 ```
 
 ### Things to do for Centos/Fedora
-Note that for some Redhat based systems, such as CentOS, the standard OpenGL and GLUT library files might be missing. Thus Vaa3D might have some trouble to be built. You may need to run the following commands (or sth similar) to first get these files (also note that you may need to do this even before Qt is built and installed, as on Linux the OpenGL support in Qt is dependent on the status of the operating system)<br>
+Note that for some Redhat based systems, such as CentOS ([How to Install CentOS 7](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/Install-Centos-7)), the standard OpenGL and GLUT library files might be missing. Thus Vaa3D might have some trouble to be built. You may need to run the following commands (or sth similar) to first get these files (also note that you may need to do this even before Qt is built and installed, as on Linux the OpenGL support in Qt is dependent on the status of the operating system)<br>
 <br>
 <pre><code>yum install freeglut<br>
 yum install mesa-libGL-devel mesa-libGLU-devel<br>
