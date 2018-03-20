@@ -14,7 +14,7 @@
 
 3.open the computer and F12 (depend on the model of your computer) to the BIOS setup interface. After that,chose the way to run system from your usb flash driver (better in UEFI model).
 
-4. Make sure the computer to identify the usb flash driver , you need amend something.
+4.Make sure the computer to identify the usb flash driver , you need amend something.
 
 chose the first option which is "Install Centos 7" after you enter the installtion interface. 
 
