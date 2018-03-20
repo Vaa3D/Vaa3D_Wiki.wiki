@@ -12,18 +12,30 @@
 
 2.Insert the USB flash driver to the computer which you intend to install the centos system.
 
-3.open the computer and F12 (depend on the model of your computer) to the BIOS setup. After that,choose the way run system from your usb flash driver (better in UEFI model).
+3.open the computer and F12 (depend on the model of your computer) to the BIOS setup interface. After that,chose the way to run system from your usb flash driver (better in UEFI model).
 
-4. The computer may not identify the usb flash driver , SO you need amend something.
+4. Make sure the computer to identify the usb flash driver , you need amend something.
 
-choose the first option which is "Install Centos 7" after you enter the installtion interface. 
+chose the first option which is "Install Centos 7" after you enter the installtion interface. 
+
+`Install Centos 7`
 
 Then press "Tab" or "e" to
-edit the sentence “vmlinuz initrd =initrd.img inst.stage2=hd:LABEL=CentOS\x207... quiet” to "vmlinuz initrd=initrd.img linux dd quiet" first (in this way, you can find the list of your hardware and the usb flase driver). 
+edit the sentence “vmlinuz initrd =initrd.img inst.stage2=hd:LABEL=CentOS\x207... quiet” to 
+
+`"vmlinuz initrd=initrd.img linux dd quiet"`
+
+(in this way, you can find the list of your hardware and the usb flase driver). 
 
 After identify the usb flash driver (sometime "sdb4",sometime "sda4",sometime "sdb-n",whatever),close the computer or press "c" to enter the installtion again. Choose the first option and press "Tab" or "e" again.
 
- Revise the sentence I mentioned to "vmlinuz initrd=initrd.img inst.stage2=hd:/dev/sdb4 quiet" and "sdb4" stand for the usb flash driver.At the last, press "Ctr+x" to continue the intalltion.
+Revise the sentence I mentioned before to
+
+`"vmlinuz initrd=initrd.img inst.stage2=hd:/dev/sdb4 quiet"`
+
+and "sdb4" stand for the usb flash driver.
+
+At the last, press "Ctr+x" to continue the intalltion.
 
 5.So far,So good.
 
@@ -38,7 +50,9 @@ After all this , set the password and username.
 
 7.Reboot
 ### Note
-Remember not to pull out the usb flash driver in the first reboot.After the first reboot,you can pull out the usb flash driver and the centos system is on your computer now!
+Remember not to pull out the usb flash driver in the first reboot.
+
+After the first reboot,you can pull out the usb flash driver and the centos system is on your computer now!
 
 # Install NVIDIA drivers
 1. Download drivers (named Nvidia_file.run) from [here](http://www.nvidia.com/Download/index.aspx?lang=en-us), and select "Linux 64-bit" option. 
