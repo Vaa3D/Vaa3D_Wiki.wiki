@@ -1,8 +1,44 @@
 # Install from USB flash driver
 ## PREREQUISITES: USB flash driver,UltraISO and centos7
 
-1.you should have an empty usb flash driver which is better more than 8GB.
+1.You should have an empty usb flash driver which is better more than 8GB.
 
-2.you should have a software ([UltraISO](https://cn.ultraiso.net/xiazai.html) or any other softwares which have the ability to do so) to burn the CentOs7 system to the usb flash driver.
+2.You should have a software ([UltraISO](https://cn.ultraiso.net/xiazai.html) or any other softwares which have the ability to do so) to burn the CentOs7 system to the usb flash driver.
 
 3.A CentOs system also is needed (you can get the .iso file at this [CentOS7_DVD.iso](http://isoredirect.centos.org/centos/7/isos/x86_64/CentOS-7-x86_64-DVD-1708.iso)).
+
+## Install Detail:Burn the centos7 system to usb flash driver
+1.Install the UltraISO software to another computer after you downloaded the UltraISO.
+
+2.Insert the USB flash driver to the computer which you intend to install the centos system.
+
+3.open the computer and F12 (depend on the model of your computer) to the BIOS setup. After that,choose the way run system from your usb flash driver (better in UEFI model).
+
+4. The computer may not identify the usb flash driver , SO you need amend something.
+
+choose the first option which is "Install Centos 7" after you enter the installtion interface. 
+
+Then press "Tab" or "e" to
+edit the sentence “vmlinuz initrd =initrd.img inst.stage2=hd:LABEL=CentOS\x207... quiet” to "vmlinuz initrd=initrd.img linux dd quiet" first (in this way, you can find the list of your hardware and the usb flase driver). 
+
+After identify the usb flash driver (sometime "sdb4",sometime "sda4",sometime "sdb-n",whatever),close the computer or press "c" to enter the installtion again. Choose the first option and press "Tab" or "e" again.
+
+ Revise the sentence I mentioned to "vmlinuz initrd=initrd.img inst.stage2=hd:/dev/sdb4 quiet" and "sdb4" stand for the usb flash driver.At the last, press "Ctr+x" to continue the intalltion.
+
+5.So far,So good.
+
+After entering the Centos 7 Installtion interface, following the flow of the Installtion (chose language "English" and chose "GNOME Desktop" in sorware selection).
+
+In "Installation destination" section, chose all local standard disks except usb flash drivers,then in "Partitioning",chose "I will configure partitioning" to configure the disks.
+
+in "Manual partitioning" section, remove all the file in disks and click "Click here to create them automatically".
+
+6.Done
+After all this , set the password and username.
+
+7.Reboot
+### Note
+Remember not to pull out the usb flash driver in the first reboot.After the first reboot,you can pull out the usb flash driver and the centos system is on your computer now!
+
+
+
