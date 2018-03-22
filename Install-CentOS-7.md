@@ -17,7 +17,7 @@
 4.Make sure the computer to identify the usb flash driver , you need amend something.
 
 chose the first option which is "Install Centos 7" after you enter the installtion interface. 
-
+![install](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/images/install.jpg)
 `Install Centos 7`
 
 Then press "Tab" or "e" to
@@ -28,11 +28,11 @@ edit the sentence “vmlinuz initrd =initrd.img inst.stage2=hd:LABEL=CentOS\x207
 (in this way, you can find the list of your hardware and the usb flase driver). 
 
 After identify the usb flash driver (sometime "sdb4",sometime "sda4",sometime "sdb-n",whatever),close the computer or press "c" to enter the installtion again. Choose the first option and press "Tab" or "e" again.
-
+![findUSB](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/images/findusb.jpg)
 Revise the sentence I mentioned before to
 
 `"vmlinuz initrd=initrd.img inst.stage2=hd:/dev/sdb4 quiet"`
-
+![install_amend](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/images/install_amend.jpg)
 and "sdb4" stand for the usb flash driver.
 
 At the last, press "Ctr+x" to continue the intalltion.
