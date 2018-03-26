@@ -66,6 +66,19 @@ yum install kernel-devel kernel-headers gcc make<br>
 <pre><code>grub2-mkconfig -o /boot/grub2/grub.cfg<br>
 </code></pre>
 * Edit or create /etc/modprobe.d/blacklist.conf and append "blacklist nouveau"
+
+
+(Or, Edit /usr/lib/modprobe.d/dist-blcklist.conf 
+`# blcklist nvidiafb`
+
+and append
+
+
+`blacklist nouveau`
+
+
+`options nouveau modeset=0`
+)
 * Backup your old initramfs and then build a new one<br>
 <pre><code>mv /boot/initramfs-$(uname -r).img /boot/initramfs-$(uname -r)-nouveau.img<br>
 dracut /boot/initramfs-$(uname -r).img $(uname -r)<br>
