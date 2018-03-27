@@ -83,6 +83,7 @@ On a fresh Linux (e.g. CentOS) system, you may not even have git, g++, Xext, etc
 sudo yum install gcc-c++<br>
 sudo yum install libXext-devel.x86_64<br>
 sudo yum install libXrender-devel.x86_64<br>
+sudo yum install libpng12-devel.x86_64<br>
 </code></pre>
 
 In case you don't know the exact names of the missing system library files, you can try to search using the following command (for the xext example) to figure out the exact name(s).<br>
