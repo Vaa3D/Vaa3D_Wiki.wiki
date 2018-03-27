@@ -71,10 +71,12 @@ yum install kernel-devel kernel-headers gcc make<br>
 dracut /boot/initramfs-$(uname -r).img $(uname -r)<br>
 reboot
 </code></pre>
-(* Note: if the computer don't have blcklist.conf in /etc/modprobe.d/,you should edit /usr/lib/modprobe.d/dist-blacklist.conf
+(* Note: if the computer don't have blcklist.conf in /etc/modprobe.d/,you should edit /usr/lib/modprobe.d/dist-blacklist.conf<br>
+disable the nvidiafb
+<code>#blcklist nvidiafb</code><br>
+then append
 <pre>
-<code>#blcklist nvidiafb<br>
-blacklist nouveau<br>
+<code>blacklist nouveau<br>
 options nouveau modeset=0</code>
 </pre>
 then backup
@@ -89,4 +91,15 @@ last to `reboot` the computer.
 <pre><code>init 3<br>
 chmod +x Nvidia_file.run<br>
 ./Nvidia_file.run<br>
-init 5<br>
+init 5<br></pre>
+5. QA<br>
+if Error:<br>
+<code>The Nouveau kernel driver is currently in use by your system.This....</code><br>
+choose **Yes** when the system ask if add the .conf file to disable nouveau .<br>
+there will be two file (nvidia-installer-disable-nouveau.conf) added in computer.<br>
+path:`/usr/lib/modprobe.d/`<br>
+path:`/etc/modprobe.d/`<br>
+delete the command or `#` the command<br>
+<code>#blacklist nouveau <br>
+#options nouveau modeset=0
+</code>
