@@ -72,7 +72,7 @@ Newmat libraries allow us to operate various type of matrices and is very useful
 ## Configure and Build Vaa3D
 
 * Enter "PATH\v3d_external\v3d_main\v3d" folder.
-* Run `qmake -tp vc vaa3d_msvc.pro`. This command creates a MS Visual Studio 2010 project file " vaa3d_msvc.vcxproj" in "v3d_main\v3d" folder.
+* Run `qmake -tp vc vaa3d_msvc.pro`. This command creates a MS Visual Studio 2013 project file " vaa3d_msvc.vcxproj" in "v3d_main\v3d" folder.
 * Use MS Visual Studio 2013 to open **vaa3d_msvc.vcxproj**.
 * Under Build -> Configuration Manager:
   * Choose building in "Release" mode in MS Visual Studio 2013.
