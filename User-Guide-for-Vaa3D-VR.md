@@ -15,14 +15,14 @@ Trigger：Press the trigger to bind the neuron and controller. This function is 
 
 ### Mode 2:Terafly Zoom
 
-### Mode 3:Contrast
+### Mode 3:Contrast 
 Enhance the contrast of images, making operators easier to track neurons.
 ### Mode 4: Undo/Redo
 Undo:Revoke last operation 
       Redo:  
 ### Mode 5:Surface Mode
 ### Mode 6:Virtual Finger
-### Mode 7:Freeze View
+### Mode 7:Freeze View 
 Just like it writes, this function will lock your perspective.As the helmet moves, the neuron will move along with it
 ### Mode 8:Line Width
 According to +/ in the panel 1,you can change your tracing line width.(PS:There are 9 levels of line width in total)
