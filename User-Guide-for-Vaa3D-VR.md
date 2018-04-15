@@ -4,7 +4,6 @@ The Vaa3D-VR system is
 # Setup of VR environment
 
 # Using Vaa3D VR
-## VR Controller Function Introduction
 ## LeftController(without ball)
 ![LeftController(without ball)](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/LeftController.png)
 Switch:You can switch the controller mode with the switch
