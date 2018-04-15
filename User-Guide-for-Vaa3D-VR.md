@@ -31,7 +31,7 @@ You can turn on this function if you need neurons to rotate automatically.
 ## RightController(with ball)
 ![RightController(with ball)](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/RightController.png)
 
-Like the left handle, the Switch button is used to switch functions.The difference is the panel, which is used to move and rotate neurons.You can press the left or right side of the panel 1 to switch the mobile mode.
+Like the left handle, the Switch button is used to switch functions.The difference is the panel 1, which is used to move and rotate neurons.You can press the left or right side of the panel 1 to switch the mobile mode.
 ### Mode1 in panel1
 ![](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/P1mode1.png) 
 
