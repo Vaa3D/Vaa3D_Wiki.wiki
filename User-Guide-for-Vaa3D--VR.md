@@ -1,5 +1,5 @@
 # Overview
-The Vaa3D VR system is 
+The Vaa3D-VR system is 
 
 # Setup of VR environment
 
