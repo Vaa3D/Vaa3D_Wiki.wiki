@@ -5,9 +5,10 @@ The Vaa3D-VR system is
 
 # Using Vaa3D VR
 ## VR Controller Function Introduction
-![LeftController(without ball)](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/LeftController.png)
 ## LeftController(without ball)
-Switch:You can switch the controller mode with the switch Panel 1:Used to control the current mode
+![LeftController(without ball)](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/LeftController.png)
+Switch:You can switch the controller mode with the switch
+Panel 1:Used to control the current mode
 Panel 2:used to show what mode is currently in
 Trigger：Press the trigger to bind the neuron and controller. This function is used to move and rotate neurons.
 
@@ -28,8 +29,8 @@ Just like it writes, this function will lock your perspective.As the helmet move
 According to +/ in the panel 1,you can change your tracing line width.(PS:There are 9 levels of line width in total)
 ### Mode 9:Auto Rotation
 You can turn on this function if you need neurons to rotate automatically.
-![RightController(with ball)](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/RightController.png)
 ## RightController(with ball)
+![RightController(with ball)](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/RightController.png)
 Like the left handle, the Switch button is used to switch functions.The difference is the panel, which is used to move and rotate neurons.You can press the left or right side of the panel 1 to switch the mobile mode.
 ### Mode1 in panel1
 ![](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/P1mode1.png) 
