@@ -103,3 +103,20 @@ delete the command or `#` the command<br>
 <code>#blacklist nouveau <br>
 #options nouveau modeset=0
 </code>
+
+# Install office
+## install openoffice or wps for linux
+you can download wps for linux in [here](http://community.wps.cn/download/).<br>
+choose a `.rpm` version file to download.<br>
+after this,use the code below to install wps for linux.<br>
+<code>
+rpm -ivh file.rpm (eg.rpm -ivh wps-office-10.1.0.5707-1.a21.x86_64.rpm)<br>
+</code>
+### problem:wpp may not use for centos 7<br>
+<code>
+error:./wpp: error while loading shared libraries: libbz2.so.1.0: cannot open shared object file: No such file or directory
+</code><br>
+solution:While ‘libbz2.so.1.0’ is not there, ‘libbz2.so.1’ is there and it is very likely it works well as for ‘libbz2.so.1.0’. We can make a symbolic link to pretend there is a ‘libbz2.so.1.0’. <br>
+<code>
+ln -s /lib64/libbz2.so.1 /lib64/libbz2.so.1.0<br>
+</code>
