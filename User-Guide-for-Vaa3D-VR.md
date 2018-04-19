@@ -23,7 +23,7 @@ Zoom out:Return to the upper level resolution
 ### Mode 3:Contrast 
 Enhance the contrast of images, making operators easier to track neurons.
 ### Mode 4: Undo/Redo
-Undo:Revoke last operation 
+Undo:Revoke last operation.
 Redo: Redo last operation 
 ### Mode 5:Surface Mode
 ### Mode 6:Virtual Finger
