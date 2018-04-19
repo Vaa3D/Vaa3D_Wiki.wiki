@@ -7,21 +7,27 @@ The Vaa3D-VR system is
 ## LeftController(without ball)
 ![LeftController(without ball)](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/newLeftcontroller.png) 
 Grip:You can switch the controller mode with the grip
+
 TouchPad:Used to control the current mode
+
 DisplayPanel:used to show what mode is currently in
+
 Trigger：Press the trigger to bind the neuron and controller. This function is used to move and rotate neurons.
 
 ### Mode 1:Terafly Shift
-
+When you track the neurons at the current resolution boundary, you might want to see more neuron information, then you can press OK, and the view of the neuron extends to the direction of the controller.
 ### Mode 2:Terafly Zoom
-
+Zoom in:You will enter the next level of resolution with the controller as the center,that means 
+You can see more details of the neuron
+Zoom out:Return to the upper level resolution
 ### Mode 3:Contrast 
 Enhance the contrast of images, making operators easier to track neurons.
 ### Mode 4: Undo/Redo
 Undo:Revoke last operation 
-      Redo:  
+Redo: Redo last operation 
 ### Mode 5:Surface Mode
 ### Mode 6:Virtual Finger
+In this mode, the neuron tracking line will automatically attach to the nearest neuron.
 ### Mode 7:Freeze View 
 Just like it writes, this function will lock your perspective.As the helmet moves, the neuron will move along with it
 ### Mode 8:Line Width
@@ -31,18 +37,18 @@ You can turn on this function if you need neurons to rotate automatically.
 ## RightController(with ball)
 ![RightController(with ball)](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/newrightcontroller.png)
 
-Like the left handle, the Switch button is used to switch functions.The difference is the panel 1, which is used to move and rotate neurons.You can press the left or right side of the panel 1 to switch the mobile mode.
-### Mode1 in panel1
+Like the left handle, the Switch button is used to switch functions.The difference is the panel 1, which is used to move and rotate neurons.You can press the left or right side of the TouchPad to switch the mobile mode.
+### Mode 1 in TouchPad
 ![](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/P1mode1.png) 
 
-You can move neurons along the direction of the controller by put your finger on panel 1 without pressing.
-### Mode 2 in panel1
+You can move neurons along the direction of the controller by put your finger on TouchPad without pressing.
+### Mode 2 in TouchPad
 ![](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/P1mode2.png)
 
 Similiar to Mode 1,you can rotate the neuron with the function.
-### Mode 3  in panel1
+### Mode 3  in TouchPad
 ![](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/P1mode3.png)
-### Mode 1 in panel2
+### Mode 1 in DisplayPanel
 ![](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/p2mode1.png)
 
 Create a maker at the front of the controller
