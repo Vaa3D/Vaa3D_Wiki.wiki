@@ -5,8 +5,7 @@ The Vaa3D-VR system is
 
 # Using Vaa3D VR
 ## LeftController(without ball)
-![LeftController(without ball)](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/newLeftcontroller.png)
-
+![LeftController(without ball)](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/newLeftcontroller.png) 
 Grip:You can switch the controller mode with the grip
 TouchPad:Used to control the current mode
 DisplayPanel:used to show what mode is currently in
