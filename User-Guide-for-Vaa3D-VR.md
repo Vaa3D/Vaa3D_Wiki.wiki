@@ -5,10 +5,11 @@ The Vaa3D-VR system is
 
 # Using Vaa3D VR
 ## LeftController(without ball)
-![LeftController(without ball)](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/LeftController.png)
-Switch:You can switch the controller mode with the switch
-Panel 1:Used to control the current mode
-Panel 2:used to show what mode is currently in
+![LeftController(without ball)](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/newLeftcontroller.png)
+
+Grip:You can switch the controller mode with the grip
+TouchPad:Used to control the current mode
+DisplayPanel:used to show what mode is currently in
 Trigger：Press the trigger to bind the neuron and controller. This function is used to move and rotate neurons.
 
 ### Mode 1:Terafly Shift
@@ -29,7 +30,7 @@ According to +/ in the panel 1,you can change your tracing line width.(PS:There 
 ### Mode 9:Auto Rotation
 You can turn on this function if you need neurons to rotate automatically.
 ## RightController(with ball)
-![RightController(with ball)](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/RightController.png)
+![RightController(with ball)](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/newrightcontroller.png)
 
 Like the left handle, the Switch button is used to switch functions.The difference is the panel 1, which is used to move and rotate neurons.You can press the left or right side of the panel 1 to switch the mobile mode.
 ### Mode1 in panel1
