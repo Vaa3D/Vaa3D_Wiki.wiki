@@ -1,8 +1,22 @@
 # Overview
-The Vaa3D-VR system is 
+The Vaa3D-VR system is based on an extension of the virtual reality environment on the Vaa3D platform. 
+You can perform various operations on neurons in virtual reality, just like in 2D, and more realistic.
+Vaa3D-VR Currently only supports HTC Vive
 
+# Setup Vaa3D
+If you have not installed Vaa3D,
+You can go to [here](http://vaa3d.org) download the latest version
+If you have any problems during the installation of Vaa3D,You can go to  [here](https://github.com/Vaa3D/Vaa3D_Wiki/wiki) for guidance.
 # Setup of VR environment
-
+For users who are using HTC Vive for the first time, follow the steps below to configure the VR environment.
+## 1.Download HTC Vive
+Download the HTC Vive software at [here](www.htcvive.com/setup)
+## 2.Run HTC Vive
+The software will guide you through the installation process.
+Don't forget to install Steam VR, its installation process is very simple, you just need to follow the guidance to finish the initialization settings.
+## 3.configuration of HTC Vive device
+[Youtube tutorial](https://www.youtube.com/playlist?list=PL1JC6N9u4ERhkptbbnXDvRk2XTqD_i-N9)
+[Text tutorial](https://support.steampowered.com/steamvr/HTC_Vive)
 # Using Vaa3D VR
 ## LeftController(without ball)
 ![LeftController(without ball)](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/newLeftcontroller.png) 
