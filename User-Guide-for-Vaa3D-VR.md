@@ -24,6 +24,7 @@ Don't forget to install Steam VR, its installation process is very simple, you j
 # Using Vaa3D VR
 ## LeftController(without ball)
 ![LeftController(without ball)](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/newLeftcontroller.png) 
+
 Grip:You can switch the controller mode with the grip
 
 TouchPad:Used to control the current mode
@@ -54,7 +55,7 @@ You can turn on this function if you need neurons to rotate automatically.
 ## RightController(with ball)
 ![RightController(with ball)](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/newrightcontroller.png)
 
-Like the left handle, the Switch button is used to switch functions.The difference is the panel 1, which is used to move and rotate neurons.You can press the left or right side of the TouchPad to switch the mobile mode.
+Like the left handle, the Switch button is used to switch functions.The difference is the TouchPad, which is used to move and rotate neurons.You can press the left or right side of the TouchPad to switch the mobile mode.
 ### Mode 1 in TouchPad
 ![](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/P1mode1.png) 
 
