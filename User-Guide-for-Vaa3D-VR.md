@@ -23,7 +23,16 @@ Don't forget to install Steam VR, its installation process is very simple, you j
 [Text tutorial](https://support.steampowered.com/steamvr/HTC_Vive)
 # Using Vaa3D VR
 ## Run Steam VR
-Run SteamVR and make sure all controllers is opened.
+![](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/runSteamVR.png)
+
+Run SteamVR and make sure all the green lights on the panel have been lit up.
+
+## Enter Vaa3D VR
+Run Vaa3D.exe
+![](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/%E6%8D%95%E8%8E%B7.PNG)
+
+Enter the function shown in the above,then you can see "see in VR" in the function panel.
+Now you can enjoy the operation of neurons in virtual reality.
 ## LeftController(without ball)
 ![LeftController(without ball)](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/newLeftcontroller.png) 
 
