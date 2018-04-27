@@ -63,9 +63,9 @@ If using provided tiff4.0.2 otherwise, decompress the package to `PATH\vaa3d_too
 After build, copy all headers(.h) in `tiff-4.0.2\libtiff` to `v3d_main\common_lib\include`.
 
 ### Newmat and Other Essentials
-Newmat libraries allow us to operate various type of matrices and is very useful for Vaa3D. It also requires users to build with their own compiler for correct symbol liking in later building stage. For simplifying the building procedure, we prepared these VC++ required files in the repository. Users only need to go to the locations and rename them so that your VC++ compiler can find them.
+If you are using Visual Studio 2013, nothing needs to be touched. 
 
-* Go to `PATH\v3d_external\v3d_main\common_lib\winlib64`, replace the original libnewmat.lib by renaming **libnewmat_VS2013.lib** to **libnewmat.lib**. 
+* If you are using Visual Studio 2010, go to `PATH\v3d_external\v3d_main\common_lib\winlib64`, make a copy of **libnewmat_VS2010.lib** and rename it to **libnewmat.lib** to replace the original libnewmat.lib. This step is _NECESSARY_ since both libnewmat_VC2010.lib and libnewmat_VS2013.lib are staged. 
 
 * Go to `PATH\v3d_external\v3d_main\common_lib\include\hdf5`, rename **inttypes_VS.h** to **inttypes.h**.
 
