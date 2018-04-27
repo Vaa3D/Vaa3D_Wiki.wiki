@@ -22,6 +22,8 @@ Don't forget to install Steam VR, its installation process is very simple, you j
 
 [Text tutorial](https://support.steampowered.com/steamvr/HTC_Vive)
 # Using Vaa3D VR
+## Run Steam VR
+Run SteamVR and make sure all controllers is opened.
 ## LeftController(without ball)
 ![LeftController(without ball)](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/newLeftcontroller.png) 
 
