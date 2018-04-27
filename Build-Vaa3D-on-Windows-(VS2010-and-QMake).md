@@ -87,8 +87,7 @@ Copy all the **tiff header (.h) files** from `tiff-4.0.2\libtiff` directly to `v
 
 VC++ compilers often require specialized libraries and headers that are only for them, including libnewmat.lib and certain headers. For simplifying the building procedure, we prepared these VC++ required files in the repository. Users only need to go to the locations and rename them so that your VC++ compiler can find them.
 
-* Go to `PATH\v3d_external\v3d_main\common_lib\winlib64`, replace the original libnewmat.lib by renaming **libnewmat_VS2010.lib** to **libnewmat.lib**. 
-
+* go to PATH\v3d_external\v3d_main\common_lib\winlib64, make a copy of libnewmat_VS2010.lib and rename it to libnewmat.lib to replace the original libnewmat.lib. This step is NECESSARY since both libnewmat_VC2010.lib and libnewmat_VS2013.lib are staged.
 * Go to `PATH\v3d_external\v3d_main\common_lib\include\hdf5`, rename **inttypes_VS.h** to **inttypes.h**.
 
 <h3>Build Vaa3D</h3>
