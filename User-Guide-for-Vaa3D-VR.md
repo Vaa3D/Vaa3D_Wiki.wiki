@@ -10,12 +10,16 @@ If you have any problems during the installation of Vaa3D,You can go to  [here](
 # Setup of VR environment
 For users who are using HTC Vive for the first time, follow the steps below to configure the VR environment.
 ## 1.Download HTC Vive
+![](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/dowloadHTC.png)
+
 Download the HTC Vive software at [here](www.htcvive.com/setup)
 ## 2.Run HTC Vive
+![](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/runHTC.png)
 The software will guide you through the installation process.
 Don't forget to install Steam VR, its installation process is very simple, you just need to follow the guidance to finish the initialization settings.
 ## 3.configuration of HTC Vive device
 [Youtube tutorial](https://www.youtube.com/playlist?list=PL1JC6N9u4ERhkptbbnXDvRk2XTqD_i-N9)
+
 [Text tutorial](https://support.steampowered.com/steamvr/HTC_Vive)
 # Using Vaa3D VR
 ## LeftController(without ball)
