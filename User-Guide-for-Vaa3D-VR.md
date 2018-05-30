@@ -45,16 +45,16 @@ DisplayPanel:used to show what mode is currently in
 Trigger：Press the trigger to bind the neuron and controller. This function allows neurons to move along with your left controller. If you are too far away from the neuron or want to look at it from a different angle of view, you can try this function.
 
 ### Mode 1:Terafly Shift
-When you want to observe the neurons in the adjacent area under the current resolution, then you can press OK, and the view of the neuron extends to the direction of the controller.
+When you want to observe the neurons in the adjacent area under the current resolution, then you can press OK, and the view of the neuron extends to the direction of the controller.(press OK)
 ### Mode 2:Terafly Zoom
-Zoom in:You will enter the next level of resolution with the controller as the center,that means You can see more details of the neuron
+Zoom in:You will enter the next level of resolution with the controller as the center,that means You can see more details of the neuron.(press OK)
 Zoom out:Return to the upper level resolution
 ### Mode 3:Contrast 
 When the neuron signal is too weak,you can try to increase the contrast(press +).This will make your image very bright, so please do not keep the image in high contrast for your eyes :)
 When you think the contrast is too high, you can reduce the contrast（press -).
 ### Mode 4: Undo/Redo
-Undo:Revoke last operation.(only 5 operations can be revoked at most)
-Redo: Redo last operation 
+Undo:Revoke last operation.(only 5 operations can be revoked at most)（press left side of TouchPad)
+Redo: Redo last operation （press right side of TouchPad)
 ### Mode 6:Change Color
 it can change color of lines and colors you draw after.You'll be able to customize Axons and dendrites color exactly to your liking.
 ### Mode 5:Surface Mode
@@ -106,7 +106,7 @@ If you have some deviation in the line, Press and hold the trigger near the node
 ### Mode 6 in DisplayPanel
 ![](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/p2mode6.png)
 
-When you only want to delete a part of a line, you can use this function to split it first and then delete it.
+When you only want to delete a part of a line, you can use this function to split it first and then delete it.(press trigger near the node you want to split,if line is too short,it can't be split)
 # Troubleshooting
 
 ## 1. After launching VR mode, there is no signal in the HMD except for the default background.
