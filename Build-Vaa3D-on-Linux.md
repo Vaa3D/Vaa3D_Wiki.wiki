@@ -141,8 +141,15 @@ After the building,you will see the vaa3d executable under "bin" folder.
 But before you run "./bin/vaa3d" executable, please make sure you set the LD_LIBRARY_PATH:
 `export LD_LIBRARY_PATH= <your/local/path/to/v3d_external>/v3d_main/common_lib/lib/`
 
-Otherwise you might see the following error:
-`v3d_external/bin/vaa3d: error while loading shared libraries: libtiff.so.5: cannot open shared object file: No such file or directory`
-You can put this line to your .bashrc file to avoid typing when opening a new terminal.
-
+Otherwise you might see the following error:<br>
+1 `v3d_external/bin/vaa3d: error while loading shared libraries: libtiff.so.5: cannot open shared object file: No such file or directory`
+You can put this line to your .bashrc file to avoid typing when opening a new terminal.<br>
+2. error name:<code>libGL.so</code> or <code>libGL.so.1</code><br>
+in`/usr/lib64/`folder,there are two links (`libGL.so` and `libGL.so.1`) which link to `libGL.so.1.7.0`.<br>
+Sometimes these links may break,so you need to delete these links and link to `libGL.so.1.7.0` again.<br>
+<pre><code>
+sudo rm /usr/lib64/libGL.so /usr/lib64/libGL.so.1<br>
+sudo ln -s /usr/lib64/libGL.so.1.7.0 /usr/lib64/libGL.so<br>
+sudo ln -s /usr/lib64/libGL.so.1.7.0 /usr/lib64/libGL.so.1<br>
+</code></pre>
 <hr />
