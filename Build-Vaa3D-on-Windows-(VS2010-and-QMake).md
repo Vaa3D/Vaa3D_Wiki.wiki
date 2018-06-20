@@ -114,5 +114,5 @@ build_plugindemo_msvc.bat
 * Now Vaa3D has been built. You can find the executable from the location `v3d_main\v3d\release\vaa3d_msvc.exe`. Copy it to `\v3d_external\bin`.
 
 * To run the executable, you will have to make the dependency Qt library files etc available to it. Copy **QtCore4.dll**, **QtGui4.dll**, **QtNetwork4.dll**, **QtOpenGL4.dll**, **QtXml4.dll** from `C:\Qt\4.7.2\bin` to `\v3d_external\bin`.
-
+sssssss
 * Happy Vaa3Ding!
