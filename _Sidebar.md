@@ -11,7 +11,7 @@
 
 **[Neuron Tracing](Vaa3DNeuron1.wiki)**
 
-**[Vaa3D in Virtual Reality](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/User-Guide-for-Vaa3D-VR)**
+**[Vaa3D Virtual Reality](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/User-Guide-for-Vaa3D-VR)**
 
 **[Vaa3d Plugins](Vaa3DPlugins.wiki)**
 
