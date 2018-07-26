@@ -7,8 +7,13 @@ This protocol was written to familiarize new users with the Vaa3D TeraFly plug i
 ## Launching TeraFly and Uploading an Image Series:
 1. Download Vaa3D from the website mentioned above, then double-click on the vaa3d_msvc.exe file in order to launch the program
 2. From the Vaa3D menu bar, select Advanced > Big-Image-Data > TeraFly in order to launch the TeraFly plug-in
+![](https://github.com/jeanettedp/protocol_imgs/blob/master/img1.png)
+
 3. Once TeraFly is open, use File > Open TeraFly Image (3-5D) to select the desired image series
+![](https://github.com/jeanettedp/protocol_imgs/blob/master/img2.png)
+
 4. This will launch the 3D View window, from which the user can either start a new annotation file, or load an already existing one by using the “Load annotations”  button shown below
+![](https://github.com/jeanettedp/protocol_imgs/blob/master/img3.png)
 
 ## Tracing Neurons Using TeraFly:
 ### Three tracing methods:
@@ -19,17 +24,28 @@ This protocol was written to familiarize new users with the Vaa3D TeraFly plug i
 * Polyline (Alt+Y)
     * The Polyline trace uses a series of user-defined markers to create a trace. When neither BBox nor Global trace methods work, Polyline can be a great option. It can be used to make a trace crossing a dense intersection, or when there is strong interfering signal from nearby objects (Figure 1).
 
+        ![](https://github.com/jeanettedp/protocol_imgs/blob/master/img4.png)
+
 ### Where to begin:
 * In order to ensure that every trace made is accurately marking a dendrite or axon that belongs to the desired neuron, it is advised to start tracing dendrites that have direct connections to the soma and then follow those dendrites outwards (Figure 2). This also facilitates keeping track of bifurcating dendrites, ensuring none of their branches have been overlooked. Once the terminal points of all dendritic branches with the same origin have been reached, the process can be repeated, once again starting from the soma and working outwards.
+
+    ![](https://github.com/jeanettedp/protocol_imgs/blob/master/img5.png)
 
 ### Making high quality traces:
 * Using a high resolution setting is advised to ensure that traces made are as accurate and precise as possible. This is especially important when tracing in high density or clustered areas, or in areas where there is interfering intensity from nearby objects. 
 * Higher resolution can be achieved in various ways:
 1. By double-clicking on a desired area
 2. By using the drop-down menu on the TeraFly window
+
+    ![](https://github.com/jeanettedp/protocol_imgs/blob/master/img6.png)
+
 3. By placing a marker in the desired area and then zooming in to the marker location
 
+    ![](https://github.com/jeanettedp/protocol_imgs/blob/master/img7.png)
+
 * Additionally, marker placement can be a great tool to keep track of bifurcations, dendrites and axons that have been completely traced, and traces that still need to be completed.
+
+    ![](https://github.com/jeanettedp/protocol_imgs/blob/master/img8.png)
 
 ### Identifying synapses, bifurcations, and terminal boutons:
 * One of the most common goals for tracing neurons is structure analysis. The correct identification of synapses, bifurcations and terminal boutons is then critical to this goal because mistakes can result in erroneous addition of structure or loss of structure.
@@ -37,11 +53,20 @@ This protocol was written to familiarize new users with the Vaa3D TeraFly plug i
     * If what seems like three branches are encountered, one of them must be either a synapse or a terminal bouton of another dendrite, careful observation is needed. 
     * Overlooking one of the dendritic branches of a bifurcation can lead to significant structure loss that once overlooked is hard to recover because it is not very apparent that a mistake has been made.
 
+        ![](https://github.com/jeanettedp/protocol_imgs/blob/master/img9.png)
+
 * Terminal boutons are usually characterized by a short bright intensity, followed by a sudden loss of signal (Figure 5). Being able to identify these neuronal endpoints ensures that no elements of the dendritic branch are missing and guarantees that a neuron’s structure is being captured properly.
+
+    ![](https://github.com/jeanettedp/protocol_imgs/blob/master/img10.png)
+
 * Synapses are perhaps the most difficult neuronal elements to identify. They can be easily confused as dendritic branches, and can occur anywhere along the dendrite or axon length. Synapses tend to be characterized by fuzzy gray areas between two dendrites, a sign that there might be some exchange going on between them (Figure 6). Although identifying synapses also helps accurately capture neuronal structure, synapse data can also be used later when trying to establish relationships within or across neurons
+
+    ![](https://github.com/jeanettedp/protocol_imgs/blob/master/img11.png)
 
 ### Where to find help:
 * More help and information about the program can be found by clicking the information button on the main Vaa3D window, imaged below. Here the user can find a list of supported file types, keyboard, mouse and wheel operations, and neuron tracing and editing short keys.
+
+    ![](https://github.com/jeanettedp/protocol_imgs/blob/master/img12.png)
 
 ## Identifying and Resolving Common Tracing Errors:
 ### Questionable intersections:
@@ -49,6 +74,10 @@ This protocol was written to familiarize new users with the Vaa3D TeraFly plug i
 * In order to construct the most accurate trace, it is advised to use the highest resolution possible and take advantage of observing said intersection with all degrees of view. In addition, manipulating Z-thickness can clear up the path of neuronal objects at an intersection.
 * It is important to take these precautions and to guarantee an intersection is traced correctly because misinterpretation could lead to mistakes that are time consuming to fix.
 * Examples:
+
+    ![](https://github.com/jeanettedp/protocol_imgs/blob/master/img13.png)
+    ![](https://github.com/jeanettedp/protocol_imgs/blob/master/img14.png)
+    ![](https://github.com/jeanettedp/protocol_imgs/blob/master/img15.png)
 
 
 
