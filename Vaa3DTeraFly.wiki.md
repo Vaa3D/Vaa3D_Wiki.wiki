@@ -7,9 +7,6 @@ This protocol was written to familiarize new users with the Vaa3D TeraFly plug i
 ## Launching TeraFly and Uploading an Image Series:
 1. Download Vaa3D from the website mentioned above, then double-click on the vaa3d_msvc.exe file in order to launch the program
 2. From the Vaa3D menu bar, select Advanced > Big-Image-Data > TeraFly in order to launch the TeraFly plug-in
-
-![img1](https://imgur.com/JpXldmx)
-
 3. Once TeraFly is open, use File > Open TeraFly Image (3-5D) to select the desired image series
 4. This will launch the 3D View window, from which the user can either start a new annotation file, or load an already existing one by using the “Load annotations”  button shown below
 
