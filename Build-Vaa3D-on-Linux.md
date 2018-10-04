@@ -80,6 +80,7 @@ yum install mesa-libGL-devel mesa-libGLU-devel<br>
 
 On a fresh Linux (e.g. CentOS) system, you may not even have git, g++, Xext, etc. You can install them via the following commands:<br>
 <pre><code>sudo yum install git<br>
+sudo yum install gcc<br>
 sudo yum install gcc-c++<br>
 sudo yum install libXext-devel.x86_64<br>
 sudo yum install libXrender-devel.x86_64<br>
