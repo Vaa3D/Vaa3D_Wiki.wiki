@@ -14,7 +14,7 @@ Open Git Bash and navigate to the folder where you wish to build Vaa3D. Then use
     git clone https://github.com/Vaa3D/vaa3d_tools.git
 
 ### Create links between Vaa3D main body and plugins
-The majority of the plug-ins are contained in vaa3d_tools folder. They are separated from the main body of Vaa3D and so it is necessary for qmake to link them first so the building process can proceed. To do this, one needs to create directory links with the following lines in VS2013 x64 Native Tools Command Prompt:
+Plug-in sources are located in vaa3d_tools folder. We create several links to make path specifying easier in project files. To do this, one needs to create directory links with the following lines in VS2013 x64 Native Tools Command Prompt:
 
     cd <your Vaa3D path>\vaa3d_tools
     mklink /j  v3d_main ..\v3d_external\v3d_main
