@@ -5,7 +5,7 @@ Following is the instruction to build 64-bit Vaa3D and its plugins on Windows us
 * [Qt4.8.6 source](https://download.qt.io/archive/qt/4.8/4.8.6/) - After download, rename the folder that is unzipped from the package to '4.8.6'.
 * [Boost C++ Libraries](https://sourceforge.net/projects/boost/files/boost-binaries/1.61.0/boost_1_61_0-msvc-12.0-64.exe/download) - After download, just double click the executable to install the libraries. 
 * [Git](https://git-scm.com/) - This is the bash you need to communicate with Vaa3D repository. 
-* [CMake](https://cmake.org/download/) - A cross platform makefile program that allows you to generate project files for your compiler. Today most open source programs or libraries come with CMake script (CMakeList.txt) in their packages. If it does not provide build executable, like boost's bjam, one will need to use CMake to enable the process.
+* [CMake](version:3.12.1.0)(https://cmake.org/download/) - A cross platform makefile program that allows you to generate project files for your compiler. Today most open source programs or libraries come with CMake script (CMakeList.txt) in their packages. If it does not provide build executable, like boost's bjam, one will need to use CMake to enable the process.
 
 ## Acquire Vaa3D Source
 Open Git Bash and navigate to the folder where you wish to build Vaa3D. Then use the following 2 lines to download Vaa3D source and its submodule:
@@ -51,16 +51,15 @@ By default, the boost libraries will be installed in the directory of `C:\local\
 Note, if you chose elsewhere when installing the boost libraries, your `BOOST_PATH` would have to be specified accordingly.
 
 ### TIFF
-tiff4.0.2.tar.gz is provided in the same place along with boost. Should you wish to use later TIFF library version, please find this page to [download](http://download.osgeo.org/libtiff/) and follow the instructions below. 4.0.4 and above have all been tested and work fine with Vaa3D. 
+ Should you wish to use more TIFF library version, please find this page to [download](http://download.osgeo.org/libtiff/) and follow the instructions below. 4.0.4 and above have all been tested and work fine with Vaa3D. 
 
-Open CMake gui, put the path of **tiff-4.0.2** folder in both 'Where is the source code:' and the same in 'Where to build the binaries:' fields. Click Configure, select Visual Studio 12 2013 Win64 as the generator, and then click Generate. In the same folder, **ALL_BUILD.vcxproj** will be generated. Open it with VS2013, make sure it's configured Release and x64 as the platform, then build the solution.
-
-If using provided tiff4.0.2 otherwise, decompress the package to `PATH\vaa3d_tools\v3d_main\common_lib\src_packages\`. Then use the VS2013 command prompt to navigate to your tiff folder and execute the following lines to build the library:
+First,decompress the tiff package to `PATH\vaa3d_tools\v3d_main\common_lib\src_packages\`.Then open CMake gui, put the path of **tiff-x.x.x** folder(TIFF library you decompress) in both 'Where is the source code:' and the same in 'Where to build the binaries:' fields. Click Configure, select Visual Studio 12 2013 Win64 as the generator, and then click Generate. In the same folder, **ALL_BUILD.vcxproj** will be generated. Open it with VS2013, make sure it's configured Release and x64 as the platform, then build the solution.
+Next use the VS2013 command prompt to navigate to your tiff folder and execute the following lines to build the library:
 
     nmake /f makefile.vc clean
     nmake /f makefile.vc
 
-After build, copy all headers(.h) in `tiff-4.0.2\libtiff` to `v3d_main\common_lib\include`.
+After build, copy all headers(.h) in `tiff-x.x.x\libtiff` to `v3d_main\common_lib\include`.
 
 ### Newmat and Other Essentials
 * Go to `PATH\v3d_external\v3d_main\common_lib\winlib64`, make a copy of **libnewmat_VS2013.lib** and rename it to **libnewmat.lib** to replace the original libnewmat.lib. This step is _NECESSARY_ since libnewmat_VS2013.lib is staged in the repository. 
@@ -89,4 +88,5 @@ Execute the following commands in the Visual Studio command prompt:
 ## Run Vaa3D
 * Copy vaa3d_msvc.exe from `<your Vaa3D path>\v3d_external\v3d_main\v3d\release` to `<your Vaa3D path>\v3d_external\bin`.
 * Some dynamic Qt libraries are required to run Vaa3D. Copy **QtCore4.dll**, **QtGui4.dll**, **QtNetwork4.dll**, **QtOpenGL4.dll** and **QtXml4.dll** from `<your Qt path>\4.8.6\bin` to `<your Vaa3D path>\v3d_external\bin`.
+* you should also copy **glew32.dll**,**openvr_api.dll** and **SDL2.dll** from `<your Vaa3D path>\v3d_external\v3d_main\v3d\release` to `<your Vaa3D path>\v3d_external\bin`.
 * Enjoy!
