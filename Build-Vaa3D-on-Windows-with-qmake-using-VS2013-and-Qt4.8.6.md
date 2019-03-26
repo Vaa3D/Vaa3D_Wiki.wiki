@@ -66,6 +66,9 @@ After build, copy all headers(.h) in `tiff-x.x.x\libtiff` to `v3d_main\common_li
 
 * Go to `PATH\v3d_external\v3d_main\common_lib\include\hdf5`, rename **inttypes_VS.h** to **inttypes.h**.
 
+### Libraries for Fragment Tracing Functionalities (Optional)
+Fragment tracing is an additional feature for neuron tracing with object-based approach. To enable this, 2 libraries need to be built beforehand - NeuronStructNavigator.lib and v3d_imgManager.lib. Simply go to `PATH\vaa3d_tools\hackathon\MK\NeuronStructNavigator`, open NeuronStructNavigator.vcxproj in VS2013 and build. Similarly, go to `PATH\vaa3d_tools\hackathon\MK\v3d_imgManagerMK`, open v3d_imgManagerMK.vcxproj in VS2013 and build.
+
 ## Configure and Build Vaa3D
 
 * Enter "PATH\v3d_external\v3d_main\v3d" folder.
