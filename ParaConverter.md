@@ -1,6 +1,6 @@
 **ParaConverter** (developed in collaboration with [CINECA](http://www.cineca.it/) within the [HBP](https://www.humanbrainproject.eu/) project) is a **python** script that launches multiple instances of [TeraConverter](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter) on a different portion of the dataset, ideally reaching perfect speedups (n CPUs = nx faster) of the conversion process if the I/O subsystem provides enough parallelism in both secondary storage access and data transfer.
 
-See the [Limitations](https://github.com/abria/TeraStitcher/wiki/Parallelization-and-use-of-GPUs/_edit#limitations-of-paraconverter) section for more details.<br><br>
+See the [Limitations](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/ParaConverter#limitations-of-paraconverter) section for more details.<br><br>
 
 ## Prerequisites
 1. Python 2. We suggest Python 2.7 ([download](https://www.python.org/download/releases/2.7/).
@@ -11,16 +11,13 @@ To check that your MPI works and which implementation is running, just type `mpi
 
 3. MPI for Python (`mpi4py`, [installation instructions](https://mpi4py.readthedocs.io/en/stable/install.html))
 
-4. both a working TeraStitcher and TeraConverter executables ([download](https://github.com/abria/TeraStitcher/wiki/Binary-packages#terastitcher-portable-no-gui--only-command-line-tools)) in the system `PATH` (i.e. you must be able to call `terastitcher` and `teraconverter` from command-line from any place)<br><br>
+4. a working TeraConverter executable ([download](https://github.com/abria/TeraStitcher/wiki/Binary-packages#terastitcher-portable-no-gui--only-command-line-tools)) in the system `PATH` (i.e. you must be able to call `teraconverter` from command-line from any place)<br><br>
 
 ## Download
-* [[link]](https://www.dropbox.com/s/vmvh9q5wgw0orrp/Parastitcher3.2.0.pyc?dl=1) ParaStitcher Python driver 
 * [[link]](https://www.dropbox.com/s/83w5ka9shleftao/Paraconverter2.3.2.pyc?dl=1) ParaConverter Python driver<br><br>
 
 ## Usage
 See Section 3 and Appendix D of the [TeraTools guide](https://www.dropbox.com/s/0qmp1o27rcebnrp/TeraTools.pdf?dl=1) for usage of the scripts and further details. 
-
-See [How to Use Python, MPI and GPUs](https://github.com/abria/TeraStitcher/wiki/Demo-and-batch-scripts) for an example of use of **ParaStitcher**.
 
 See the following demo for how to use **ParaConverter**.<br><br>
 
