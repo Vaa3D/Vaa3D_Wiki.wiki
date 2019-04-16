@@ -3,7 +3,7 @@
 See the [Limitations](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/ParaConverter#limitations-of-paraconverter) section for more details.<br><br>
 
 ## Prerequisites
-1. Python 2. We suggest Python 2.7 ([download](https://www.python.org/download/releases/2.7/).
+1. Python 2. We suggest Python 2.7 ([download](https://www.python.org/download/releases/2.7/)).
 
 2. a working MPI implementation. [MPICH](https://www.mpich.org/) and [Open-MPI](https://www.open-mpi.org/) are two valid options. For Linux and MacOS platforms we suggest Open-MPI v1.10 ([download](https://www.open-mpi.org/software/ompi/v1.10/) and [installation instructions](https://wiki.helsinki.fi/display/HUGG/Open+MPI+install+on+Mac+OS+X)). For Windows platforms we suggest Microsoft MPI ([download](https://msdn.microsoft.com/en-us/library/bb524831(v=vs.85).aspx) and [installation instructions](https://www.microsoft.com/en-us/download/details.aspx?id=56727)).
 To check that your MPI works and which implementation is running, just type `mpirun --version` or `mpiexec --version` (on Windows platforms only `mpiexec` is available). You should also check that you have a working `mpicc` compiler: just type `mpicc` and check if it can execute. <br>
