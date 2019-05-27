@@ -6,6 +6,69 @@ _TeraVR_ is released Open Source, as part of Vaa3D (https://github.com/Vaa3D/rel
 
 Sometimes, there might be needs for deploying multiple TeraVR systems in a same workspace. In that case, each computer running TeraVR needs to be independently equipped with a Vive headset and two Vive controllers. However, they can conveniently share a same pair of lighthouses for movement tracking (**Figure 2**).
 
+**Figure 2**. A setup of multiple TeraVR systems in a shared workspace. In the scene, there are 6 sets of VR/TeraVR systems, all of which share a single pair of lighthouses (pointed by arrows).
+
+
+# User Interface
+## Entering and exiting TeraVR
+First, the user needs to start Vaa3D software, load an image volume, a surface object, or a whole-brain data, power on the Vive device, and also launch the Steam VR software. Next, TeraVR can be launched from either a normal 3-D viewer or a TeraFly 3-D viewer of Vaa3D by clicking the “**See in VR**” button, as shown in **Figure 3**. After that, the user can put on the VR headset to start using TeraVR, and all the contents previously in the 3-D viewer are now observable in TeraVR. In addition, a **companion window** that shows the replicated view in the headset is displayed on computer monitor (**Figure 4**), in order for other users to know what is currently being seen in VR.
+
+**Figure 3**. Entering TeraVR from Vaa3D. (a) A normal 3-D viewer. (b) A TeraFly 3-D viewer. The “See in VR” button is highlighted in both (a) and (b).
+
+**Figure 4**. The companion window showing left-eye and right-eye views of TeraVR.
+
+To exit TeraVR, the user can either press the exit button on the setting controller (see **Figure 5a**) or press the ESC button on the keyboard. After exiting, all the latest annotation results in TeraVR are brought back to the 3-D viewer, where the user can continue to edit.
+
+## User interactions in TeraVR
+User interactions in TeraVR is mainly carried out with the two handheld controllers. These two controllers can be used either individually or simultaneously. Two corresponding virtual models of the controllers are shown in TeraVR, which have synchronized locations with the physical devices. The **annotation controller (AC)** is mainly used for annotation purpose (**Figure 5a**), and the **setting controller (SC)** is mainly used to adjust various settings (**Figure 5b**). Each controller has a touchpad and a trigger button (**Figure 5a, 5b**). Their functions will be described in detail in the following sections. Besides, AC has a **Menu** button, and SC has a **Quit** button. The menu button is used to activate/deactivate the menu for various TeraVR functions and settings. When the menu button is pressed, the menu for major TeraVR functions (**Figure 5c**) appears on top of SC. Pressing the menu button again will hide the menu. In order to select a menu item, the user aims the red-colored shooting ray from AC at the desired menu item, and presses the trigger button of AC.
+
+**Figure 5**. The controllers and the menu interface in TeraVR. (a) Annotation controller. (b) Setting controller. (c) The TeraVR menu interface.
+
+# Visualization
+TeraVR is based on stereo visualization and provides an intuitive tool for observing 3-D imaging data and 3-D objects. In TeraVR, real and virtual worlds are synchronized. When a user wearing the VR headset changes the viewing direction by turning the head or moving around, the contents being visualized are automatically updated according to the new viewing direction, which brings a very similar experience as the real world perception. Also, just like dealing with physical objects, the user can virtually hold 3-D imaging data and objects in hand and rotate around to adjust observation perspective. This can be done by holding the trigger button of SC and rotating the controller.
+Current imaging techniques often generate anisotropic data, where the z resolution is not as high as the x and y resolutions. TeraVR supports non-uniform scaling of imaging data, and the user can stretch the data in the z direction by touching the   button on the touchpad of AC. If the upper half of the button is touched, the z direction keeps scaling up; if the bottom half is touched, the z direction keeps scaling down.
+
+TeraVR supports hierarchical management and visualization of teravoxel-scale images. To zoom-in/zoom-out across different resolution levels, select the   button from the menu, and press the   button on SC accordingly. To shift to an adjacent image volume of the same resolution level, select the   button from the menu, place SC at a desired position, and press the   button on SC. Depending on the relative position between the SC and the center of the image volume, a corresponding adjacent image volume will be fetched and displayed. 
+There are also several settings and functions related to visualization, such as adjusting contrast. Refer to “**Settings and tools**” for details.
+
+# Annotation
+TeraVR provides various tools for 3-D neuron morphology annotation. With TeraVR, the user works in a true 3-D environment and has full degrees of freedom while interacting with 3-D imaging data and objects. The user can precisely pinpoint a 3-D location in the virtual world in an intuitive way (e.g., by posing a controller to a desired location) and carry out various annotation tasks, such as tracing neurites, adding markers, modifying geometry, etc. This section describes the major annotation functions of TeraVR.
+
+## Adding a neurite
+To add a neurite, the user opens the menu, selects the   icon for the “Add neurite” function, and closes the menu after that. Next, the user finds a suitable viewing perspective, aims at the desired neurite signal with the sphere on AC, and traces the neurite by moving the sphere along it while holding the trigger button of AC. 
+TeraVR provides two modes for tracing a neurite, i.e. the virtual finger (VF) mode and the non-virtual finger (non-VF) mode. With the VF mode, the drawn segment will automatically align with the signal in the imaging data to achieve high accuracy and consistency in tracing. With the non-VF mode, TeraVR will generate a free-form curve that strictly follow the moving path of AC. In general, we can use the VF mode to trace relatively strong signals and use the non-VF mode to trace extremely weak signals.
+When the newly traced neurite is close enough to an existing one, TeraVR will automatically attach them together to form a connected neuronal tree. To differentiate structures that have different biological meanings, the user can assign different colors to each curve and marker. If the white color is used, the current neurite will adopt the color of the neurite which it connects to. For settings of the virtual finger mode and the tracing color, refer to “**Settings and tools**” for instructions.
+
+## Deleting a neurite
+To delete a neurite, the user selects the   icon in the menu. After the function is selected, the user moves AC near a neurite to be deleted and presses the trigger once. TeraVR will find a nearest neurite around the AC and delete it. If there is no nearby neurite, none will be deleted.
+
+## Adding a marker
+Sometime the user needs to put markers at specify locations of interest. To do that in TeraVR, the user selects the   icon in the menu. Then, the user moves AC to the location of interest, aims with the sphere on AC, and presses trigger once. A marker can thus be added at that location in the currently chosen color. To change color for adding markers, refer to “**Changing the color for tracing**”.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
