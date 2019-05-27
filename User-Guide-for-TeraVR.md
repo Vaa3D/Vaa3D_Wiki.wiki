@@ -42,147 +42,53 @@ When the newly traced neurite is close enough to an existing one, TeraVR will au
 ## Deleting a neurite
 To delete a neurite, the user selects the   icon in the menu. After the function is selected, the user moves AC near a neurite to be deleted and presses the trigger once. TeraVR will find a nearest neurite around the AC and delete it. If there is no nearby neurite, none will be deleted.
 
-## Adding a marker
-Sometime the user needs to put markers at specify locations of interest. To do that in TeraVR, the user selects the   icon in the menu. Then, the user moves AC to the location of interest, aims with the sphere on AC, and presses trigger once. A marker can thus be added at that location in the currently chosen color. To change color for adding markers, refer to “**Changing the color for tracing**”.
+## Adding / Deleting a marker
+Sometime the user needs to put markers at specify locations of interest. To do that in TeraVR, the user selects the   icon in the menu. Then, the user moves AC to the location of interest, aims with the sphere on AC, and presses trigger once. A marker can thus be added at that location in the currently chosen color. To change color for adding markers, refer to “**Changing the color for tracing**”. To delete a marker, the user aims at the marker to be deleted with the sphere on AC, and press trigger once.
+
+## Dragging a node on a neurite
+Sometime, the user would like to fine tune the geometry of an existing neurite, in order to further improve the precision of reconstruction. TeraVR provides the node dragging function that allows one to modify the location of individual nodes on neurites. To do that, the user selects the   icon in the menu. After the function is selected, the user reaches a local region of a neurite with AC and holds the trigger button. A node on this neurite is thus locked by the AC. Then, without releasing the trigger, the user moves the node to a desired location and releases the trigger. The geometry of the neurite will then be modified accordingly.
+
+## Splitting a neurite
+To split a neurite into two smaller ones, the user selects the   icon in the menu. Next, the user aims at the location to be split on the neurite with the sphere on AC and presses the trigger once. After that, the original neurite is broken into two neurites. The user can continue to edit these new smaller neurites, e.g. deleting one of them.
+
+## Subdividing a neurite
+Sometime, the number of nodes of a neurite is too few to precisely represent the exact signal in the imaging data. In such cases, the user can use the subdivision function to add more nodes to a neurite to increase its representation capability. First, select the   icon in the menu. Then, use the sphere on AC to aim at the neurite where more nodes are desired. Next, press the trigger once. As a result, the subdivided neurite will now have more nodes which allows the user to modify the geometry in detail. Normally, there would be slight deformation on the neurite to indicated that the subdivision succeeded. 
+
+# Settings and tools
+This section describes several settings and tools in TeraVR to facilitate neuron reconstruction. Most of the settings will be remembered even the user temporarily quits from TeraVR.
+
+## Undo / Redo
+TeraVR supports undo and redo operations during neuron reconstruction. First, the user selects the   icon, and the   button appears on the touchpad of SC. To undo a previous operation, the user presses on the left half of the   button; similarly, to redo a revoked operation, the user presses on the right half of the   button. TeraVR supports 5 levels of undo and redo. 
+
+## Adjusting contrast
+During neuron reconstruction, the strength of signal varies across the neuronal image, and the user usually needs to adjust the contrast of image from time to time, in order to have the best observation of the signal. In TeraVR, the user can first select the   icon, and then use the   button on the touchpad of SC to adjust contrast. Press left half of the button to decrease contrast level and the right half to increase contrast level. Press the button one or more times to obtain the ideal effect.
+
+## Showing or hiding the annotation
+In TeraVR, a user can choose to temporarily hide the annotation in order to inspect the imaging data more clearly, and to show the annotation again later to continue the reconstruction. To do that, the user selects the   icon from the menu, and presses the    or   button on the touchpad of SC to toggle the show/hide status. 
+
+## Changing the color for tracing
+The color for tracing is indicated by the sphere on AC. To change the tracing color, open the menu and select the   icon. As a result, an   button will appear on the touchpad of SC. While the user presses the   button, the tracing color will be switched among a set of colors. Once a color is set, all the neurites and markers added later will adopt that color.
+
+## Toggling the virtual finger mode
+To toggle between virtual finger mode and non-virtual finger mode, the user opens the menu can select the   icon. Then, there will be a   or   button on the touchpad to indicate the status of the VF mode. Press the touchpad to toggle the VF mode. 
+
+## Brightness suppression
+Neuronal imaging data might have uneven distribution of signal strength even in a local region which could cause difficulties for reconstruction. For example, while the dendrites are relatively bright, the axonal neurites around soma area can be quite dim and thus difficult to observe even after adjusting contrast. TeraVR has the brightness suppression function, which can be used to suppress the bright signals and make the dim structure easier to observe. To do that, the user selects the   icon from the menu, and presses the   or   button on the touchpad of SC to enable or disable it.
+
+## Switching channels of an image
+TeraVR can be used for the visualization of both single-channel and multi-channel imaging data. For multi-channel data, TeraVR lets the user show all the channels simultaneously, or switch among individual channels. To switch channels, the user selects the   icon from the menu, and a   button will appear on the touchpad of SC. Press either “-” or “+” to switch among red/green/blue/all channels, in a forward or backward order.
+
+## Automatic rotation
+For 3-D imaging data, sometimes inspecting data from various angles is preferred in order to accurately understand the underlying structure. In TeraVR, the user can select the   icon from the menu for the automatic rotation of 3-D data. To enable automatic rotation, the user presses the   button on the touchpad of SC. Then, the data will start to rotate automatically using the position of SC as the rotation origin. The user can press the   button to stop it. 
+
+# Collaboration mode
+Reconstructing full morphology of neurons is a challenging task, and a collaboration mechanism can be helpful for both neuron reconstruction and proofreading. The collaboration mode of TeraVR allows multiple users to work collaboratively on a same piece of data. These users can work together in a same workspace or be located worldwide.
+To use the collaboration mode, first a cloud-based server needs to be launched to perform user management, synchronize reconstruction data, and coordinate actions among multiple users. The server program can be found at https://github.com/Vaa3D/vaa3d_tools/tree/master/hackathon/liqi/VR_Server.
+The collaboration mode of TeraVR can be initiated both from normal 3-D viewers for regular image data and from TeraFly 3-D viewers for whole-brain image data. Take the latter case here as an example. In the TeraFly 3-D viewer (**Figure 3b**), the user clicks the “Collaborate in VR” button, and will be prompted to input server address, server port, and login name (**Figure 6**). After entering the above information, it will connect to the collaboration server, and start TeraVR with collaboration. Any other users that are working on the same whole-brain imaging data can join the collaboration with the same procedure. The number of users currently in collaboration is displayed on the title of the companion window.
+
+**Figure 6**. Setting up connection to the server for collaborative reconstruction. (a) Input of IP address. (b) Input of port number. (c) Input of login name.
+
+In the collaboration mode of TeraVR, an avatar for each user that represents the user’s instant position is displayed, and its position is updated when the user moves. Therefore, a user is aware of where other people are working at. Also, each user is assigned with a unique color, which is used for both the avatar and the reconstructions done by the user.
+Basically, annotation operations in collaboration mode do not differ too much with those in standalone mode. Only that during collaboration, reconstruction results are shared in real-time among all the collaborators. This means users not only generate reconstructions on their own, but can also edit the reconstructions created by others as well, e.g. deleting a neurite, changing the local geometry of a neurite, etc. Moreover, the collaboration is flexible in that users can even work at different regions of the whole-brain imaging data at different level-of-details.
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# Overview
-The Vaa3D-VR system is based on an extension of the virtual reality environment on the Vaa3D platform. 
-You can perform various operations on neurons in virtual reality, just like in 2D, and more realistic.
-Vaa3D-VR Currently only supports HTC Vive
-
-# Setup Vaa3D
-If you have not installed Vaa3D,
-You can go to [here](http://vaa3d.org) download the latest version
-If you have any problems during the installation of Vaa3D,You can go to  [here](https://github.com/Vaa3D/Vaa3D_Wiki/wiki) for guidance.
-# Setup of VR environment
-For users who are using HTC Vive for the first time, follow the steps below to configure the VR environment.
-## 1.Download HTC Vive
-![](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/dowloadHTC.png)
-
-Download the HTC Vive software at [here](www.htcvive.com/setup)
-## 2.Run HTC Vive
-![](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/runHTC.png)
-The software will guide you through the installation process.
-Don't forget to install Steam VR, its installation process is very simple, you just need to follow the guidance to finish the initialization settings.
-## 3.configuration of HTC Vive device
-[Youtube tutorial](https://www.youtube.com/playlist?list=PL1JC6N9u4ERhkptbbnXDvRk2XTqD_i-N9)
-
-[Text tutorial](https://support.steampowered.com/steamvr/HTC_Vive)
-# Using Vaa3D VR
-## Run Steam VR
-![](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/runSteamVR.png)
-
-Run SteamVR and make sure all the green lights on the panel have been lit up.
-
-## Enter Vaa3D VR
-Run Vaa3D.exe
-![](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/%E6%8D%95%E8%8E%B7.PNG)
-
-Enter the function shown in the above,then you can see "see in VR" in the function panel.
-Now you can enjoy the operation of neurons in virtual reality.
-## LeftController(without ball)
-![LeftController(without ball)](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/newLeftcontroller.png) 
-
-Grip:You can switch the controller mode with the grip
-
-TouchPad:Used to control the current mode
-
-DisplayPanel:used to show what mode is currently in
-
-Trigger：Press the trigger to bind the neuron and controller. This function allows neurons to move along with your left controller. If you are too far away from the neuron or want to look at it from a different angle of view, you can try this function.
-
-### Mode 1:Terafly Shift
-When you want to observe the neurons in the adjacent area under the current resolution, then you can press OK, and the view of the neuron extends to the direction of the controller.(press OK)
-### Mode 2:Terafly Zoom
-Zoom in:You will enter the next level of resolution with the controller as the center,that means You can see more details of the neuron.(press OK)
-Zoom out:Return to the upper level resolution
-### Mode 3:Contrast 
-When the neuron signal is too weak,you can try to increase the contrast(press +).This will make your image very bright, so please do not keep the image in high contrast for your eyes :)
-When you think the contrast is too high, you can reduce the contrast（press -).
-### Mode 4: Undo/Redo
-Undo:Revoke last operation.(only 5 operations can be revoked at most)（press left side of TouchPad)
-Redo: Redo last operation （press right side of TouchPad)
-### Mode 6:Change Color
-it can change color of lines and colors you draw after.You'll be able to customize Axons and dendrites color exactly to your liking.
-### Mode 5:Surface Mode
-When you follow a complex neuron, there may be a lot of lines around you, which may affect your observation of the current neurons, and you can use this function to hide the lines that were painted before.
-### Mode 6:Virtual Finger
-In this mode, the neuron tracking line will automatically attach to the nearest neuron.But sometimes it can go wrong too, so you can turn this function off when you want to track the neurons completely along the controller.
-### Mode 7:Freeze View 
-Just like it writes, this function will lock your perspective.when you want to share your current view with others,you can turn it on,then you can hand over the helmet to others.
-### Mode 8:Line Width
-According to +/ in the panel 1,you can change your tracing line width.(PS:There are 9 levels of line width in total)
-### Mode 9:Auto Rotation
-You can turn on this function if you need neurons to rotate automatically.
-## RightController(with ball)
-![RightController(with ball)](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/newrightcontroller.png)
-
-Like the left handle, the Switch button is used to switch functions.The difference is the TouchPad, which is used to move and rotate neurons.You can press the left or right side of the TouchPad to switch the mobile mode.
-### Mode 1 in TouchPad
-![](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/P1mode1.png) 
-
-You can move neurons along the direction of the controller by put your finger on TouchPad without pressing.
-### Mode 2 in TouchPad
-![](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/P1mode2.png)
-
-Similiar to Mode 1,you can rotate the neuron with the function.
-### Mode 3  in TouchPad
-![](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/P1mode3.png)
-
-It will stretch your neuron image along the Z axis (up to five times).
-### Mode 1 in DisplayPanel
-![](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/p2mode1.png)
-
-Create a maker at the front of the controller.Makers are usually used to mark different branches or cell body.(with different color)
-### Mode 2 in DisplayPanel
-![](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/p2mode2.png)
-
-Delete the maker generated by mode 1
-### Mode 3 in DisplayPanel
-![](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/p2mode3.png)
-
-A powerful function, it can generate lines along controller, The lines can automatically track nearby neuronsMode (if Virtual Finger is on)
-### Mode 4 in DisplayPanel
-![](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/p2mode4.png)
-
-Delete trackling line by putting the controller on the line generated by a mode 4
-### Mode 5 in DisplayPanel
-![](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/p2mode5.png)
-
-If you have some deviation in the line, Press and hold the trigger near the node you want to edit, drag the corresponding node to the current position of the controller, and release the trigger to update the node position.
-### Mode 6 in DisplayPanel
-![](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/p2mode6.png)
-
-When you only want to delete a part of a line, you can use this function to split it first and then delete it.(press trigger near the node you want to split,if line is too short,it can't be split)
-# Troubleshooting
-
-## 1. After launching VR mode, there is no signal in the HMD except for the default background.
