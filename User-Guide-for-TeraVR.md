@@ -1,12 +1,14 @@
 # Installation and environment setup
 _TeraVR_ is released Open Source, as part of Vaa3D (https://github.com/Vaa3D/release). References and protocols for installing and using Vaa3D can be found at (Peng, H., Bria, A., Zhou, Z., Iannello, G., & Long, F. (2014). Extensible visualization and analysis for multidimensional images using Vaa3D. _Nature Protocols_, 9(1), 193–208.). While Vaa3D can be used directly on a common workstation or laptop, using TeraVR requires a virtual reality environment to be properly deployed. Currently, TeraVR is compatible with off-the-shelf VR equipment such as HTC Vive and Vive Pro. The user can go to https://www.vive.com/setup/ to download the software for Vive and follow the on-screen instructions to install it (**Figure 1**). During installation, the user will also be guided to set up the lighthouses, connect the headset to the computer or laptop, pair the Vive controllers, and initialize the virtual environment. A detailed instruction on Vive installation can be found at https://support.steampowered.com/steamvr/HTC_Vive/ .
-![](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/runHTC.png)
+
+<div align=center><img width="600" src="https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/runHTC.png"/></div>
 
 **Figure 1**. Installation of the Vive software.
 
 Sometimes, there might be needs for deploying multiple TeraVR systems in a same workspace. In that case, each computer running TeraVR needs to be independently equipped with a Vive headset and two Vive controllers. However, they can conveniently share a same pair of lighthouses for movement tracking (**Figure 2**).
 
-[[/images/teravr/fig2.png]]
+<div align=center><img width="600" src="https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/images/teravr/fig2.png"/></div>
+
 **Figure 2**. A setup of multiple TeraVR systems in a shared workspace. In the scene, there are 6 sets of VR/TeraVR systems, all of which share a single pair of lighthouses (pointed by arrows).
 
 
@@ -14,7 +16,14 @@ Sometimes, there might be needs for deploying multiple TeraVR systems in a same 
 ## Entering and exiting TeraVR
 First, the user needs to start Vaa3D software, load an image volume, a surface object, or a whole-brain data, power on the Vive device, and also launch the Steam VR software. Next, TeraVR can be launched from either a normal 3-D viewer or a TeraFly 3-D viewer of Vaa3D by clicking the “**See in VR**” button, as shown in **Figure 3**. After that, the user can put on the VR headset to start using TeraVR, and all the contents previously in the 3-D viewer are now observable in TeraVR. In addition, a **companion window** that shows the replicated view in the headset is displayed on computer monitor (**Figure 4**), in order for other users to know what is currently being seen in VR.
 
+<div align=center><img width="600" src="https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/images/teravr/fig3a.png"/></div>
+<div align=center>(a)</div>
+<div align=center><img width="600" src="https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/images/teravr/fig3b.png"/></div>
+<div align=center>(b)</div>
+
 **Figure 3**. Entering TeraVR from Vaa3D. (a) A normal 3-D viewer. (b) A TeraFly 3-D viewer. The “See in VR” button is highlighted in both (a) and (b).
+
+<div align=center><img width="600" src="https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/images/teravr/fig4.png"/></div>
 
 **Figure 4**. The companion window showing left-eye and right-eye views of TeraVR.
 
@@ -22,6 +31,8 @@ To exit TeraVR, the user can either press the exit button on the setting control
 
 ## User interactions in TeraVR
 User interactions in TeraVR is mainly carried out with the two handheld controllers. These two controllers can be used either individually or simultaneously. Two corresponding virtual models of the controllers are shown in TeraVR, which have synchronized locations with the physical devices. The **annotation controller (AC)** is mainly used for annotation purpose (**Figure 5a**), and the **setting controller (SC)** is mainly used to adjust various settings (**Figure 5b**). Each controller has a touchpad and a trigger button (**Figure 5a, 5b**). Their functions will be described in detail in the following sections. Besides, AC has a **Menu** button, and SC has a **Quit** button. The menu button is used to activate/deactivate the menu for various TeraVR functions and settings. When the menu button is pressed, the menu for major TeraVR functions (**Figure 5c**) appears on top of SC. Pressing the menu button again will hide the menu. In order to select a menu item, the user aims the red-colored shooting ray from AC at the desired menu item, and presses the trigger button of AC.
+
+<div align=center><img width="600" src="https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/images/teravr/fig5.png"/></div>
 
 **Figure 5**. The controllers and the menu interface in TeraVR. (a) Annotation controller. (b) Setting controller. (c) The TeraVR menu interface.
 
@@ -86,6 +97,11 @@ For 3-D imaging data, sometimes inspecting data from various angles is preferred
 Reconstructing full morphology of neurons is a challenging task, and a collaboration mechanism can be helpful for both neuron reconstruction and proofreading. The collaboration mode of TeraVR allows multiple users to work collaboratively on a same piece of data. These users can work together in a same workspace or be located worldwide.
 To use the collaboration mode, first a cloud-based server needs to be launched to perform user management, synchronize reconstruction data, and coordinate actions among multiple users. The server program can be found at https://github.com/Vaa3D/vaa3d_tools/tree/master/hackathon/liqi/VR_Server.
 The collaboration mode of TeraVR can be initiated both from normal 3-D viewers for regular image data and from TeraFly 3-D viewers for whole-brain image data. Take the latter case here as an example. In the TeraFly 3-D viewer (**Figure 3b**), the user clicks the “Collaborate in VR” button, and will be prompted to input server address, server port, and login name (**Figure 6**). After entering the above information, it will connect to the collaboration server, and start TeraVR with collaboration. Any other users that are working on the same whole-brain imaging data can join the collaboration with the same procedure. The number of users currently in collaboration is displayed on the title of the companion window.
+
+<div align=center><img height="100" src="https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/images/teravr/fig6a.png"/> 
+          <img height="100" src="https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/images/teravr/fig6b.png"/>     
+     <img height="100" src="https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/images/teravr/fig6c.png"/></div>
+<div align=center>(a)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(b)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(c)</div>
 
 **Figure 6**. Setting up connection to the server for collaborative reconstruction. (a) Input of IP address. (b) Input of port number. (c) Input of login name.
 
