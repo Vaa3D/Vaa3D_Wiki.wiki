@@ -13,7 +13,7 @@
   * [Vaa3D-Neuron](Vaa3DNeuron1.wiki)
   * [Vaa3D-TeraFly](Vaa3DTeraFly.wiki)
 
-**[Vaa3D-TeraVR](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/User-Guide-for-Vaa3D-VR)**
+**[Vaa3D-TeraVR](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/User-Guide-for-TeraVR)**
 
 **[Vaa3d Plugins](Vaa3DPlugins.wiki)**
 
