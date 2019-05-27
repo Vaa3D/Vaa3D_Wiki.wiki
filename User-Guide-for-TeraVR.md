@@ -6,6 +6,7 @@ _TeraVR_ is released Open Source, as part of Vaa3D (https://github.com/Vaa3D/rel
 
 Sometimes, there might be needs for deploying multiple TeraVR systems in a same workspace. In that case, each computer running TeraVR needs to be independently equipped with a Vive headset and two Vive controllers. However, they can conveniently share a same pair of lighthouses for movement tracking (**Figure 2**).
 
+[[/images/teravr/fig2.png]]
 **Figure 2**. A setup of multiple TeraVR systems in a shared workspace. In the scene, there are 6 sets of VR/TeraVR systems, all of which share a single pair of lighthouses (pointed by arrows).
 
 
