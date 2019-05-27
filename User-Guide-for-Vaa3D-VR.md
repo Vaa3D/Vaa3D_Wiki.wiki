@@ -1,3 +1,16 @@
+# Installation and environment setup
+_TeraVR_ is released Open Source, as part of Vaa3D (https://github.com/Vaa3D/release). References and protocols for installing and using Vaa3D can be found at (Peng, H., Bria, A., Zhou, Z., Iannello, G., & Long, F. (2014). Extensible visualization and analysis for multidimensional images using Vaa3D. _Nature Protocols_, 9(1), 193–208.). While Vaa3D can be used directly on a common workstation or laptop, using TeraVR requires a virtual reality environment to be properly deployed. Currently, TeraVR is compatible with off-the-shelf VR equipment such as HTC Vive and Vive Pro. The user can go to https://www.vive.com/setup/ to download the software for Vive and follow the on-screen instructions to install it (**Figure 1**). During installation, the user will also be guided to set up the lighthouses, connect the headset to the computer or laptop, pair the Vive controllers, and initialize the virtual environment. A detailed instruction on Vive installation can be found at https://support.steampowered.com/steamvr/HTC_Vive/ .
+![](https://github.com/Ritchielambda/Vaa3D_Wiki/blob/master/runHTC.png)
+
+**Figure 1**. Installation of the Vive software.
+
+Sometimes, there might be needs for deploying multiple TeraVR systems in a same workspace. In that case, each computer running TeraVR needs to be independently equipped with a Vive headset and two Vive controllers. However, they can conveniently share a same pair of lighthouses for movement tracking (**Figure 2**).
+
+
+
+
+
+
 # Overview
 The Vaa3D-VR system is based on an extension of the virtual reality environment on the Vaa3D platform. 
 You can perform various operations on neurons in virtual reality, just like in 2D, and more realistic.
