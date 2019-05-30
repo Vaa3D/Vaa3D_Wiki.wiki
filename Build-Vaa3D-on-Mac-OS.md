@@ -102,6 +102,8 @@ The last few lines create symbolic links for necessary header files and output p
 <br>
 You may replace the "-j4" using "-j8", "-j2", or "-j16", depending on how many CPU cores your have on your machine. Note that the "make" command on some systems (e.g. Ubuntu) may not recognize the "-j" parameter. In such as case, you can just run "build.macx" without that parameter.<br>
 
+## Other Issues
+
 ### For Qt4.7.1 to support c++11
 
 (A) Modify the following 3 files within Qt-4.7.1 to support c++11.
