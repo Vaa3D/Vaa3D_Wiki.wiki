@@ -101,3 +101,49 @@ ln -s ../vaa3d_tools/released_plugins released_plugins_more<br>
 The last few lines create symbolic links for necessary header files and output plugins.<br>
 <br>
 You may replace the "-j4" using "-j8", "-j2", or "-j16", depending on how many CPU cores your have on your machine. Note that the "make" command on some systems (e.g. Ubuntu) may not recognize the "-j" parameter. In such as case, you can just run "build.macx" without that parameter.<br>
+
+### For Qt4.7.1 to support c++11
+
+(A) Modify the following 3 files within Qt-4.7.1 to support c++11.
+***
+1. Qt-4.7.1/include/QtCore/qobjectdefs.h
+change the LINE 217 to the following:
+<pre><code>
+#if __cplusplus >= 201103L || (__cplusplus < 200000 && __cplusplus > 199711L)
+# define QLOCATION "\0" __FILE__ ":" QTOSTRING(__LINE__)
+#else
+# define QLOCATION "\0"__FILE__":"QTOSTRING(__LINE__)
+#endif
+</code></pre>
+
+2. Qt-4.7.1/include/QtCore/qplugin.h
+change the LINE 112 to the following:
+<pre><code>
+#if __cplusplus >= 201103L || (__cplusplus < 200000 && __cplusplus > 199711L)
+#define Q_PLUGIN_VERIFICATION_DATA \
+static const char qt_plugin_verification_data[] = \
+"pattern=""QT_PLUGIN_VERIFICATION_DATA""\n" \
+"version=" QT_VERSION_STR "\n" \
+"debug=" QPLUGIN_DEBUG_STR "\n" \
+"buildkey=" QT_BUILD_KEY;
+#else
+#  define Q_PLUGIN_VERIFICATION_DATA \ 
+static const char qt_plugin_verification_data[] = \
+"pattern=""QT_PLUGIN_VERIFICATION_DATA""\n" \
+"version="QT_VERSION_STR"\n" \
+"debug="QPLUGIN_DEBUG_STR"\n" \
+"buildkey="QT_BUILD_KEY;
+#endif
+</code></pre>
+
+3. Qt-4.7.1/mkspecs/common/mac-g++.conf
+<pre><code>
+replace all “-mmacosx-version-min=10.5” with “-mmacosx-version-min=10.7”
+</code></pre>
+(B) uncomment the following lines in v3d64.pro:
+
+***
+
+    #QMAKE_CXXFLAGS += -std=c++11 -stdlib=libc++ -Wno-c++11-narrowing
+    #LIBS += -lc++
+
