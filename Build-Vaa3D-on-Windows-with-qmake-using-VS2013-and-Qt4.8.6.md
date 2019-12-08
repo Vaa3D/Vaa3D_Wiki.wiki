@@ -61,9 +61,7 @@ Next use the VS2013 command prompt to navigate to your tiff folder and execute t
 
 After build, copy all headers(.h) in `tiff-x.x.x\libtiff` to `v3d_main\common_lib\include`.
 
-### Newmat and Other Essentials
-* Go to `PATH\v3d_external\v3d_main\common_lib\winlib64`, make a copy of **libnewmat_VS2013.lib** and rename it to **libnewmat.lib** to replace the original libnewmat.lib. This step is _NECESSARY_ since libnewmat_VS2013.lib is staged in the repository. 
-
+### Other Essentials
 * Go to `PATH\v3d_external\v3d_main\common_lib\include\hdf5`, rename **inttypes_VS.h** to **inttypes.h**.
 
 ### Libraries for Fragment Tracing Functionalities (Optional)
