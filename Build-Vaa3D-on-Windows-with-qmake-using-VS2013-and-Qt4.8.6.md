@@ -55,8 +55,8 @@ Note, if you chose elsewhere when installing the boost libraries, your `BOOST_PA
 
 First,decompress the tiff package to `PATH\vaa3d_tools\v3d_main\common_lib\src_packages\`.Then open CMake gui, put the path of **tiff-x.x.x** folder(TIFF library you decompress) in both 'Where is the source code:' and the same in 'Where to build the binaries:' fields. Click Configure, select Visual Studio 12 2013 Win64 as the generator, and then click Generate. In the same folder, **ALL_BUILD.vcxproj** will be generated. Open it with VS2013, make sure it's configured Release and x64 as the platform, then build the solution. After build, copy all headers(.h) in `tiff-x.x.x\libtiff` to `v3d_main\common_lib\include`.
 
-### Libraries for Fragment Tracing Functionalities (Optional)
-Fragment tracing is an additional feature for neuron tracing with object-based approach. To enable this, 2 libraries need to be built beforehand - NeuronStructNavigator.lib and v3d_imgManager.lib. Simply go to `PATH\vaa3d_tools\hackathon\MK\NeuronStructNavigator`, open NeuronStructNavigator.vcxproj in VS2013 and build. Similarly, go to `PATH\vaa3d_tools\hackathon\MK\v3d_imgManagerMK`, open v3d_imgManagerMK.vcxproj in VS2013 and build.
+### Libraries for Neuron Assembler module (Optional)
+Neuron Assembler (preciously called Fragment Tracer) is an additional feature for neuron tracing with object-based approach. To enable this, 2 libraries need to be built beforehand - NeuronStructNavigator.lib and v3d_imgManager.lib. Simply go to `PATH\vaa3d_tools\hackathon\MK\NeuronStructNavigator`, open NeuronStructNavigator.vcxproj in VS2013 and build. Similarly, go to `PATH\vaa3d_tools\hackathon\MK\v3d_imgManagerMK`, open v3d_imgManagerMK.vcxproj in VS2013 and build.
 
 ## Configure and Build Vaa3D
 
