@@ -14,26 +14,14 @@
 
 3.open the computer and F12 (depend on the model of your computer) to the BIOS setup interface. After that,chose the way to run system from your usb flash driver (better in UEFI model).
 
-4.Make sure the computer to identify the usb flash driver , you need amend something.
+4.Make sure the computer to identify the usb flash driver , you need to rename the usb driver(like CENTOS).
 
 chose the first option which is "Install Centos 7" after you enter the installtion interface. 
-![install](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/images/install.jpg)
-`Install Centos 7`
 
 Then press "Tab" or "e" to
-edit the sentence “vmlinuz initrd =initrd.img inst.stage2=hd:LABEL=CentOS\x207... quiet” to 
+edit the sentence “inst.stage2=hd:LABEL=CentOS\x207... quiet” to 
 
-`"vmlinuz initrd=initrd.img linux dd quiet"`
-
-(in this way, you can find the list of your hardware and the usb flase driver). 
-
-After identify the usb flash driver (sometime "sdb4",sometime "sda4",sometime "sdb-n",whatever),close the computer or press "c" to enter the installtion again. Choose the first option and press "Tab" or "e" again.
-![findUSB](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/images/findusb.jpg)
-Revise the sentence I mentioned before to
-
-`"vmlinuz initrd=initrd.img inst.stage2=hd:/dev/sdb4 quiet"`
-![install_amend](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/images/install_amend.jpg)
-and "sdb4" stand for the usb flash driver.
+`"inst.stage2=hd:LABEL=<usb-driver-name,like CENTOS>"`
 
 At the last, press "Ctr+x" to continue the intalltion.
 
@@ -48,7 +36,7 @@ in "Manual partitioning" section, remove all the file in disks and click "Click 
 6.Done
 After all this , set the password and username.
 
-7.Reboot
+7.Reboot the computer
 ### Note
 Remember not to pull out the usb flash driver in the first reboot.
 
@@ -65,7 +53,7 @@ yum install kernel-devel kernel-headers gcc make<br>
 * Generate a new grub configuration to include the above changes.
 <pre><code>grub2-mkconfig -o /boot/grub2/grub.cfg<br>
 </code></pre>
-* Edit or create /etc/modprobe.d/blacklist.conf and append "blacklist nouveau"
+* Edit /etc/modprobe.d/blacklist.conf and append "blacklist nouveau"
 * Backup your old initramfs and then build a new one<br>
 <pre><code>mv /boot/initramfs-$(uname -r).img /boot/initramfs-$(uname -r)-nouveau.img<br>
 dracut /boot/initramfs-$(uname -r).img $(uname -r)<br>
