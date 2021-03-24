@@ -1,4 +1,4 @@
-mBrainAligner use this slightly revised MIT License. 
+mBrainAligner use this slightly revised** MIT **License. 
 
 Copyright (c) Key Laboratory of Intelligent Computation & Signal Processing, Ministry of Education; SEU-ALLEN Joint Center, Institute for Brain and Intelligence
 
