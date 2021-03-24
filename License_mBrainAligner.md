@@ -8,4 +8,4 @@ Permission is hereby granted, free of charge, to any person obtaining a copy of 
 
 *  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-*  Neither the name of the authors, Key Laboratory of Intelligent Computation & Signal Processing nor the Allen Institute may be used to endorse or promote products derived from this Software without specific prior written permission.
+*  Neither the name of the authors, Key Laboratory of Intelligent Computation & Signal Processing nor SEU-ALLEN Joint Center may be used to endorse or promote products derived from this Software without specific prior written permission.
