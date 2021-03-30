@@ -18,7 +18,9 @@
 
 1.   There is a compiled qmake in`/usr/local/Trolltech/Qt-4.7.3/bin`. Open the terminal and use `./qmake -v`  to check whether the compilation is successful.
 
+
 - Qt Possible problems: if your PC report` bash: ./qmake: No such file or directory`, just restart the system.
+
 
 - Qt path：Go to your`/home`directory to choose Show Hidden Files, then you will see`.bash_profile`. Using root privileges, then add`export 
 
