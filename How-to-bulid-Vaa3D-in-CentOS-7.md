@@ -1,6 +1,6 @@
 ## Prerequisites：
 
-* Qt 4.7.3: https://download.qt.io/archive/qt/4.7/
+* Qt 4.7.3:https://drive.google.com/file/d/1roJ4OnHkYxUU9Kp_ZgUFoizI9Vv_lW5M/view?usp=sharing
 * Git Clone vaa3d
 * Boost 1.57.0: https://sourceforge.net/projects/boost/files/boost/1.57.0/
 
@@ -88,10 +88,11 @@ ln -s ../vaa3d_tools/released_plugins released_plugins_more
 
 - **To avoid errors, it is recommended to make this modification**:
 
-   1. Change `#include "v3d_core.h" to an absolute path in`**IPmain4NeuronAssemble.h**.
+* Change `#include "v3d_core.h" to an absolute path in`**IPmain4NeuronAssemble.h**.
+
 ![](https://github.com/linglizhangllec/readme/blob/main/6.png)
 
-   1. Change`#include "tiffio.h"`to an absolute path in **stackutil.h**.
+   * Change`#include "tiffio.h"`to an absolute path in **stackutil.h**.
 
 ![](https://github.com/linglizhangllec/readme/blob/main/7.png)
 
