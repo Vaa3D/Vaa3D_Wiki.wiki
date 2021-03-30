@@ -24,6 +24,8 @@
   * [ParaConverter](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/ParaConverter)
 
 # For Developers
+**[Build Vaa3D on CentOS 7](Build-Vaa3D-on-CentOS 7)**
+
 **[Build Vaa3D on Linux](Build-Vaa3D-on-Linux)**
 
 **[Build Vaa3d On Mac](Build-Vaa3D-on-Mac-OS)**
