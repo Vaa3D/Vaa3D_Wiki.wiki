@@ -22,9 +22,9 @@
 - Qt Possible problems: if your PC report` bash: ./qmake: No such file or directory`, just restart the system.
 
 
-- Qt path：Go to your`/home`directory to choose Show Hidden Files, then you will see`.bash_profile`. Using root privileges, then add`export 
+- Qt path：Go to your`/home`directory to choose Show Hidden Files, then you will see`.bash_profile`. 
 
-PATH="/usr/local/Trolltech/Qt-4.7.3/bin:$PATH"`in it. The steps are shown below:
+  Using root privileges, then add `export PATH="/usr/local/Trolltech/Qt-4.7.3/bin:$PATH"` in it. The steps are shown below:
 
 ![](https://github.com/linglizhangllec/readme/blob/main/2.png)
 
