@@ -62,10 +62,6 @@ QMAKESPEC=$QT4/mkspecs/<spec>
 
 - Check if`./b2 --without-python stage debug`
 
-- More compilation methods can be checked in the table below.
-
-![](https://github.com/linglizhangllec/readme/blob/main/4.png)
-
 #### build.linux
 
 - After finishing git clone,you can go home to find the vaa3d_external and vaa3d_tools files. 
