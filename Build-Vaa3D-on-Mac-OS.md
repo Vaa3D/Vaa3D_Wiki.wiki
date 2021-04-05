@@ -22,7 +22,7 @@ In case you cannot compile the required Qt library with the latest Command Line 
 <br>
 <hr />
 
-1. (Mac only ) Download the precompiled Qt 4.7.1 library from <a href='http://home.penglab.com/tmp/qt7.tar.gz'>this</a> link<br>
+1. (Mac only ) Download the precompiled Qt 4.7.1 library from <a href='https://home.penglab.com/tmp/qt7.tar.gz'>this</a> link<br>
 <br>
 2. Unpack it to <code>/usr/local/Trolltech</code> such that your qmake path is <code>/usr/local/Trolltech/Qt-4.7.1/bin/qmake</code>.<br>
 <br>
