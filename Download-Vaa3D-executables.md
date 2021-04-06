@@ -9,7 +9,7 @@
 
 # Windows
 
-* Full version with plugins: [V4.001](https://github.com/Vaa3D/release/releases/tag/V4.001)
+* Full version with plugins: [Vaa3D_V4.001_Windows_MSVC_64bit.7z](https://github.com/Vaa3D/release/releases/download/V4.001/Vaa3D_V4.001_Windows_MSVC_64bit.7z)
 
 # macOS
 
