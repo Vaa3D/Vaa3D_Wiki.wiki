@@ -48,13 +48,13 @@ QMAKESPEC=$QT4/mkspecs/<spec>
 
 ![](https://github.com/linglizhangllec/readme/blob/main/3.png)
 
-#### Git Clone
+### Git Clone
 
 - Go to Terminal, use `sudo yum install git`
 
 - **ATTENTION** :Operation in git cannot be copied from other systems ,such as Windows
 
-#### Boost 1.57.0
+### Boost 1.57.0
 
 - After downloading, run`tar -xf boost_1_57_0.tar.gz` to unzip the file.
 
@@ -64,8 +64,7 @@ QMAKESPEC=$QT4/mkspecs/<spec>
 
 - Check and execute`./b2 --without-python stage debug`
 
-#### build.linux
-
+### Build Vaa3d
 - After finishing git clone,you can go home to find the vaa3d_external and vaa3d_tools files. 
 
 - At the same time, libraries such as gcc g++ need to be installed for native centos, and the corresponding instructions vaa3d_wiki are there the following: 
