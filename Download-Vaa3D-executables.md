@@ -14,3 +14,5 @@
 # macOS
 
 * Full version with plugins: [Vaa3d_V3.458_MacOSX10.9.5_64bit.zip](https://github.com/Vaa3D/release/releases/download/v3.458/Vaa3d_V3.458_MacOSX10.9.5_64bit.zip)
+
+[How to run Vaa3D on Mac](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/Run-Vaa3D-on-Mac.wiki)
