@@ -62,7 +62,7 @@ QMAKESPEC=$QT4/mkspecs/<spec>
 
 - Search bootstrap.sh script in advance, then execute`./bootstrap.sh`in the file.
 
-- Check if`./b2 --without-python stage debug`
+- Check and execute`./b2 --without-python stage debug`
 
 #### build.linux
 
