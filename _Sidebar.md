@@ -3,7 +3,7 @@
 
 **[User Manual](UserManual.wiki)**
 
-**[Run Vaa3D on Mac](Run Vaa3D on Mac.wiki)**
+**[Run Vaa3D on Mac](Run-Vaa3D-on-Mac.wiki)**
 
 **[Command Line Access](commandLineAccess.wiki)**
 
