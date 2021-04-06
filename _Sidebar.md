@@ -9,8 +9,6 @@
 
 **[Testing Data](TestData.wiki)**
 
-**[How to run Vaa3D in Mac](How to run Vaa3D in Mac.wiki)**
-
 **Neuron Tracing**
   * [Vaa3D-Neuron](Vaa3DNeuron1.wiki)
   * [Vaa3D-TeraFly](Vaa3DTeraFly.wiki)
