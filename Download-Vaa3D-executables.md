@@ -5,7 +5,7 @@
 
 # Ubuntu
 
-* Full version with plugins: [v3.601](https://github.com/Vaa3D/release/releases/tag/v3.601)
+* Full version with plugins: [v3.200](https://github.com/Vaa3D/release/releases/tag/v3.200)
 
 # Windows
 
