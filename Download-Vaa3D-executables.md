@@ -5,7 +5,7 @@
 
 # Ubuntu
 
-* Full version with plugins: [v3.200](https://github.com/Vaa3D/release/releases/download/v3.200/Vaa3D_Ubuntu_64bit_v3.200.tar.gz)
+* Full version with plugins: [Vaa3D_Ubuntu_64bit_v3.200.tar.gz](https://github.com/Vaa3D/release/releases/download/v3.200/Vaa3D_Ubuntu_64bit_v3.200.tar.gz)
 
 # Windows
 
