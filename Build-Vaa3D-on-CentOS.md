@@ -1,8 +1,8 @@
 ## Prerequisites：
 
-* Qt 4.7.3:https://drive.google.com/file/d/1roJ4OnHkYxUU9Kp_ZgUFoizI9Vv_lW5M/view?usp=sharing
-* Git Clone vaa3d
-* Boost 1.57.0: https://sourceforge.net/projects/boost/files/boost/1.57.0/
+* [Qt 4.7.3](https://drive.google.com/file/d/1roJ4OnHkYxUU9Kp_ZgUFoizI9Vv_lW5M/view?usp=sharing)
+* Vaa3D Repository: `git clone https://github.com/Vaa3D/v3d_external.git`
+* [Boost 1.57.0](https://sourceforge.net/projects/boost/files/boost/1.57.0/)
 
 ## Precedures
 
