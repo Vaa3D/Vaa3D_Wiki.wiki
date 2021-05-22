@@ -2,6 +2,7 @@
 # CentOS
 
 * Full version with plugins: [Vaa3D_V4.001_CentOS7.tar.gz](https://github.com/Vaa3D/release/releases/download/V4.001/Vaa3D_V4.001_CentOS7.tar.gz)
+   * This version can also be used at CentOS8.
 
 # Ubuntu
 
