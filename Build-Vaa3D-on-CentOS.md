@@ -1,6 +1,6 @@
 ## Prerequisites：
 
-* [Qt 4.7.3](https://drive.google.com/file/d/1roJ4OnHkYxUU9Kp_ZgUFoizI9Vv_lW5M/view?usp=sharing)
+* Precompiled [Qt 4.7.3](https://drive.google.com/file/d/1roJ4OnHkYxUU9Kp_ZgUFoizI9Vv_lW5M/view?usp=sharing)
 * Vaa3D Repository: `git clone https://github.com/Vaa3D/v3d_external.git`
 * [Boost 1.57.0](https://sourceforge.net/projects/boost/files/boost/1.57.0/)
 
@@ -10,14 +10,8 @@
 
 - Qt 4.7.3
 
-1.   Recommende download Google Cloud Disk precompiled Qt 4.7.3.
-
-1.   After downloading, the decompression command is `tar -zxvf Qt-4.7.3.tar.gz`.
-
-1.   Unzip file to get Trolltech，put it in `/usr/local`with root previleges.
-
-1.   There is a compiled qmake in`/usr/local/Trolltech/Qt-4.7.3/bin`. Open the terminal and use `./qmake -v`  to check whether the compilation is successful.
-
+Unpack **Qt-4.7.3.tar** to `/usr/local`.
+- Command line: `tar -xvf Qt-4.7.3.tar`
 
 - Qt Possible problems: if your PC report` bash: ./qmake: No such file or directory`, just restart the system.
 
