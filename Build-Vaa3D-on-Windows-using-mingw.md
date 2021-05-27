@@ -1,5 +1,4 @@
-# Build Vaa3D on Windows using mingw
-
+Following is the instruction to build 64-bit Vaa3D and its plugins on Windows using mingw8.1 and Qt 4.8.6
 
 ## Prerequisites
 
