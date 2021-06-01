@@ -150,7 +150,11 @@ First,decompress the tiff package to `PATH\vaa3d_tools\v3d_main\common_lib\src_p
 create links between Vaa3D main body and plugins
 
 ```
-cd <your Vaa3D path>\vaa3d_toolsmklink /j  v3d_main ..\v3d_external\v3d_mainmklink /j  bin ..\v3d_external\bincd ..\v3d_externalmklink /j  released_plugins_more  ..\vaa3d_tools\released_plugins
+cd <your Vaa3D path>\vaa3d_tools
+mklink /j  v3d_main ..\v3d_external\v3d_main
+mklink /j  bin ..\v3d_external\bincd ..\v3d_external
+cd ..\v3d_external
+mklink /j  released_plugins_more  ..\vaa3d_tools\released_plugins
 ```
 
 Execute the following commands
