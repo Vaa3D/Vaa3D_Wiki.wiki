@@ -160,7 +160,7 @@ mklink /j  released_plugins_more  ..\vaa3d_tools\released_plugins
 Execute the following commands
 
 ```
-cd <your Vaa3D path>\vaa3d_tools\released_pluginsbuild_plugindemo.bat
+cd <your Vaa3D path>\vaa3d_tools\released_plugins\build_plugindemo.bat
 ```
 
 ## Run Vaa3D
