@@ -23,8 +23,8 @@ Zoom Meeting:
 
 https://us02web.zoom.us/j/7272690979?pwd=K0hIK3F5bXdxY3Z1MitaNmozM1hQQT09
 
-Meeting ID: 727 269 0979
-Passcode: 2Vi3Yu
+* Meeting ID: 727 269 0979
+* Passcode: Please contact the meeting coordinator Xin Chen <xinchen_braintell@outlook.com> for passcode. 
 
  
 ### Organized by: Institute for Brain and Intelligence
