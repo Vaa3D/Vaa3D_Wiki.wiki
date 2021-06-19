@@ -1,12 +1,8 @@
 # Vaa3D Workshop Series
 
-Monday, June 21, 2021  8:00 AM - 9:00 AM  PST / 11:00 AM - 12:00 PM  EST / 11:00 PM - 0:00 AM  Beijing Time
-Zoom Meeting ID: 727 269 0979
-Zoom Meeting Passcode: 2Vi3Yu	
-
 ## Purpose
 
-This meeting series will feature some recent progresses of the widely used Vaa3D system. The audience could be interested biologists, computer scientists who want to study or use Vaa3D effectively and discuss the application cases of Vaa3D. 
+This meeting series will feature some recent progresses of the widely used Vaa3D system (http://vaa3d.org). The audience could be interested biologists, computer scientists who want to study or use Vaa3D effectively and discuss application cases of Vaa3D. This event is being organized as a weekly meeting series, rotating in the day time of America and Asia, every other week, to provide convenience for people to participate. The first meeting's date and time is the following.
 
 ## Agenda (Monday, June 21)
 
@@ -15,10 +11,13 @@ This meeting series will feature some recent progresses of the widely used Vaa3D
  
 ## When
 
-Monday, June 21, 2021 8:00 AM -9:00 AM PST / 11:00 AM - 12:00 PM EST / 11:00 PM - 0:00 AM Beijing Time.
-(once a week, with different topics/speakers)
+Monday, June 21, 2021 
+Time: 
+* 8:00 AM -9:00 AM PST 
+* 11:00 AM - 12:00 PM EST 
+* 11:00 PM - 0:00 AM Beijing Time.
  
-## Where
+## Where / How to Join
 
 Zoom Meeting:
 https://us02web.zoom.us/j/7272690979?pwd=K0hIK3F5bXdxY3Z1MitaNmozM1hQQT09
