@@ -1,4 +1,6 @@
 # For Users
+**[Event](Event.wiki)**
+
 **[Demo Movies](DemoMovies.wiki)**
 
 **[User Manual](UserManual.wiki)**
