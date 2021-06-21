@@ -27,4 +27,4 @@ https://us02web.zoom.us/j/7272690979?pwd=K0hIK3F5bXdxY3Z1MitaNmozM1hQQT09
 * Passcode: Please contact the meeting coordinator Xin Chen <xinchen_braintell@outlook.com> for passcode. 
 
  
-### Organized by: Institute for Brain and Intelligence
+### Organized by: [Institute for Brain and Intelligence](https://braintell.org)
