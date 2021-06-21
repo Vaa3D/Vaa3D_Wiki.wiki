@@ -2,21 +2,33 @@
 
 ## Purpose
 
-This meeting series will feature some recent progresses of the widely used Vaa3D system (http://vaa3d.org). The audience could be interested biologists, computer scientists who want to study or use Vaa3D effectively and discuss application cases of Vaa3D. This event is being organized as a weekly meeting series, rotating in the day time of America and Asia, every other week, to provide convenience for people to participate. The first meeting's date, time, and how-to-join are the following.
+This meeting series will feature some recent progresses of the widely used Vaa3D system (http://vaa3d.org). The audience could be interested biologists, computer scientists who want to study or use Vaa3D effectively and discuss application cases of Vaa3D. This event is being organized as a weekly meeting series, rotating in the day time of America and Asia, every other week, to provide convenience for people to participate. The first two meetings' date, time, and how-to-join are the following.
 
-## Agenda (Monday, June 21, 2021)
+## Agenda
+
+### Monday, June 21, 2021 (PST/EST)
 
 * Dr. Yimin Wang: "Vaa3D is the Right Tool for Big Biodata Visualization and Analysis"
 * Dr. Liya Ding: "Automated Neuron Tracing in Vaa3D"
- 
+
+### Monday, June 28, 2021 (PST/EST) 
+* Dr. Lijuan Liu: "How to produce precise full neuronal reconstructions efficiently through Vaa3D-TeraVR platform"
+* Dr. Shuxia Guo: "Make sense of swc files: information extraction via Vaa3D"
+
 ## When
 
-Monday, June 21, 2021 
+### Monday, June 21, 2021 (PST/EST)
 Time: 
 * 8:00 AM -9:00 AM PST 
 * 11:00 AM - 12:00 PM EST 
 * 11:00 PM - 0:00 AM Beijing Time.
  
+### Monday, June 21, 2021 (PST/EST)
+Time: 
+* 7:00 AM -8:00 PM PST 
+* 10:00 AM - 11:00 PM EST 
+* Tuesday, June 29, 2021 10:00 AM - 11:00 AM Beijing Time.
+
 ## Where / How to Join
 
 Zoom Meeting:
