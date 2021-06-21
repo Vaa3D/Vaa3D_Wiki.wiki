@@ -6,24 +6,24 @@ This meeting series will feature some recent progresses of the widely used Vaa3D
 
 ## Agenda
 
-### Monday, June 21, 2021 (PST/EST)
+### Monday, June 21, 2021
 
 * Dr. Yimin Wang: "Vaa3D is the Right Tool for Big Biodata Visualization and Analysis"
 * Dr. Liya Ding: "Automated Neuron Tracing in Vaa3D"
 
-### Monday, June 28, 2021 (PST/EST) 
+### Monday, June 28, 2021 
 * Dr. Lijuan Liu: "How to produce precise full neuronal reconstructions efficiently through Vaa3D-TeraVR platform"
 * Dr. Shuxia Guo: "Make sense of swc files: information extraction via Vaa3D"
 
 ## When
 
-### Monday, June 21, 2021 (PST/EST)
+### Monday, June 21, 2021
 Time: 
 * 8:00 AM -9:00 AM PST 
 * 11:00 AM - 12:00 PM EST 
 * 11:00 PM - 0:00 AM Beijing Time.
  
-### Monday, June 28, 2021 (PST/EST)
+### Monday, June 28, 2021
 Time: 
 * 7:00 AM -8:00 PM PST 
 * 10:00 AM - 11:00 PM EST 
