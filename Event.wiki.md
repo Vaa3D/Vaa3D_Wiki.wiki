@@ -23,7 +23,7 @@ Time:
 * 11:00 AM - 12:00 PM EST 
 * 11:00 PM - 0:00 AM Beijing Time.
  
-### Monday, June 21, 2021 (PST/EST)
+### Monday, June 28, 2021 (PST/EST)
 Time: 
 * 7:00 AM -8:00 PM PST 
 * 10:00 AM - 11:00 PM EST 
