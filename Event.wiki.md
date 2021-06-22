@@ -8,7 +8,7 @@ This meeting series will feature some recent progresses of the widely used Vaa3D
 
 ### Monday, June 21, 2021
 
-* Dr. Yimin Wang: [test](https://github.com/Vaa3D/Vaa3D_Wiki.wiki.git/files/V3D_tools_YiminWang.pdf)"Vaa3D is the Right Tool for Big Biodata Visualization and Analysis"
+* Dr. Yimin Wang: [test](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/files/V3D_tools_YiminWang.pdf)"Vaa3D is the Right Tool for Big Biodata Visualization and Analysis"
 * Dr. Liya Ding: "Automated Neuron Tracing in Vaa3D"
 
 ### Monday, June 28, 2021 
