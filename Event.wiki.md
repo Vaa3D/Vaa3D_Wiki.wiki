@@ -8,8 +8,8 @@ This meeting series will feature some recent progresses of the widely used Vaa3D
 
 ### Monday, June 21, 2021
 
-* Dr. Yimin Wang: "Vaa3D is the Right Tool for Big Biodata Visualization and Analysis" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/files/V3D_tools_YiminWang.pdf)
-* Dr. Liya Ding: "Automated Neuron Tracing in Vaa3D"
+* Dr. Yimin Wang: "Vaa3D is the Right Tool for Big Biodata Visualization and Analysis" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/V3D_tools_YiminWang.pdf)
+* Dr. Liya Ding: "Automated Neuron Tracing in Vaa3D" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/AutoTracing_LiyaDing.pdf)
 
 ### Monday, June 28, 2021 
 * Dr. Lijuan Liu: "How to produce precise full neuronal reconstructions efficiently through Vaa3D-TeraVR platform"
