@@ -4,7 +4,7 @@
 
 This meeting series will feature some recent progresses of the widely used Vaa3D system (http://vaa3d.org). The audience could be interested biologists, computer scientists who want to study or use Vaa3D effectively and discuss application cases of Vaa3D. This event is being organized as a weekly meeting series, rotating in the day time of America and Asia, every other week, to provide convenience for people to participate. The first two meetings' date, time, and how-to-join are the following.
 
-## Agenda
+## Schedule
 
 ### Up-coming
 
