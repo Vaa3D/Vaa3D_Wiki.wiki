@@ -12,10 +12,19 @@ This meeting series will feature some recent progresses of the widely used Vaa3D
 * Dr. Lijuan Liu: "How to produce precise full neuronal reconstructions efficiently through Vaa3D-TeraVR platform"
 * Dr. Shuxia Guo: "Make sense of swc files: information extraction via Vaa3D"
 
-Time: 
+#### Time: 
 * Tuesday, June 29, 2021 10:00 AM - 11:00 AM Beijing Time.
 * 7:00 PM -8:00 PM PST 
 * 10:00 PM - 11:00 PM EST 
+
+#### How to Join
+
+Zoom Meeting:
+
+https://us02web.zoom.us/j/7272690979?pwd=K0hIK3F5bXdxY3Z1MitaNmozM1hQQT09
+
+* Meeting ID: 727 269 0979
+* Passcode: Please contact the meeting coordinator Xin Chen <xinchen_braintell@outlook.com> for passcode. 
 
 ### Past meetings:
 
@@ -29,16 +38,5 @@ Monday, June 21, 2021
 * 11:00 AM - 12:00 PM EST 
 * 11:00 PM - 0:00 AM Beijing Time.
  
-
-
-## Where / How to Join
-
-Zoom Meeting:
-
-https://us02web.zoom.us/j/7272690979?pwd=K0hIK3F5bXdxY3Z1MitaNmozM1hQQT09
-
-* Meeting ID: 727 269 0979
-* Passcode: Please contact the meeting coordinator Xin Chen <xinchen_braintell@outlook.com> for passcode. 
-
  
 ### Organized by: [Institute for Brain and Intelligence](https://braintell.org)
