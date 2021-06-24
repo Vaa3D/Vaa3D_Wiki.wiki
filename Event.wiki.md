@@ -17,6 +17,16 @@ This meeting series will feature some recent progresses of the widely used Vaa3D
 * 7:00 PM -8:00 PM PST 
 * 10:00 PM - 11:00 PM EST 
 
+#### Monday, July 5, 2021 
+* Dr. Peng Xie: "Generation of 3D models with Vaa3D"
+* Dr. Zongcai Ruan: "Transform SWC to 3D surface model"
+
+#### Time: 
+* 8:00 AM -9:00 AM PST 
+* 11:00 AM - 12:00 PM EST 
+* 11:00 PM - 0:00 AM Beijing Time.
+
+
 #### How to Join
 
 Zoom Meeting:
