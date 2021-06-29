@@ -47,7 +47,6 @@ Monday, June 21, 2021
  
 Monday, June 28, 2021
 
-Time: 
 * 7:00 PM -8:00 PM PST 
 * 10:00 PM - 11:00 PM EST 
 * Tuesday, June 29, 2021 10:00 AM - 11:00 AM Beijing Time. 
