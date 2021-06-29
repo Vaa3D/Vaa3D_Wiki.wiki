@@ -46,6 +46,7 @@ Monday, June 21, 2021
 * Dr. Shuxia Guo: "Make sense of swc files: information extraction via Vaa3D" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/Vaa3D_20210628_ShuxiaGuo.pdf)
  
 Monday, June 28, 2021
+
 Time: 
 * 7:00 PM -8:00 PM PST 
 * 10:00 PM - 11:00 PM EST 
