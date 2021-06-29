@@ -8,15 +8,6 @@ This meeting series will feature some recent progresses of the widely used Vaa3D
 
 ### Up-coming
 
-#### Monday, June 28, 2021 
-* Dr. Lijuan Liu: "How to produce precise full neuronal reconstructions efficiently through Vaa3D-TeraVR platform"
-* Dr. Shuxia Guo: "Make sense of swc files: information extraction via Vaa3D"
-
-#### Time: 
-* Tuesday, June 29, 2021 10:00 AM - 11:00 AM Beijing Time.
-* 7:00 PM -8:00 PM PST 
-* 10:00 PM - 11:00 PM EST 
-
 #### Monday, July 5, 2021 
 * Dr. Peng Xie: "Generation of 3D models with Vaa3D"
 * Dr. Zongcai Ruan: "Transform SWC to 3D surface model"
@@ -49,5 +40,12 @@ Monday, June 21, 2021
 * 11:00 AM - 12:00 PM EST 
 * 11:00 PM - 0:00 AM Beijing Time.
  
- 
+#### Monday, June 28, 2021 
+* Dr. Lijuan Liu: "How to produce precise full neuronal reconstructions efficiently through Vaa3D-TeraVR platform" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/Vaa3DWORKSHOP_Liulj_06282021.pdf)
+* Dr. Shuxia Guo: "Make sense of swc files: information extraction via Vaa3D" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/Vaa3D_20210628_ShuxiaGuo.pdf)
+
+Monday, June 28, 2021
+* Tuesday, June 29, 2021 10:00 AM - 11:00 AM Beijing Time.
+* 7:00 PM -8:00 PM PST 
+* 10:00 PM - 11:00 PM EST 
 ### Organized by: [Institute for Brain and Intelligence](https://braintell.org)
