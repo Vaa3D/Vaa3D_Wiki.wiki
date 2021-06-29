@@ -43,7 +43,7 @@ Monday, June 21, 2021
 
 #### Monday, June 28, 2021 
 * Dr. Lijuan Liu: "How to produce precise full neuronal reconstructions efficiently through Vaa3D-TeraVR platform"  [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/Vaa3DWORKSHOP_Liulj_06282021.pdf)
-* Dr. Shuxia Guo: "Make sense of swc files: information extraction via Vaa3D" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/Vaa3D_20210628_ShuxiaGuo.pdf)
+* Dr. Shuxia Guo: "Make sense of swc files: information extraction via Vaa3D" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/Vaa3D_20210628_ShuxiaGuo.pdf)<br>
  
 <br>Monday, June 28, 2021
 
