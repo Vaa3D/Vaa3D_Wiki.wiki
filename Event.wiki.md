@@ -2,41 +2,53 @@
 
 ## Purpose
 
-This meeting series will feature some recent progresses of the widely used Vaa3D system (http://vaa3d.org). The audience could be interested biologists, computer scientists who want to study or use Vaa3D effectively and discuss application cases of Vaa3D. This event is being organized as a weekly meeting series, rotating in the day time of America and Asia, every other week, to provide convenience for people to participate. The first two meetings' date, time, and how-to-join are the following.
+This meeting series will feature some recent progresses of the widely used Vaa3D system (http://vaa3d.org). The audience could be interested biologists, computer scientists who want to study or use Vaa3D effectively and discuss application cases of Vaa3D. This event is being organized as a weekly meeting series, rotating in the day time of America and Asia, every other week, to provide convenience for people to participate. The meetings' date, time, and how-to-join are the following.
 
-## Agenda
+## Schedule
 
-### Monday, June 21, 2021
+### Up-coming
 
-* Dr. Yimin Wang: "Vaa3D is the Right Tool for Big Biodata Visualization and Analysis" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/V3D_tools_YiminWang.pdf)
-* Dr. Liya Ding: "Automated Neuron Tracing in Vaa3D" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/AutoTracing_LiyaDing.pdf)
+#### Monday, July 5, 2021
 
-### Monday, June 28, 2021 
-* Dr. Lijuan Liu: "How to produce precise full neuronal reconstructions efficiently through Vaa3D-TeraVR platform"  [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/Vaa3DWORKSHOP_Liulj_06282021.pdf)
-* Dr. Shuxia Guo: "Make sense of swc files: information extraction via Vaa3D" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/Vaa3D_20210628_ShuxiaGuo.pdf)
+* Dr. Peng Xie: "Generation of 3D models with Vaa3D"
+* Dr. Zongcai Ruan: "Transform SWC to 3D surface model"
 
-## When
+#### Time
 
-### Monday, June 21, 2021
-Time: 
 * 8:00 AM -9:00 AM PST 
 * 11:00 AM - 12:00 PM EST 
 * 11:00 PM - 0:00 AM Beijing Time.
- 
-### Monday, June 28, 2021
-Time: 
-* 7:00 PM -8:00 PM PST 
-* 10:00 PM - 11:00 PM EST 
-* Tuesday, June 29, 2021 10:00 AM - 11:00 AM Beijing Time.
 
-## Where / How to Join
+#### How to join
 
 Zoom Meeting:
 
 https://us02web.zoom.us/j/7272690979?pwd=K0hIK3F5bXdxY3Z1MitaNmozM1hQQT09
 
 * Meeting ID: 727 269 0979
-* Passcode: Please contact the meeting coordinator Xin Chen <xinchen_braintell@outlook.com> for passcode. 
+* Passcode: Please contact the meeting coordinator Xin Chen <xinchen_braintell@outlook.com> for passcode.
 
+### Past meetings
+
+#### Monday, June 21, 2021
+
+* Dr. Yimin Wang: "Vaa3D is the Right Tool for Big Biodata Visualization and Analysis" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/V3D_tools_YiminWang.pdf)
+* Dr. Liya Ding: "Automated Neuron Tracing in Vaa3D" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/AutoTracing_LiyaDing.pdf)
+
+Monday, June 21, 2021
+
+* 8:00 AM -9:00 AM PST 
+* 11:00 AM - 12:00 PM EST 
+* 11:00 PM - 0:00 AM Beijing Time.
+
+#### Monday, June 28, 2021 
+* Dr. Lijuan Liu: "How to produce precise full neuronal reconstructions efficiently through Vaa3D-TeraVR platform"  [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/Vaa3DWORKSHOP_Liulj_06282021.pdf)
+* Dr. Shuxia Guo: "Make sense of swc files: information extraction via Vaa3D" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/Vaa3D_20210628_ShuxiaGuo.pdf)
+ 
+Monday, June 28, 2021
+Time: 
+* 7:00 PM -8:00 PM PST 
+* 10:00 PM - 11:00 PM EST 
+* Tuesday, June 29, 2021 10:00 AM - 11:00 AM Beijing Time. 
  
 ### Organized by: [Institute for Brain and Intelligence](https://braintell.org)
