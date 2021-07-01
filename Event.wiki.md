@@ -26,7 +26,7 @@ This meeting series will feature some recent progresses of the widely used Vaa3D
 
 #### Time
 
-* Tuesday, June 29, 2021 10:00 AM - 11:00 AM Beijing Time
+* Tuesday, July 13, 2021 10:00 AM - 11:00 AM Beijing Time
 * 7:00 PM -8:00 PM PST 
 * 10:00 PM - 11:00 PM EST. 
  
