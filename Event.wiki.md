@@ -8,7 +8,7 @@ This meeting series will feature some recent progresses of the widely used Vaa3D
 
 ### Up-coming
 
-#### Monday, July 5, 2021
+#### Tuesday, July 6, 2021
 
 * Dr. Peng Xie: "Generation of 3D models with Vaa3D"
 * Dr. Zongcai Ruan: "Transform SWC to 3D surface model"
@@ -35,9 +35,9 @@ This meeting series will feature some recent progresses of the widely used Vaa3D
 
 Zoom Meeting:
 
-https://us02web.zoom.us/j/7272690979?pwd=K0hIK3F5bXdxY3Z1MitaNmozM1hQQT09
+https://us02web.zoom.us/j/6543029624?pwd=bWdESGZqSHZLWCthUGhyMDVtS1QvUT09
 
-* Meeting ID: 727 269 0979
+* Meeting ID: 654 302 9624
 * Passcode: Please contact the meeting coordinator Xin Chen <xinchen_braintell@outlook.com> for passcode.
 
 ### Past meetings
