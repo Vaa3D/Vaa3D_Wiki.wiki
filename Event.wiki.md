@@ -57,7 +57,7 @@ Monday, June 21, 2021
 * Dr. Peng Xie: "Generation of 3D models with Vaa3D"
 * Dr. Zongcai Ruan: "Transform SWC to 3D surface model"
 
-#### Time
+Tuesday, July 6, 2021
 
 * 8:00 AM -9:00 AM PST 
 * 11:00 AM - 12:00 PM EST 
