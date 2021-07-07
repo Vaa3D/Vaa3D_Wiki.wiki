@@ -54,8 +54,8 @@ Monday, June 21, 2021
  
 #### Tuesday, July 6, 2021
 
-* Dr. Peng Xie: "Generation of 3D models with Vaa3D"
-* Dr. Zongcai Ruan: "Transform SWC to 3D surface model"
+* Dr. Peng Xie: "Generation of 3D models with Vaa3D" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/Vaa3D_workshop_PengXie_07062021.pdf)
+* Dr. Zongcai Ruan: "Transform SWC to 3D surface model" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/Vaa3D_workshop_ZongcaiRuan_07062021.pdf)
 
 Tuesday, July 6, 2021
 
