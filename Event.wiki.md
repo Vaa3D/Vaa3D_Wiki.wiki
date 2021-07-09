@@ -22,7 +22,7 @@ This meeting series will feature some recent progresses of the widely used Vaa3D
 #### Monday, July 19, 2021
 
 * Dr. Liya Ding: "How to apply APP2?"
-* Attendee practice under our guidance
+* Attendees practice under our guidance
 
 #### Time
 
