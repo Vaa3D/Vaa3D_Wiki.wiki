@@ -65,8 +65,8 @@ Tuesday, July 6, 2021
 
 #### Monday, July 12, 2021
 
-* Dr. Yufeng Liu: "Extend Your Research with Vaa3D Plugins"
-* Dr. Hanchuan Peng: "Evolving Vaa3D: The Best is Yet to Come"
+* Dr. Yufeng Liu: "Extend Your Research with Vaa3D Plugins" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/Vaa3D_workshop_YufengLiu_07132021.pdf)
+* Dr. Hanchuan Peng: "Evolving Vaa3D: The Best is Yet to Come" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/Vaa3D_workshop_HanchuanPeng_07132021.pdf)
 
 Monday, July 12, 2021
 
