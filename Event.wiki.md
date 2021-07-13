@@ -8,17 +8,7 @@ This meeting series will feature some recent progresses of the widely used Vaa3D
 
 ### Up-coming
 
-#### Monday, July 12, 2021
 
-* Dr. Yufeng Liu: "Extend Your Research with Vaa3D Plugins"
-* Dr. Hanchuan Peng: "Evolving Vaa3D: The Best is Yet to Come"
-
-#### Time
-
-* Tuesday, July 13, 2021 10:00 AM - 11:00 AM Beijing Time
-* 7:00 PM -8:00 PM PST 
-* 10:00 PM - 11:00 PM EST. 
- 
 #### Monday, July 19, 2021
 
 * Dr. Liya Ding: "How to apply APP2?"
@@ -73,4 +63,15 @@ Tuesday, July 6, 2021
 * 11:00 AM - 12:00 PM EST 
 * 11:00 PM - 0:00 AM Beijing Time.
 
+#### Monday, July 12, 2021
+
+* Dr. Yufeng Liu: "Extend Your Research with Vaa3D Plugins"
+* Dr. Hanchuan Peng: "Evolving Vaa3D: The Best is Yet to Come"
+
+Monday, July 12, 2021
+
+* Tuesday, July 13, 2021 10:00 AM - 11:00 AM Beijing Time
+* 7:00 PM -8:00 PM PST 
+* 10:00 PM - 11:00 PM EST. 
+ 
 ### Organized by: [Institute for Brain and Intelligence](https://braintell.org)
