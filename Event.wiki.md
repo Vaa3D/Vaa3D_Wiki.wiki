@@ -22,7 +22,7 @@ This meeting series will feature some recent progresses of the widely used Vaa3D
 
 #### Monday, July 26, 2021
 
-* Dr. Yimin Wang: "Visualizing big bio data using Vaa3D-TeraFly?"
+* Dr. Yimin Wang: "Visualizing big bio data using Vaa3D-TeraFly"
 * Attendees practice under our guidance
 
 #### Time
