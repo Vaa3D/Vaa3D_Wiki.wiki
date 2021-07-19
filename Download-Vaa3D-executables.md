@@ -1,7 +1,7 @@
 
 # CentOS
 
-* Full version with plugins: [Vaa3D_V4.001_CentOS7.tar.gz](https://github.com/Vaa3D/release/releases/download/V4.001/Vaa3D_V4.001_CentOS7.tar.gz)
+* Full version with plugins: [Vaa3D_CentOS_64bit_v3.601.tar.gz](https://github.com/Vaa3D/release/releases/download/v3.601/Vaa3D_CentOS_64bit_v3.601.tar.gz)
    * This version can also be used at CentOS8.
 
 # Ubuntu
@@ -10,7 +10,7 @@
 
 # Windows
 
-* Full version with plugins: [Vaa3D_V4.001_Windows_MSVC_64bit.7z](https://github.com/Vaa3D/release/releases/download/V4.001/Vaa3D_V4.001_Windows_MSVC_64bit.7z)
+* Full version with plugins: [Vaa3D_V3.601_Windows_MSVC_64bit.zip](https://github.com/Vaa3D/release/releases/download/v3.601/Vaa3D_V3.601_Windows_MSVC_64bit.zip)
 
 # macOS
 
