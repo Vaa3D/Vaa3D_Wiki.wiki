@@ -75,7 +75,7 @@ Monday, July 12, 2021
  
 #### Monday, July 19, 2021
 
-* Dr. Liya Ding: "How to apply APP2?"
+* Dr. Liya Ding: "How to apply APP2?" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/APP2_application_LiyaDing_07192021.pdf)
 * Attendees practice under our guidance
 
 Monday, July 19, 2021
