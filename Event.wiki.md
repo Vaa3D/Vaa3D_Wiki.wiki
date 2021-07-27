@@ -86,7 +86,7 @@ Monday, July 19, 2021
 
 #### Monday, July 26, 2021
 
-* Dr. Yimin Wang: "Visualizing big bio data using Vaa3D-TeraFly"
+* Dr. Yimin Wang: "Visualizing big bio data using Vaa3D-TeraFly" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/Vaa3D_workshop_YiminWang_07262021.pdf)
 * Attendees practice under our guidance
 
 Monday, July 26, 2021
