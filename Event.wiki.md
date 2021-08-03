@@ -8,17 +8,6 @@ This meeting series will feature some recent progresses of the widely used Vaa3D
 
 ### Up-coming
 
-#### Monday, August 2, 2021
-
-* Dr. Lijuan Liu: "How to reconstruct 3D neurons in accuracy and efficiency using Vaa3D"
-* Attendees practice under our guidance
-
-#### Time
-
-* 8:00 AM -9:00 AM PST
-* 11:00 AM - 12:00 PM EST 
-* 11:00 PM - 0:00 AM Beijing Time.
-
 #### Monday, August 9, 2021
 
 * Dr. Peng Xie: "Generation of 3D models with Vaa3D"
@@ -105,5 +94,16 @@ Monday, July 26, 2021
 * Tuesday, July 27, 2021 10:00 AM - 11:00 AM Beijing Time
 * 7:00 PM -8:00 PM PST 
 * 10:00 PM - 11:00 PM EST. 
+
+#### Monday, August 2, 2021
+
+* Dr. Lijuan Liu: "How to reconstruct 3D neurons in accuracy and efficiency using Vaa3D"
+* Attendees practice under our guidance
+
+Monday, August 2, 2021
+
+* 8:00 AM -9:00 AM PST
+* 11:00 AM - 12:00 PM EST 
+* 11:00 PM - 0:00 AM Beijing Time.
 
 ### Organized by: [Institute for Brain and Intelligence](https://braintell.org)
