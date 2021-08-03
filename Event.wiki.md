@@ -108,7 +108,7 @@ Monday, July 26, 2021
 
 #### Monday, August 2, 2021
 
-* Dr. Lijuan Liu: "How to reconstruct 3D neurons in accuracy and efficiency using Vaa3D"
+* Dr. Lijuan Liu: "How to reconstruct 3D neurons in accuracy and efficiency using Vaa3D" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/Vaa3DWORKSHOP_Liulj_08022021.pdf)
 * Attendees practice under our guidance
 
 Monday, August 2, 2021
