@@ -119,7 +119,7 @@ Monday, August 2, 2021
 
 #### Monday, August 9, 2021
 
-* Dr. Peng Xie: "Generation of 3D models with Vaa3D"
+* Dr. Peng Xie: "Generation of 3D models with Vaa3D" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/Vaa3D_workshop_PengXie_08092021.pdf)
 * Attendees practice under our guidance
 
 Monday, August 9, 2021
