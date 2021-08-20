@@ -26,9 +26,9 @@ This meeting series will feature some recent progresses of the widely used Vaa3D
 
 #### Time
 
-* 8:00 AM -9:00 AM PST
-* 11:00 AM - 12:00 PM EST 
-* 11:00 PM - 0:00 AM Beijing Time.
+* Tuesday, August 31, 2021 10:00 AM - 11:00 AM Beijing Time
+* 7:00 PM -8:00 PM PST 
+* 10:00 PM - 11:00 PM EST. 
 
 #### How to join
 
