@@ -130,7 +130,7 @@ Monday, August 16, 2021
 
 #### Monday, August 23, 2021
 
-* Dr. Zongcai Ruan: "Transform SWC to 3D surface model"
+* Dr. Zongcai Ruan: "Transform SWC to 3D surface model" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/Vaa3D_workshop_ZongcaiRuan_07062021.pdf)
 * Attendees practice under our guidance
 
 Monday, August 23, 2021
