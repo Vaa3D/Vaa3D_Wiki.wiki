@@ -19,6 +19,17 @@ This meeting series will feature some recent progresses of the widely used Vaa3D
 * 7:00 PM -8:00 PM PST 
 * 10:00 PM - 11:00 PM EST. 
 
+#### Monday, September 6, 2021
+
+* Dr. Liya Ding: "Automated Neuron Tracing in Vaa3D"
+* Attendees practice under our guidance
+
+#### Time
+
+* Tuesday, September 7, 2021 10:00 AM - 11:00 AM Beijing Time
+* 7:00 PM -8:00 PM PST 
+* 10:00 PM - 11:00 PM EST. 
+
 #### How to join
 
 Zoom Meeting:
