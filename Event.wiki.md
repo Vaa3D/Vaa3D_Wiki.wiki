@@ -8,17 +8,6 @@ This meeting series will feature some recent progresses of the widely used Vaa3D
 
 ### Up-coming
 
-#### Monday, August 30, 2021
-
-* Dr. Yufeng Liu: "Extend Your Research with Vaa3D Plugins"
-* Attendees practice under our guidance
-
-#### Time
-
-* Tuesday, August 31, 2021 10:00 AM - 11:00 AM Beijing Time
-* 7:00 PM -8:00 PM PST 
-* 10:00 PM - 11:00 PM EST. 
-
 #### Monday, September 6, 2021
 
 * Dr. Liya Ding: "Automated Neuron Tracing in Vaa3D"
@@ -27,6 +16,17 @@ This meeting series will feature some recent progresses of the widely used Vaa3D
 #### Time
 
 * Tuesday, September 7, 2021 10:00 AM - 11:00 AM Beijing Time
+* 7:00 PM -8:00 PM PST 
+* 10:00 PM - 11:00 PM EST. 
+
+#### Monday, September 13, 2021
+
+* Dr. Hanchuan Peng: "Evolving Vaa3D: The Best is Yet to Come"
+* Discussion
+
+#### Time
+
+* Tuesday, September 14, 2021 10:00 AM - 11:00 AM Beijing Time
 * 7:00 PM -8:00 PM PST 
 * 10:00 PM - 11:00 PM EST. 
 
@@ -147,6 +147,17 @@ Monday, August 16, 2021
 Monday, August 23, 2021
 
 * Tuesday, August 24, 2021 10:00 AM - 11:00 AM Beijing Time
+* 7:00 PM -8:00 PM PST 
+* 10:00 PM - 11:00 PM EST. 
+
+#### Monday, August 30, 2021
+
+* Dr. Yufeng Liu: "Extend Your Research with Vaa3D Plugins"
+* Attendees practice under our guidance
+
+Monday, August 30, 2021
+
+* Tuesday, August 31, 2021 10:00 AM - 11:00 AM Beijing Time
 * 7:00 PM -8:00 PM PST 
 * 10:00 PM - 11:00 PM EST. 
 
