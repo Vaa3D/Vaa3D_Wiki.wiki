@@ -152,7 +152,7 @@ Monday, August 23, 2021
 
 #### Monday, August 30, 2021
 
-* Dr. Yufeng Liu: "Extend Your Research with Vaa3D Plugins"
+* Dr. Yufeng Liu: "Extend Your Research with Vaa3D Plugins" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/Vaa3D_course_plugin_YufengLiu_20210831.pdf)
 * Attendees practice under our guidance
 
 Monday, August 30, 2021
