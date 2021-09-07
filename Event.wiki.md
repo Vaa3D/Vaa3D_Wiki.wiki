@@ -152,7 +152,7 @@ Monday, August 30, 2021
 
 #### Monday, September 6, 2021
 
-* Dr. Liya Ding: "Automated Neuron Tracing in Vaa3D"
+* Dr. Liya Ding: "Automated Neuron Tracing in Vaa3D" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/AutomatedNeuronTracing_Vaa3DWorkshop_Liya_20210906.pdf)
 * Attendees practice under our guidance
 
 Monday, September 6, 2021
