@@ -21,7 +21,7 @@ This meeting series will feature some recent progresses of the widely used Vaa3D
 
 #### Monday, September 21, 2021
 
-* Xiang Liu (Peking University): "Zebrafish whole-brain imaging and neural signal data processing"
+* Xiang Liu, Linlu Xu and Chao Song (Peking University): "Zebrafish whole-brain imaging and neural signal data processing"
 * Yibing Wang and Xing Long (Peking University): "PACT reconstruction result show in 3D for better performance and photoacoustic image enhance and improvement"
 
 #### Time
