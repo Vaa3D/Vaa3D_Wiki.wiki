@@ -19,6 +19,16 @@ This meeting series will feature some recent progresses of the widely used Vaa3D
 * 7:00 PM -8:00 PM PST 
 * 10:00 PM - 11:00 PM EST. 
 
+#### Monday, September 21, 2021
+
+* Xiang Liu (Peking University): "Zebrafish whole-brain imaging and neural signal data processing"
+* Yibing Wang and Xing Long (Peking University): "PACT reconstruction result show in 3D for better performance and photoacoustic image enhance and improvement"
+
+#### Time
+
+* Tuesday, September 22, 2021 10:00 AM - 11:00 AM Beijing Time
+* 7:00 PM -8:00 PM PST 
+* 10:00 PM - 11:00 PM EST. 
 #### How to join
 
 Zoom Meeting:
