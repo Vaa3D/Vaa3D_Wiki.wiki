@@ -8,16 +8,28 @@ This meeting series will feature some recent progresses of the widely used Vaa3D
 
 ### Up-coming
 
-#### Monday, September 21, 2021
+#### Tuesday, September 21, 2021
 
 * Xiang Liu, Linlu Xu and Chao Song (Peking University): "Zebrafish whole-brain imaging and neural signal data processing"
 * Yibing Wang and Xing Long (Peking University): "PACT reconstruction result show in 3D for better performance and photoacoustic image enhance and improvement"
 
 #### Time
 
-* Tuesday, September 22, 2021 10:00 AM - 11:00 AM Beijing Time
+* Wednesday, September 22, 2021 10:00 AM - 11:00 AM Beijing Time
 * 7:00 PM -8:00 PM PST 
 * 10:00 PM - 11:00 PM EST. 
+
+#### Monday, September 27, 2021
+
+* Sumit Nanda (George Mason University): "Using a Vaa3D multi-signal plug-in to quantify neuronal cytoskeleton"
+* Ty Hergenreder (University of Michigan): "Analyzing the morphology of whole Chandelier cells in mouse brains"
+
+#### Time
+
+* 8:00 AM -9:00 AM PST 
+* 11:00 AM - 12:00 PM EST 
+* 11:00 PM - 0:00 AM Beijing Time.
+
 #### How to join
 
 Zoom Meeting:
