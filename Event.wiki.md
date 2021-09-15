@@ -162,7 +162,7 @@ Monday, September 6, 2021
 
 #### Monday, September 13, 2021
 
-* Dr. Hanchuan Peng: "Evolving Vaa3D: The Best is Yet to Come"
+* Dr. Hanchuan Peng: "Evolving Vaa3D: The Best is Yet to Come" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/Vaa3D_workshop_HanchuanPeng_09132021.pdf)
 * Discussion
 
 Monday, September 13, 2021
