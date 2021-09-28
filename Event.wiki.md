@@ -8,16 +8,16 @@ This meeting series will feature some recent progresses of the widely used Vaa3D
 
 ### Up-coming
 
-#### Monday, September 27, 2021
+#### Tuesday, October 12, 2021
 
-* Sumit Nanda (George Mason University): "Using a Vaa3D multi-signal plug-in to quantify neuronal cytoskeleton"
-* Ty Hergenreder (University of Michigan): "Analyzing the morphology of whole Chandelier cells in mouse brains"
+* Keivan Moradi (University of California)
+* Karl Marrett (University of California)
 
-#### Time
+Tuesday, October 12, 2021
 
-* 8:00 AM -9:00 AM PST 
-* 11:00 AM - 12:00 PM EST 
-* 11:00 PM - 0:00 AM Beijing Time.
+* Wednesday, October 13, 2021 10:00 AM - 11:00 AM Beijing Time
+* 7:00 PM -8:00 PM PST 
+* 10:00 PM - 11:00 PM EST. 
 
 #### How to join
 
@@ -182,5 +182,16 @@ Monday, September 21, 2021
 * Wednesday, September 22, 2021 10:00 AM - 11:00 AM Beijing Time
 * 7:00 PM -8:00 PM PST 
 * 10:00 PM - 11:00 PM EST. 
+
+#### Monday, September 27, 2021
+
+* Sumit Nanda (George Mason University): "Using a Vaa3D multi-signal plug-in to quantify neuronal cytoskeleton"
+* Ty Hergenreder (University of Michigan): "Analyzing the morphology of whole Chandelier cells in mouse brains"
+
+Monday, September 27, 2021
+
+* 8:00 AM -9:00 AM PST 
+* 11:00 AM - 12:00 PM EST 
+* 11:00 PM - 0:00 AM Beijing Time.
 
 ### Organized by: [Institute for Brain and Intelligence](https://braintell.org)
