@@ -10,8 +10,7 @@ This meeting series will feature some recent progresses of the widely used Vaa3D
 
 #### Tuesday, October 12, 2021
 
-* Keivan Moradi (University of California)
-* Karl Marrett (University of California)
+* Keivan Moradi (University of California): "Image enhancement for light sheet microscopy: towards automated neuronal reconstruction"
 
 Tuesday, October 12, 2021
 
