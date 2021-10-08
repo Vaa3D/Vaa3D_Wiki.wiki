@@ -184,8 +184,8 @@ Monday, September 21, 2021
 
 #### Monday, September 27, 2021
 
-* Sumit Nanda (George Mason University): "Using a Vaa3D multi-signal plug-in to quantify neuronal cytoskeleton"
-* Ty Hergenreder (University of Michigan): "Analyzing the morphology of whole Chandelier cells in mouse brains"
+* Sumit Nanda (George Mason University): "Using a Vaa3D multi-signal plug-in to quantify neuronal cytoskeleton" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/Multisignal_Analysis_of_Cytoskeletal_Distribution_Sumit.pdf)
+* Ty Hergenreder (University of Michigan): "Analyzing the morphology of whole Chandelier cells in mouse brains" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/Vaa3D_Hergenreder.pdf)
 
 Monday, September 27, 2021
 
