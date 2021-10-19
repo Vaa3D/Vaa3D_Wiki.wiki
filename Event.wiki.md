@@ -8,17 +8,6 @@ This meeting series will feature some recent progresses of the widely used Vaa3D
 
 ### Up-coming
 
-#### Monday, October 18, 2021
-
-* Xin Chen: "How to visualize various biodata via Vaa3D"
-* Di Liu: "Vaa3D and SmartScope2"
-
-Monday, October 18, 2021
-
-* Tuesday, October 19, 2021 10:00 AM - 11:00 AM Beijing Time
-* 7:00 PM - 8:00 PM PST 
-* 10:00 PM - 11:00 PM EST. 
-
 #### Monday, October 25, 2021
 
 * Yiwei Li: "Building a Vaa3D plugin to do neuron refinement"
@@ -213,6 +202,17 @@ Monday, September 27, 2021
 Tuesday, October 12, 2021
 
 * Wednesday, October 13, 2021 10:00 AM - 11:00 AM Beijing Time
+* 7:00 PM - 8:00 PM PST 
+* 10:00 PM - 11:00 PM EST. 
+
+#### Monday, October 18, 2021
+
+* Xin Chen: "How to visualize various biodata via Vaa3D"
+* Di Liu: "Vaa3D and SmartScope2"
+
+Monday, October 18, 2021
+
+* Tuesday, October 19, 2021 10:00 AM - 11:00 AM Beijing Time
 * 7:00 PM - 8:00 PM PST 
 * 10:00 PM - 11:00 PM EST. 
 
