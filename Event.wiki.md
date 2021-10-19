@@ -21,7 +21,7 @@ Monday, October 18, 2021
 
 #### Monday, October 25, 2021
 
-* Yiwei Li: "Buildng a Vaa3D plugin to do neuron refinement"
+* Yiwei Li: "Building a Vaa3D plugin to do neuron refinement"
 * Sujun Zhao: "Quality Control for Reconstructions of Neuron Morphology at Whole Mouse Brain Level"
 
 Monday, October 25, 2021
