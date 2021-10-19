@@ -207,7 +207,7 @@ Tuesday, October 12, 2021
 
 #### Monday, October 18, 2021
 
-* Xin Chen: "How to visualize various biodata via Vaa3D" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/How to visualize biodata via Vaa3D_XinChen.pdf)
+* Xin Chen: "How to visualize various biodata via Vaa3D"[download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/workshop_XinChen.pdf)
 * Di Liu: "Vaa3D and SmartScope2" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/vaa3dworkshop_DiLiu.pdf)
 
 Monday, October 18, 2021
