@@ -19,6 +19,17 @@ Monday, October 25, 2021
 * 7:00 PM - 8:00 PM PST 
 * 10:00 PM - 11:00 PM EST. 
 
+#### Monday, November 1, 2021
+
+* Xiangqiao Ye: "How to write a Vaa3D plugin"
+* Yingxin Li: "Vaa3D usage summary and  tracing algorithm extension"
+
+Monday, November 1, 2021
+
+* Tuesday, November 2, 2021 10:00 AM - 11:00 AM Beijing Time
+* 7:00 PM - 8:00 PM PST 
+* 10:00 PM - 11:00 PM EST. 
+
 #### How to join
 
 Zoom Meeting:
