@@ -19,6 +19,17 @@ Monday, November 1, 2021
 * 7:00 PM - 8:00 PM PST 
 * 10:00 PM - 11:00 PM EST. 
 
+#### Monday, November 8, 2021
+
+* Yanyan Guo: "How to use TeraStitcher and NeuronStitcher"
+* Yuanyuan Song: "How to use TeraFly to improve the efficiency and quality of reconstruction"
+
+Monday, November 8, 2021
+
+* Tuesday, November 9, 2021 10:00 AM - 11:00 AM Beijing Time
+* 7:00 PM - 8:00 PM PST 
+* 10:00 PM - 11:00 PM EST.
+ 
 #### How to join
 
 Zoom Meeting:
