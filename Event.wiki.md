@@ -218,8 +218,8 @@ Monday, October 18, 2021
 
 #### Monday, October 25, 2021
 
-* Yiwei Li: "Building a Vaa3D plugin to do neuron refinement" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/10_26_Vaa3dworkshop_Yiwei Li.pdf)
-* Sujun Zhao: "Quality Control for Reconstructions of Neuron Morphology at Whole Mouse Brain Level" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/workshop_Sujun Zhao.pdf)
+* Yiwei Li: "Building a Vaa3D plugin to do neuron refinement" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/10_26_Vaa3dworkshop_YiweiLi.pdf)
+* Sujun Zhao: "Quality Control for Reconstructions of Neuron Morphology at Whole Mouse Brain Level" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/workshop_SujunZhao.pdf)
 
 Monday, October 25, 2021
 
