@@ -8,17 +8,6 @@ This meeting series will feature some recent progresses of the widely used Vaa3D
 
 ### Up-coming
 
-#### Monday, November 1, 2021
-
-* Xiangqiao Ye: "How to write a Vaa3D plugin"
-* Yingxin Li: "Vaa3D usage summary and  tracing algorithm extension"
-
-Monday, November 1, 2021
-
-* Tuesday, November 2, 2021 10:00 AM - 11:00 AM Beijing Time
-* 7:00 PM - 8:00 PM PST 
-* 10:00 PM - 11:00 PM EST. 
-
 #### Monday, November 8, 2021
 
 * Yanyan Guo: "How to use TeraStitcher and NeuronStitcher"
@@ -235,6 +224,17 @@ Monday, October 18, 2021
 Monday, October 25, 2021
 
 * Tuesday, October 26, 2021 10:00 AM - 11:00 AM Beijing Time
+* 7:00 PM - 8:00 PM PST 
+* 10:00 PM - 11:00 PM EST. 
+
+#### Monday, November 1, 2021
+
+* Xiangqiao Ye: "How to write a Vaa3D plugin"
+* Yingxin Li: "Vaa3D usage summary and  tracing algorithm extension"
+
+Monday, November 1, 2021
+
+* Tuesday, November 2, 2021 10:00 AM - 11:00 AM Beijing Time
 * 7:00 PM - 8:00 PM PST 
 * 10:00 PM - 11:00 PM EST. 
 
