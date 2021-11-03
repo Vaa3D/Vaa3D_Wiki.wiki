@@ -229,8 +229,8 @@ Monday, October 25, 2021
 
 #### Monday, November 1, 2021
 
-* Xiangqiao Ye: "How to write a Vaa3D plugin"
-* Yingxin Li: "Vaa3D usage summary and  tracing algorithm extension"
+* Xiangqiao Ye: "How to write a Vaa3D plugin" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/vaa3d_workshop_XiangqiaoYe.pdf)
+* Yingxin Li: "Vaa3D usage summary and  tracing algorithm extension" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/workshop_YingxinLi.pdf)
 
 Monday, November 1, 2021
 
