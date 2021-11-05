@@ -19,6 +19,17 @@ Monday, November 8, 2021
 * 7:00 PM - 8:00 PM PST 
 * 10:00 PM - 11:00 PM EST.
  
+#### Monday, November 15, 2021
+
+* Yaping Wang: "How to generate high-quality neuronal reconstructions semi-automatically through Vaa3D"
+* Shengdian Jiang: "Radius Estimation and Bouton Detection of whole brain neurons"
+
+Monday, November 15, 2021
+
+* Tuesday, November 16, 2021 10:00 AM - 11:00 AM Beijing Time
+* 7:00 PM - 8:00 PM PST 
+* 10:00 PM - 11:00 PM EST.
+
 #### How to join
 
 Zoom Meeting:
