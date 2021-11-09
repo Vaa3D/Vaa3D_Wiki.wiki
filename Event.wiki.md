@@ -7,17 +7,6 @@ This meeting series will feature some recent progresses of the widely used Vaa3D
 ## Schedule
 
 ### Up-coming
-
-#### Monday, November 8, 2021
-
-* Yanyan Guo: "How to use TeraStitcher and NeuronStitcher"
-* Yuanyuan Song: "How to use TeraFly to improve the efficiency and quality of reconstruction"
-
-Monday, November 8, 2021
-
-* Tuesday, November 9, 2021 10:00 AM - 11:00 AM Beijing Time
-* 7:00 PM - 8:00 PM PST 
-* 10:00 PM - 11:00 PM EST.
  
 #### Monday, November 15, 2021
 
@@ -248,5 +237,16 @@ Monday, November 1, 2021
 * Tuesday, November 2, 2021 10:00 AM - 11:00 AM Beijing Time
 * 7:00 PM - 8:00 PM PST 
 * 10:00 PM - 11:00 PM EST. 
+
+#### Monday, November 8, 2021
+
+* Yanyan Guo: "How to use TeraStitcher and NeuronStitcher"
+* Yuanyuan Song: "How to use TeraFly to improve the efficiency and quality of reconstruction"
+
+Monday, November 8, 2021
+
+* Tuesday, November 9, 2021 10:00 AM - 11:00 AM Beijing Time
+* 7:00 PM - 8:00 PM PST 
+* 10:00 PM - 11:00 PM EST.
 
 ### Organized by: [Institute for Brain and Intelligence](https://braintell.org)
