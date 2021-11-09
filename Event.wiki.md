@@ -16,8 +16,8 @@ This meeting series will feature some recent progresses of the widely used Vaa3D
 Monday, November 15, 2021
 
 * Tuesday, November 16, 2021 10:00 AM - 11:00 AM Beijing Time
-* 7:00 PM - 8:00 PM PST 
-* 10:00 PM - 11:00 PM EST.
+* 6:00 PM - 7:00 PM PST 
+* 9:00 PM - 10:00 PM EST.
 
 #### How to join
 
@@ -246,7 +246,7 @@ Monday, November 1, 2021
 Monday, November 8, 2021
 
 * Tuesday, November 9, 2021 10:00 AM - 11:00 AM Beijing Time
-* 7:00 PM - 8:00 PM PST 
-* 10:00 PM - 11:00 PM EST.
+* 6:00 PM - 7:00 PM PST 
+* 9:00 PM - 10:00 PM EST.
 
 ### Organized by: [Institute for Brain and Intelligence](https://braintell.org)
