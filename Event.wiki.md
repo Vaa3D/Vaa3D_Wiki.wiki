@@ -240,8 +240,8 @@ Monday, November 1, 2021
 
 #### Monday, November 8, 2021
 
-* Yanyan Guo: "How to use TeraStitcher and NeuronStitcher"
-* Yuanyuan Song: "How to use TeraFly to improve the efficiency and quality of reconstruction"
+* Yanyan Guo: "How to use TeraStitcher and NeuronStitcher" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/YanyanGuo_20211109.pdf)
+* Yuanyuan Song: "How to use TeraFly to improve the efficiency and quality of reconstruction" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/SYY_20211109.pdf)
 
 Monday, November 8, 2021
 
