@@ -19,6 +19,16 @@ Monday, November 15, 2021
 * 6:00 PM - 7:00 PM PST 
 * 9:00 PM - 10:00 PM EST.
 
+#### Monday, November 22, 2021
+
+* Jiangshan Liang and Luchen Deng: "Vaa3D , Update to QT6"
+
+Monday, November 22, 2021
+
+* Tuesday, November 23, 2021 10:00 AM - 11:00 AM Beijing Time
+* 6:00 PM - 7:00 PM PST 
+* 9:00 PM - 10:00 PM EST.
+
 #### How to join
 
 Zoom Meeting:
