@@ -250,8 +250,8 @@ Monday, November 8, 2021
 
 #### Monday, November 15, 2021
 
-* Yaping Wang: "How to generate high-quality neuronal reconstructions semi-automatically through Vaa3D"
-* Shengdian Jiang: "Radius Estimation and Bouton Detection of whole brain neurons"
+* Yaping Wang: "How to generate high-quality neuronal reconstructions semi-automatically through Vaa3D" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/workshop_YapingWang_20211116.pdf)
+* Shengdian Jiang: "Radius Estimation and Bouton Detection of whole brain neurons" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/workshop_ShengdianJiang_20211116.pdf)
 
 Monday, November 15, 2021
 
