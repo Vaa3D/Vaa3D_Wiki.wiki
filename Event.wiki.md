@@ -18,6 +18,17 @@ Monday, November 22, 2021
 * 6:00 PM - 7:00 PM PST 
 * 9:00 PM - 10:00 PM EST.
 
+#### Monday, November 29, 2021
+
+* Hui Ma: "Image Registration"
+* Jie Xue: "Learn to use Vaa3D plugins"
+
+Monday, November 29, 2021
+
+* Tuesday, November 30, 2021 10:00 AM - 11:00 AM Beijing Time
+* 6:00 PM - 7:00 PM PST 
+* 9:00 PM - 10:00 PM EST.
+
 #### How to join
 
 Zoom Meeting:
