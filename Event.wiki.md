@@ -262,7 +262,7 @@ Monday, November 15, 2021
 
 #### Monday, November 22, 2021
 
-* Jiangshan Liang and Luchen Deng: "Vaa3D , Update to QT6"
+* Jiangshan Liang and Luchen Deng: "Vaa3D , Update to QT6" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/vaa3d_workshop_LuchenDeng_JiangshanLiang.pdf)
 
 Monday, November 22, 2021
 
