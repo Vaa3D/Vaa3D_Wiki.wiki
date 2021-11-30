@@ -272,8 +272,8 @@ Monday, November 22, 2021
  
 #### Monday, November 29, 2021
 
-* Hui Ma: "Image Registration"
-* Jie Xue: "Learn to use Vaa3D plugins"
+* Hui Ma: "Image Registration" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/1130_pre_mh.pdf)
+* Jie Xue: "Learn to use Vaa3D plugins" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/1130Workshop_XJ.pdf)
 
 Monday, November 29, 2021
 
