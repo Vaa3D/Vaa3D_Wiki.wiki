@@ -10,8 +10,8 @@ This meeting series will feature some recent progresses of the widely used Vaa3D
 
 #### Monday, December 6, 2021
 
-* Lulu Yin: "Reconstruction and quality control of neuron morphology in Vaa3D"
 * Shize Chen: "Create a plugin to mix images"
+* Lulu Yin: "Reconstruction and quality control of neuron morphology in Vaa3D"
 
 Monday, December 6, 2021
 
