@@ -19,6 +19,17 @@ Monday, December 6, 2021
 * 6:00 PM - 7:00 PM PST 
 * 9:00 PM - 10:00 PM EST.
 
+#### Monday, December 13, 2021
+
+* Lingli Zhang: "Compiling Vaa3D plugins(Version Qt6) on windows"
+* Jian Liu: "Plug-in system"
+
+Monday, December 13, 2021
+
+* Tuesday, December 14, 2021 10:00 AM - 11:00 AM Beijing Time
+* 6:00 PM - 7:00 PM PST 
+* 9:00 PM - 10:00 PM EST.
+
 #### How to join
 
 Zoom Meeting:
