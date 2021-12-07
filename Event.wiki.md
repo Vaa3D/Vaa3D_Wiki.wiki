@@ -283,8 +283,8 @@ Monday, November 29, 2021
 
 #### Monday, December 6, 2021
 
-* Shize Chen: "Create a plugin to mix images"
-* Lulu Yin: "Reconstruction and quality control of neuron morphology in Vaa3D"
+* Shize Chen: "Create a plugin to mix images" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/workshop_csz.pdf)
+* Lulu Yin: "Reconstruction and quality control of neuron morphology in Vaa3D" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/Vaa3D_Workshop_YLL20211207.pdf)
 
 Monday, December 6, 2021
 
