@@ -8,17 +8,6 @@ This meeting series will feature some recent progresses of the widely used Vaa3D
 
 ### Up-coming
 
-#### Monday, December 13, 2021
-
-* Lingli Zhang: "Compiling Vaa3D plugins(Version Qt6) on windows"
-* Jian Liu: "Plug-in system"
-
-Monday, December 13, 2021
-
-* Tuesday, December 14, 2021 10:00 AM - 11:00 AM Beijing Time
-* 6:00 PM - 7:00 PM PST 
-* 9:00 PM - 10:00 PM EST.
-
 #### Monday, December 20, 2021
 
 * Zhixi Yun: "Some simple operations combining Vaa3D and programming language"
@@ -300,6 +289,17 @@ Monday, November 29, 2021
 Monday, December 6, 2021
 
 * Tuesday, December 7, 2021 10:00 AM - 11:00 AM Beijing Time
+* 6:00 PM - 7:00 PM PST 
+* 9:00 PM - 10:00 PM EST.
+
+#### Monday, December 13, 2021
+
+* Lingli Zhang: "Compiling Vaa3D plugins(Version Qt6) on windows"
+* Jian Liu: "Plug-in system"
+
+Monday, December 13, 2021
+
+* Tuesday, December 14, 2021 10:00 AM - 11:00 AM Beijing Time
 * 6:00 PM - 7:00 PM PST 
 * 9:00 PM - 10:00 PM EST.
 
