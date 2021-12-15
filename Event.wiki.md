@@ -294,8 +294,8 @@ Monday, December 6, 2021
 
 #### Monday, December 13, 2021
 
-* Lingli Zhang: "Compiling Vaa3D plugins(Version Qt6) on windows"
-* Jian Liu: "Plug-in system"
+* Lingli Zhang: "Compiling Vaa3D plugins(Version Qt6) on windows" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/Vaa3D_workshop20211214_linglizhang.pdf)
+* Jian Liu: "Plug-in system" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/workshop_LJ1.pdf)
 
 Monday, December 13, 2021
 
