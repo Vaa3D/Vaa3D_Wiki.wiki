@@ -19,6 +19,17 @@ Monday, December 20, 2021
 * 6:00 PM - 7:00 PM PST 
 * 9:00 PM - 10:00 PM EST.
 
+#### Monday, December 27, 2021
+
+* Ye Zhong: "Transform SWC to 3D surface mode"
+* Yichen Guo: "Basic use of Vaa3D"
+
+Monday, December 27, 2021
+
+* Tuesday, December 28, 2021 10:00 AM - 11:00 AM Beijing Time
+* 6:00 PM - 7:00 PM PST 
+* 9:00 PM - 10:00 PM EST.
+
 #### How to join
 
 Zoom Meeting:
