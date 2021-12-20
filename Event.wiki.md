@@ -21,7 +21,7 @@ Monday, December 20, 2021
 
 #### Monday, December 27, 2021
 
-* Ye Zhong: "Transform SWC to 3D surface mode"
+* Ye Zhong: "The OPT Metric: Comparing Multiple Reconstructions of the Same Neuron"
 * Yichen Guo: "Basic use of Vaa3D"
 
 Monday, December 27, 2021
