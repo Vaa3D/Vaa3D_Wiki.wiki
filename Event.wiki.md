@@ -305,8 +305,8 @@ Monday, December 13, 2021
 
 #### Monday, December 20, 2021
 
-* Zhixi Yun: "Some simple operations combining Vaa3D and programming language"
-* Jingzhou Yuan: "The usage of Vaa3D plugins"
+* Zhixi Yun: "Some simple operations combining Vaa3D and programming language" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/Vaa3D_workshop_ZhixiYun_12212021.pdf)
+* Jingzhou Yuan: "The usage of Vaa3D plugins" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/workshop_files/workshop_yjz.pdf)
 
 Monday, December 20, 2021
 
