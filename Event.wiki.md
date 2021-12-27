@@ -22,7 +22,7 @@ Monday, December 27, 2021
 #### Monday, January 3, 2022
 
 * Gaoyu Wang: "The implementation of APP2 in Vaa3D"
-* Feng Xiong: "Morphology analysis with Vaa3D"
+* Feng Xiong: "Neuron morphology analysis with Vaa3D"
 
 Monday, January 3, 2022
 
