@@ -8,17 +8,6 @@ This meeting series will feature some recent progresses of the widely used Vaa3D
 
 ### Up-coming
 
-#### Monday, December 27, 2021
-
-* Ye Zhong: "The OPT Metric: Comparing Multiple Reconstructions of the Same Neuron"
-* Yichen Guo: "Basic use of Vaa3D"
-
-Monday, December 27, 2021
-
-* Tuesday, December 28, 2021 10:00 AM - 11:00 AM Beijing Time
-* 6:00 PM - 7:00 PM PST 
-* 9:00 PM - 10:00 PM EST.
-
 #### Monday, January 3, 2022
 
 * Gaoyu Wang: "The implementation of APP2 in Vaa3D"
@@ -322,6 +311,17 @@ Monday, December 13, 2021
 Monday, December 20, 2021
 
 * Tuesday, December 21, 2021 10:00 AM - 11:00 AM Beijing Time
+* 6:00 PM - 7:00 PM PST 
+* 9:00 PM - 10:00 PM EST.
+
+#### Monday, December 27, 2021
+
+* Ye Zhong: "The OPT Metric: Comparing Multiple Reconstructions of the Same Neuron"
+* Yichen Guo: "Basic use of Vaa3D"
+
+Monday, December 27, 2021
+
+* Tuesday, December 28, 2021 10:00 AM - 11:00 AM Beijing Time
 * 6:00 PM - 7:00 PM PST 
 * 9:00 PM - 10:00 PM EST.
 
