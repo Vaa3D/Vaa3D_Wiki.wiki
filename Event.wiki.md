@@ -316,8 +316,8 @@ Monday, December 20, 2021
 
 #### Monday, December 27, 2021
 
-* Ye Zhong: "The OPT Metric: Comparing Multiple Reconstructions of the Same Neuron"
-* Yichen Guo: "Basic use of Vaa3D"
+* Ye Zhong: "The OPT Metric: Comparing Multiple Reconstructions of the Same Neuron" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/zy_workshop.pdf)
+* Yichen Guo: "Basic use of Vaa3D" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/Guoyichen.pdf)
 
 Monday, December 27, 2021
 
