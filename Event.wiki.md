@@ -327,8 +327,8 @@ Monday, December 27, 2021
 
 #### Monday, January 3, 2022
 
-* Gaoyu Wang: "The implementation of APP2 in Vaa3D"
-* Feng Xiong: "Neuron morphology analysis with Vaa3D"
+* Gaoyu Wang: "The implementation of APP2 in Vaa3D" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/Vaa3d_gaoyuwang_0104.pdf)
+* Feng Xiong: "Neuron morphology analysis with Vaa3D" [download here](https://raw.githubusercontent.com/wiki/Vaa3D/Vaa3D_Wiki/v3d_workshop_fengxiong.pdf)
 
 Monday, January 3, 2022
 
