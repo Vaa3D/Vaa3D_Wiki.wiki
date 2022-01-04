@@ -8,16 +8,7 @@ This meeting series will feature some recent progresses of the widely used Vaa3D
 
 ### Up-coming
 
-#### Monday, January 10, 2022
-
-* Fei Xing: "Volume Rendering in Vaa3D"
-* Yihang Zhu: "The Implementation of Virtual Finger"
-
-Monday, January 10, 2022
-
-* Tuesday, January 11, 2022 10:00 AM - 11:00 AM Beijing Time
-* 6:00 PM - 7:00 PM PST 
-* 9:00 PM - 10:00 PM EST.
+Please look forward to!
 
 #### How to join
 
