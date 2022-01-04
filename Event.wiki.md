@@ -8,17 +8,6 @@ This meeting series will feature some recent progresses of the widely used Vaa3D
 
 ### Up-coming
 
-#### Monday, January 3, 2022
-
-* Gaoyu Wang: "The implementation of APP2 in Vaa3D"
-* Feng Xiong: "Neuron morphology analysis with Vaa3D"
-
-Monday, January 3, 2022
-
-* Tuesday, January 4, 2022 10:00 AM - 11:00 AM Beijing Time
-* 6:00 PM - 7:00 PM PST 
-* 9:00 PM - 10:00 PM EST.
-
 #### Monday, January 10, 2022
 
 * Fei Xing: "Volume Rendering in Vaa3D"
@@ -333,6 +322,17 @@ Monday, December 20, 2021
 Monday, December 27, 2021
 
 * Tuesday, December 28, 2021 10:00 AM - 11:00 AM Beijing Time
+* 6:00 PM - 7:00 PM PST 
+* 9:00 PM - 10:00 PM EST.
+
+#### Monday, January 3, 2022
+
+* Gaoyu Wang: "The implementation of APP2 in Vaa3D"
+* Feng Xiong: "Neuron morphology analysis with Vaa3D"
+
+Monday, January 3, 2022
+
+* Tuesday, January 4, 2022 10:00 AM - 11:00 AM Beijing Time
 * 6:00 PM - 7:00 PM PST 
 * 9:00 PM - 10:00 PM EST.
 
