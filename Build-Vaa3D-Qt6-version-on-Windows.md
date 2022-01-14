@@ -3,10 +3,10 @@ Following is the instruction to build 64-bit Vaa3D and its plugins on Windows us
 ### Qt
 
 - Download the latest qt online installer here(https://download.qt.io/archive/online_installers/)
-- For the downloaded qt-unified-windows-x86-4.2.0-online.exe
+- Downloaded qt-unified-windows-x86-4.2.0-online.exe and execute
 - You will need to register a personal account and install Qt version 6.1 or above and choose MinGW Qt6 version
 
-- The online installer will automatically install QtCreator
+- The online installer will automatically install Qt Creator
 
 Configure Qt environment variables
 
