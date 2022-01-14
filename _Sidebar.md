@@ -28,9 +28,9 @@
   * [ParaConverter](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/ParaConverter)
 
 # For Developers
-**[Build Vaa3D on Windows using mingw](Build-Vaa3D-on-Windows-using-mingw)**
+**[Build Vaa3D Qt6 version on Windows](Build-Vaa3D-Qt6-version-on-Windows)**
 
-**[Build Vaa3D on CentOS](Build-Vaa3D-on-CentOS)**
+**[Build Vaa3D Qt6 version on Ubuntu 20.04](Build-Vaa3D-Qt6-version-on-Ubuntu-20.04)**
 
 **[Build Vaa3D on Linux](Build-Vaa3D-on-Linux)**
 
