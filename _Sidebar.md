@@ -32,6 +32,8 @@
 
 **[Build Vaa3D Qt6 version on Ubuntu 20.04](Build-Vaa3D-Qt6-version-on-Ubuntu-20.04)**
 
+**[Build Vaa3D Qt6 version on Mac](Build-Vaa3D-Qt6-version-on-Mac)**
+
 **[Build Vaa3D on Linux](Build-Vaa3D-on-Linux)**
 
 **[Build Vaa3d On Mac](Build-Vaa3D-on-Mac-OS)**
