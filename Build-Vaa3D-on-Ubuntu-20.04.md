@@ -114,7 +114,7 @@ $ sudo vim /etc/profile
 ---------------------------------------
 ...
 # in profile file add
-export QTDIR=/home/seu/Qt/6.2.2
+export QTDIR=/<your path>/Qt/6.2.2
 export PATH="$QTDIR/gcc_64/bin:$PATH"
 export LD_LIBRARY_PATH=$QTDIR/gcc_64/lib
 ----------------------------------------
