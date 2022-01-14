@@ -121,7 +121,7 @@ export LD_LIBRARY_PATH=$QTDIR/gcc_64/lib
 $ sudo source /etc/profile
 ```
 
-**Note:** You can verify that the settings are successful by using `qmek -v`
+**Note:** You can verify that the settings are successful by using `qmake -v`
 
 
 - Setting soft links to documents
