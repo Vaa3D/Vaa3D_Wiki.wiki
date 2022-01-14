@@ -1,7 +1,7 @@
 ## Qt
 
 - Download the latest qt online installer here(https://download.qt.io/archive/online_installers/)
-- you will need to register a personal account and install Qt version 6.1 or above
+- You will need to register a personal account and install Qt version 6.1 or above
 
 - For the downloaded [qt-unified-linux-x64-4.2.0-online.run](https://download.qt.io/archive/online_installers/4.2/qt-unified-linux-x64-4.2.0- online.run), go to the download directory and execute
 
@@ -42,7 +42,7 @@ $ sudo apt-get install g++
 
 #### Note
 
-if you need CMake environment
+If you need CMake environment
 
 ```shell
 $ sudo apt-get install cmake
