@@ -30,8 +30,8 @@ so that your system knows where to find qmake.
 Open Git Bash and navigate to the folder where you wish to build Vaa3D. Then use the following 2 lines to download Vaa3D source and its submodule:
 
 ```
-git clone --recursive https://github.com/Vaa3D/v3d_external/tree/QT6_NEW.git
-git clone https://github.com/Vaa3D/vaa3d_tools/tree/vaa3d_tools_qt6.git
+git clone -b QT6_NEW https://github.com/Vaa3D/v3d_external.git
+git clone -b vaa3d_tools_qt6 https://github.com/Vaa3D/vaa3d_tools.git
 ```
 
 ### Create links between Vaa3D main body and plugins
