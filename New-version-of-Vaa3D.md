@@ -15,7 +15,7 @@ The new Vaa3D has upgrade development environment from Qt4 and Qt6, and obsolete
 
 #### **Release**
 
-Download latest version of Vaa3D from [[here](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/Download-Vaa3D-executables)](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/Download-Vaa3D-executables).
+Download latest version of Vaa3D from [here](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/Download-Vaa3D-executables).
 
 
 
