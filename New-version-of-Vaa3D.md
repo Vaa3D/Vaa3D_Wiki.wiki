@@ -37,3 +37,6 @@ https://github.com/Vaa3D/Vaa3D_Wiki/wiki/Build-Vaa3D-Qt6-version-on-Mac
 ### Other
 
 Currently, We did not upgrade all the hackathon plugins in Vaa3D-x, users can upgrade needed plugins following the tutorial (https://github.com/Vaa3D/Vaa3D_Wiki/wiki/How-to-upgrade-plugins-in-newly-upgraded-Vaa3D(Qt6)-system) ,which can be done in a  few minutes.
+
+
+##### We will continue to update and maintain the Vaa3D version..
