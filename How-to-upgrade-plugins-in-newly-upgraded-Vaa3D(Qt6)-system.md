@@ -12,9 +12,15 @@
 
 ```
 
+**Above,you can build your plugins successfully.**
 
 
-#### **If other errors happend, we recommend you solve like this:**
+
+
+
+
+
+#### **We have also listed all possible errors that may happen because of the upgrade of Qt environment. And we recommend you solve like this:**
 
 
 
