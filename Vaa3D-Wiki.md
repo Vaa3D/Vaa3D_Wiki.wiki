@@ -1,6 +1,6 @@
-**Download**
+**Latest**
 
-Download latest version of Vaa3D from [here](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/Download-Vaa3D-executables).
+The Vaa3D has been fully upgraded to Vaa3D-x, more information you can go [here](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/The-new-version-of-Vaa3D).
 
 
 ***
