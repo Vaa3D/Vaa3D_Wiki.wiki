@@ -1,6 +1,6 @@
-**The new version of Vaa3D-"Vaa3D-x"**
+**It's out now! All new Vaa3D version -"Vaa3D-x""**
 
-The Vaa3D has been fully upgraded to Vaa3D-x, more information you can go [here](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/The-new-version-of-Vaa3D).
+The Vaa3D has been fully upgraded to Vaa3D-x. Read more information you can go here ["What's new in Vaa3D-x"](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/What's-new-in-Vaa3D-x).
 
 
 ***
