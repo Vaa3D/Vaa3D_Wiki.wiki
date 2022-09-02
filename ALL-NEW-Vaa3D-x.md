@@ -1,19 +1,21 @@
 #### Introduction 
 
-The all-round new version of Vaa3D " Vaa3D-x " has upgrade development environment from Qt4 and Qt6, and obsolete Visual Studio 2013 compiler to make Vaa3D to be OS-independent and more compatible to the upgrades of Qt libraries and operating system. What's more, the new version has greatly simplified the compilation process and provided new features.
+" Vaa3D-x " has upgraded development environment from Qt4 and Qt6, and obsolete Visual Studio 2013 compiler to make Vaa3D to be OS-independent and more compatible to the upgrades of Qt libraries and operating system. What's more, the new version has greatly simplified the compilation process and provided new features.
 
 
 
-#### **New Features**
+#### **New Features in Vaa3D-x**
 
+- Upgrade Vaa3D development environment from Qt4 to Qt6;
+- Obsolete Visual Studio 2013 compiler to make Vaa3D to be OS-independent and more compatible to the upgrades of Qt libraries and operating system.
+- Greatly simplified the Vaa3D Compilation process.
 - Supply VR function in  Vaa3D Ubuntu version;
-- Add retrace plugin function in right click pop menu of terafly;
-- Expand max dimension of the block in terafly;
-- Add check mode function in Vaa3D.
 
 
 
-#### **Release**
+
+
+#### **Get Vaa3D now**
 
 Download latest version of Vaa3D-x from ( https://github.com/Vaa3D/release/releases/ ) 
 
