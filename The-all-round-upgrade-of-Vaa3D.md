@@ -1,6 +1,6 @@
 #### Introduction 
 
-The new Vaa3D version Vaa3D-x has upgrade development environment from Qt4 and Qt6, and obsolete Visual Studio 2013 compiler to make Vaa3D to be OS-independent and more compatible to the upgrades of Qt libraries and operating system. What's more, the new version has greatly simplified the compilation process and provided new features.
+The all-round new version of Vaa3D " Vaa3D-x " has upgrade development environment from Qt4 and Qt6, and obsolete Visual Studio 2013 compiler to make Vaa3D to be OS-independent and more compatible to the upgrades of Qt libraries and operating system. What's more, the new version has greatly simplified the compilation process and provided new features.
 
 
 
