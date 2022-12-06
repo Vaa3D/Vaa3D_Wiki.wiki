@@ -32,7 +32,7 @@ Other critical data structures you may need to access Vaa3D internal data object
 
 The major accessing points of Vaa3D plugin interface are the <font color='red'>domenu</font> and <font color='red'>dofunc</font> functions, which use items defined in the <font color='red'>menulist()</font> and <font color='red'>funclist()</font> functions. Indeed, a Vaa3D plugin normally should inherit from the plugin interface class as follows.
 
-```
+```c++
 class V3DPluginInterface2_1
 {
 public:
@@ -55,7 +55,7 @@ For instance, for the Vaa3D plugin for "gray-scale image distance transform" und
 
 you can find the header "gsdt\_plugin.h" and c++ files "gsdt\_plugin.cpp", for which the major plugin class "GrayScaleDistanceTransformationPlugin" is defined as
 
-```
+```c++
 #include <QtGui>
 #include <v3d_interface.h>
 
@@ -77,7 +77,7 @@ public:
 
 Accordingly, in the c++ file "gsdt\_plugin.cpp" the menus and functions of this plugin module are defined as
 
-```
+```c++
 QStringList GrayScaleDistanceTransformationPlugin::menulist() const
 {
 	return QStringList()
@@ -95,7 +95,7 @@ QStringList GrayScaleDistanceTransformationPlugin::funclist() const
 
 The actual entry points to invoke customary code via the <font color='red'>domenu</font> interface is
 
-```
+```c++
 void GrayScaleDistanceTransformationPlugin::domenu(const QString &menu_name, V3DPluginCallback2 &callback, QWidget *parent)
 {
 	if (menu_name == tr("Grayscale Distance Transformation"))
@@ -112,7 +112,7 @@ void GrayScaleDistanceTransformationPlugin::domenu(const QString &menu_name, V3D
 
 The actual entry points to invoke customary code via the <font color='red'>dofunc</font> interface is
 
-```
+```c++
 bool GrayScaleDistanceTransformationPlugin::dofunc(const QString & func_name, const V3DPluginArgList & input, V3DPluginArgList & output, V3DPluginCallback2 & callback,  QWidget * parent)
 {
 	if (func_name == tr("gsdt"))
@@ -144,7 +144,7 @@ Based on the callback class, you can access any images (and their associated sur
 
 V3DPluginCallback class is defined as follows, with which it is easy to get a handle to an opened image, or to a list of all opened images, and thus perform whatever operations on these images and display the result.
 
-```
+```c++
 typedef QList<v3dhandle>       v3dhandleList;
 
 // this is the export interface of V3D functions to plugin
@@ -251,19 +251,19 @@ In details, with this callback function, it is possible to do the following.
 
 Obtain a list of all currently opened images
 
-```
+```c++
         virtual v3dhandleList getImageWindowList() const = 0;
 ```
 
 Obtain the **current** selected image window, defined as the tri-view window currently selected in Vaa3D main window
 
-```
+```c++
         virtual v3dhandle currentImageWindow() = 0;
 ```
 
 Obtain the **current** selected image window, defined as the currently being operated 3D viewer
 
-```
+```c++
         virtual v3dhandle curHiddenSelectedWindow() = 0; 
 ```
 
@@ -271,14 +271,14 @@ Obtain the **current** selected image window, defined as the currently being ope
 
 Open and close global 3D viewers can be done by
 
-```
+```c++
         virtual void open3DWindow(v3dhandle image_window) = 0;
         virtual void close3DWindow(v3dhandle image_window) = 0;
 ```
 
 Open and close local 3D viewers can be done by
 
-```
+```c++
         virtual void openROI3DWindow(v3dhandle image_window) = 0;
         virtual void closeROI3DWindow(v3dhandle image_window) = 0;
 ```
@@ -287,13 +287,13 @@ Open and close local 3D viewers can be done by
 
 Create a new image window for returning some computed image content
 
-```
+```c++
         virtual v3dhandle newImageWindow(QString name="new_image") = 0;
 ```
 
 Directly output computed image content to an existing image window. The size of the window will be changed automatically.
 
-```
+```c++
         virtual void updateImageWindow(v3dhandle image_window) = 0;
 ```
 
@@ -301,7 +301,7 @@ Directly output computed image content to an existing image window. The size of 
 
 Get and set the image name (string)
 
-```
+```c++
         virtual QString getImageName(v3dhandle image_window) const = 0;
         virtual void setImageName(v3dhandle image_window, QString name) = 0;
 ```
@@ -310,7 +310,7 @@ Get and set the image name (string)
 
 Get and set the pixel information of Vaa3D images
 
-```
+```c++
         virtual Image4DSimple * getImage(v3dhandle image_window) = 0;
         virtual bool setImage(v3dhandle image_window, Image4DSimple * image) = 0;
 ```
@@ -319,7 +319,7 @@ Get and set the pixel information of Vaa3D images
 
 Landmarks are 3D locations of interest that a user can define for measuring some image statistics, or attach regional image annotations, or introduce prior information for image analysis. They can be accessed via
 
-```
+```c++
         virtual LandmarkList  getLandmark(v3dhandle image_window) = 0;
         virtual bool setLandmark(v3dhandle image_window, LandmarkList & landmark_list) = 0;
 ```
@@ -328,7 +328,7 @@ Landmarks are 3D locations of interest that a user can define for measuring some
 
 Regions of interest, defined a three polygons for XY, YZ, and ZX planes, can be access via
 
-```
+```c++
         virtual ROIList getROI(v3dhandle image_window) = 0;
         virtual bool setROI(v3dhandle image_window, ROIList & roi_list) = 0;
 ```
@@ -337,7 +337,7 @@ Regions of interest, defined a three polygons for XY, YZ, and ZX planes, can be 
 
 3D curves or a 3D network structure or 3D reconstructed neurons can all be described as graphs. These graphs are coded using the SWC format, which typically is used to describe 3D neuron structures. These data can be accessed via
 
-```
+```c++
         virtual NeuronTree getSWC(v3dhandle image_window) = 0;
         virtual bool setSWC(v3dhandle image_window, NeuronTree & nt) = 0;
 ```
@@ -346,7 +346,7 @@ Regions of interest, defined a three polygons for XY, YZ, and ZX planes, can be 
 
 Directly call
 
-```
+```c++
         virtual V3D_GlobalSetting getGlobalSetting() = 0;
         virtual bool setGlobalSetting( V3D_GlobalSetting & gs ) = 0;
 ```
@@ -357,19 +357,19 @@ Many times one may want to do some computation, and then update the 3D windows t
 
 For surface objects (e.g. neuron, point cloud, landmarks)
 
-```
+```c++
         virtual void pushObjectIn3DWindow(v3dhandle image_window) = 0;
 ```
 
 For image pixel data
 
-```
+```c++
         virtual void pushImageIn3DWindow(v3dhandle image_window) = 0;
 ```
 
 For 5D (temporal data), update the time point of a 3D viewer if it is displaying 5D (temporal) data
 
-```
+```c++
         virtual int pushTimepointIn3DWindow(v3dhandle image_window, int timepoint) = 0;
 ```
 
@@ -377,13 +377,13 @@ For 5D (temporal data), update the time point of a 3D viewer if it is displaying
 
 Use the function to to snapshot a global 3D viewer
 
-```
+```c++
         virtual bool screenShot3DWindow(v3dhandle image_window, QString BMPfilename) = 0;
 ```
 
 or for a local 3D viewer window
 
-```
+```c++
 	virtual bool screenShotROI3DWindow(v3dhandle image_window, QString BMPfilename) = 0;
 ```
 
@@ -391,7 +391,7 @@ or for a local 3D viewer window
 
 Call
 
-```
+```c++
         virtual bool callPluginFunc(const QString & plugin_name, const QString & func_name,
                         const V3DPluginArgList & input, V3DPluginArgList & output) = 0;
 ```
@@ -400,7 +400,7 @@ Call
 
 Call
 
-```
+```c++
 	virtual QList <NeuronTree> * getHandleNeuronTrees_Any3DViewer(V3dR_MainWindow *w) = 0;
 	virtual QList <CellAPO>    * getHandleAPOCellList_Any3DViewer(V3dR_MainWindow *w) = 0;        
 	virtual QList <LabelSurf> getListLabelSurf_Any3DViewer(V3dR_MainWindow *w) = 0;
@@ -409,7 +409,7 @@ Call
 
 Since when a surface object is opened in a 3D viewer, this 3D viewer may not associate with a tri-view window of an image, an image handle may not be available. In this case, one can get the window handles of 3D viewers directly from calling
 
-```
+```c++
 	virtual MainWindow * getVaa3DMainWindow() = 0; 
 	virtual QList <V3dR_MainWindow *> getListAll3DViewers() = 0; 
 	virtual V3dR_MainWindow * find3DViewerByName(QString fileName) = 0;
@@ -417,7 +417,7 @@ Since when a surface object is opened in a 3D viewer, this 3D viewer may not ass
 
 On the other hand, when a tri-view window handle is available, these surface objects in 3D viewers can be obtained by calling
 
-```
+```c++
 	virtual QList <NeuronTree> * getHandleNeuronTrees_3DGlobalViewer(v3dhandle image_window) = 0;
 	virtual QList <CellAPO>    * getHandleAPOCellList_3DGlobalViewer(v3dhandle image_window) = 0;        
 	virtual QList <LabelSurf> getListLabelSurf_3DGlobalViewer(v3dhandle image_window) = 0;
@@ -428,7 +428,7 @@ On the other hand, when a tri-view window handle is available, these surface obj
 
 Vaa3D's critical data structures are the tri-view windows, global 3D viewers and local 3D viewers. To access all other functions/data not provided in other parts of the plugin interfaces, you can call the following functions in the Callback class:
 
-```
+```c++
 	virtual View3DControl * getView3DControl(v3dhandle image_window) = 0;  //return a pointer to a global 3D window
 	virtual View3DControl * getLocalView3DControl(v3dhandle image_window) = 0;  //return a pointer to a local 3D viewer window
 	virtual TriviewControl * getTriviewControl(v3dhandle image_window) = 0;  //return a pointer to the tri-view window
@@ -443,7 +443,7 @@ Of course, to use these advanced functions, you will need to check the respectiv
 
 While in principle anyone can use any existing or additional modules to load and save image files, when it is needed in a plugin this can often means including a number of header and source files and linking to some libraries (e.g. libtiff) that are already used in the Vaa3D main program. Therefore, it is beneficial to use the callback functions, instead of using the respective source codes directly, to load and save image files. The Vaa3D plugin interface provides two functions to load and save image files whose formats are supported by Vaa3D by default (including tif/tiff, lsm, v3draw, v3dpbd, mrc, ...):
 
-```
+```c++
 	virtual Image4DSimple * loadImage(char *filename) = 0;  //return a pointer to the Image4DSimple data structure which is a container of the 4D/5D image data
 	virtual bool saveImage(Image4DSimple * img, char *filename) = 0; //save the image to file
 ```
