@@ -19,7 +19,7 @@ Note, some of the newer versions of Qt (e.g. Qt 4.8.7 +) might not be compatible
 </code></pre>
 
 
-1.  Download the precompiled Qt 4.7.3 library from <a '>this</a> [link](https://drive.google.com/open?id=0B-tCY4Yc_WZTZngzMld0TlZwUlU)<br>
+1.  Download the precompiled Qt 4.7.3 library from <a '>this</a> [link](https://drive.google.com/file/d/1roJ4OnHkYxUU9Kp_ZgUFoizI9Vv_lW5M/view?usp=sharing)<br>
 <br>
 2. Unpack it to <code>/usr/local/Trolltech</code> such that your qmake path is <code>/usr/local/Trolltech/Qt-4.7.3/bin/qmake</code>.<br>
 <br>
