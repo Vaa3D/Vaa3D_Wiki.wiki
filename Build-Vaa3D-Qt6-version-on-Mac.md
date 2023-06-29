@@ -14,9 +14,14 @@ Use qt creator to open the v3d_qt6.pro. This file is in v3d_external/v3d_main/v3
 
 Change the address of the generated project according to your own needs and build it. If successful, the app will be generated.
 
+> If you run the app on QT Creator and it crashed with the error libtiff.5.dylb not found.
+You should install the libtiff library and add a softlink of libtiff.5.dylb to system lib paths.
+
 # Build plugins on Mac
 
 If you just want to build a specific plugin, you can open the .pro file of the plugin with qtcreator and click on build. If you want to build all the plugins in vaa3d_tools. You can run build_plugins.sh to do the build. The script file is in the vaa3d_tools/released_plugins folder. 
+
+> **You should put the sourcecode of vaa3d in the same folder of the plugin sourcecode and then run the build_plugins.sh script**
 
 ##### (Note that due to the specific nature of the mac, you may be required to make allowable security settings before this script can be run.)
 
