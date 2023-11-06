@@ -19,6 +19,7 @@ Then add this path to your PATH variable,
 
 ```
 <your Qt path>\6.2.2\mingw_64\bin
+<your Qt path>\tools\mingw**\bin
 ```
 
 so that your system knows where to find qmake.
@@ -71,5 +72,5 @@ build_plugindemo_mingw.bat
 ## Run Vaa3D
 
 - Copy v3d_qt6.exe from `<your Vaa3D path>\v3d_external\v3d_main\v3d\release` to `<your Vaa3D path>\v3d_external\bin`.
-- you should  copy **glew32.dll**,**openvr_api.dll** ,**SDL2.dll** and **libteem.dll** from `<your Vaa3D path>\v3d_external\v3d_main\v3d\release` to `<your Vaa3D path>\v3d_external\bin`.
+- you should  copy **glew32.dll**,**openvr_api.dll** ,**SDL2.dll** and **libteem.dll** from `<your Vaa3D path>\v3d_external\v3d_main\common_lib\mingw_dll` to `<your Vaa3D path>\v3d_external\bin`.
 - Enjoy!
