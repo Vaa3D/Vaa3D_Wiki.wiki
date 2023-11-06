@@ -49,5 +49,13 @@ Use macdeployqt to package the v3d_app. You need to use the following instructio
 ```
 
 ## Step3
+Move the compiled plugins folders to path Vaa3d-X.app/Contents/Macos.
+Make sure the pugins folder is named to "plugins", otherwise Vaa3d may not be able to find plugins.
 
-You can use Apple's own disk utility to pack it into dmg format.
+
+## Step4
+
+You can use Apple's own disk utility to pack it into dmg format or you can just compress the .app file;
+
+# Troubleshooting
+1. If you open the .app file and it gives error of can not open .dylib file, you should input the command 'sudo spctl --master-disable' in the terminal to allow Vaa3d to use dynamic libraries of plugins.
