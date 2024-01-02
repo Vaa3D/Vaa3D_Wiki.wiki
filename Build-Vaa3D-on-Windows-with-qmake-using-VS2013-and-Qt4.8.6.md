@@ -50,6 +50,13 @@ By default, the boost libraries will be installed in the directory of `C:\local\
 
 Note, if you chose elsewhere when installing the boost libraries, your `BOOST_PATH` would have to be specified accordingly.
 
+If you encountered the error "can not find boost", you can add the boost header files to the include directory of common_lib, and you can create links.
+
+    cd <your Vaa3D path>\v3d_external\v3d_main\common_lib\include
+    mklink /j boost  <your boost path>
+    
+
+
 ### TIFF
  Should you wish to use more TIFF library version, please find this page to [download](http://download.osgeo.org/libtiff/) and follow the instructions (recommond Tiff version: 4.1.10) and above have all been tested and work fine with Vaa3D. 
 
@@ -78,7 +85,7 @@ Execute the following commands in the Visual Studio command prompt:
     build_plugindemo_msvc.bat
 
 ## Run Vaa3D
-* Copy vaa3d_msvc.exe from `<your Vaa3D path>\v3d_external\v3d_main\v3d\release` to `<your Vaa3D path>\v3d_external\bin`.
+* Copy vaa3d_msvc.exe from `<your Vaa3D path>\v3d_external\v3d_main\v3d\release`  to `<your Vaa3D path>\v3d_external\bin`.
 * Some dynamic Qt libraries are required to run Vaa3D. Copy **QtCore4.dll**, **QtGui4.dll**, **QtNetwork4.dll**, **QtOpenGL4.dll** and **QtXml4.dll** from `<your Qt path>\4.8.6\bin` to `<your Vaa3D path>\v3d_external\bin`.
 * you should also copy **glew32.dll**,**openvr_api.dll** and **SDL2.dll** from `<your Vaa3D path>\v3d_external\v3d_main\v3d\release` to `<your Vaa3D path>\v3d_external\bin`.
 * Enjoy!
