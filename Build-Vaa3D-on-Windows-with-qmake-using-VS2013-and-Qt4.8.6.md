@@ -53,7 +53,7 @@ Note, if you chose elsewhere when installing the boost libraries, your `BOOST_PA
 If you encountered the error "can not find boost", you can add the boost header files to the include directory of common_lib, and you can create links.
 
     cd <your Vaa3D path>\v3d_external\v3d_main\common_lib\include
-    mklink /j boost  <your boost path>
+    mklink /j boost <your boost path>
     
 
 
