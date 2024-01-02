@@ -58,7 +58,7 @@ If you encountered the error "can not find boost", you can add the boost header 
 
 
 ### TIFF
- Should you wish to use more TIFF library version, please find this page to [download](http://download.osgeo.org/libtiff/) and follow the instructions (recommond Tiff version: 4.1.10) and above have all been tested and work fine with Vaa3D. 
+ Should you wish to use more TIFF library version, please find this page to [download](http://download.osgeo.org/libtiff/) and follow the instructions (recommond Tiff version: 4.1.0) and above have all been tested and work fine with Vaa3D. 
 
 First,decompress the tiff package to `PATH\vaa3d_tools\v3d_main\common_lib\src_packages\`.Then open CMake gui, put the path of **tiff-x.x.x** folder(TIFF library you decompress) in both 'Where is the source code:' and the same in 'Where to build the binaries:' fields. Click Configure, select Visual Studio 12 2013 Win64 as the generator, and then click Generate. In the same folder, **ALL_BUILD.vcxproj** will be generated. Open it with VS2013, make sure it's configured Release and x64 as the platform, then build the solution. After build, copy all headers(.h) in `tiff-x.x.x\libtiff` to `v3d_main\common_lib\include`.
 
