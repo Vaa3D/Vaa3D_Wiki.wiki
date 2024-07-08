@@ -4,7 +4,7 @@ Following is the instruction to build 64-bit Vaa3D and its plugins on Windows us
 
 - Download the latest qt online installer here(https://download.qt.io/archive/online_installers/)
 - Downloaded qt-unified-windows-x86-4.2.0-online.exe and execute
-- You will need to register a personal account and install Qt version 6.1 or above and choose MinGW Qt6 version
+- You will need to register a personal account and install Qt version 6.2 and choose MinGW Qt6 version (need to tick the Qt 5 compatibility module option when installing Qt package)
 
 - The online installer will automatically install Qt Creator
 
@@ -71,6 +71,6 @@ build_plugindemo_mingw.bat
 
 ## Run Vaa3D
 
-- Copy v3d_qt6.exe from `<your Vaa3D path>\v3d_external\v3d_main\v3d\release` to `<your Vaa3D path>\v3d_external\bin`.
+- Copy v3d_qt6.exe from `<your Vaa3D path>\v3d_external\v3d_main\build-v3d_qt6**Release\release` to `<your Vaa3D path>\v3d_external\bin`.
 - you should  copy **glew32.dll**,**openvr_api.dll** ,**SDL2.dll** and **libteem.dll** from `<your Vaa3D path>\v3d_external\v3d_main\common_lib\mingw_dll` to `<your Vaa3D path>\v3d_external\bin`.
 - Enjoy!
