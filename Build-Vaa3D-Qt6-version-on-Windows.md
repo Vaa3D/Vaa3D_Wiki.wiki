@@ -71,6 +71,6 @@ build_plugindemo_mingw.bat
 
 ## Run Vaa3D
 
-- Copy v3d_qt6.exe from `<your Vaa3D path>\v3d_external\v3d_main\build-v3d_qt6**Release\release` to `<your Vaa3D path>\v3d_external\bin`.
+- Copy Vaa3D-x.exe from `<your Vaa3D path>\v3d_external\v3d_main\build-v3d_qt6**Release\release` to `<your Vaa3D path>\v3d_external\bin`.
 - you should  copy **glew32.dll**,**openvr_api.dll** ,**SDL2.dll** and **libteem.dll** from `<your Vaa3D path>\v3d_external\v3d_main\common_lib\mingw_dll` to `<your Vaa3D path>\v3d_external\bin`.
 - Enjoy!
